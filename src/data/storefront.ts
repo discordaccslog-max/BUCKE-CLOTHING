@@ -133,7 +133,7 @@ export interface ActionVideo {
 /**
  * Per-product TikTok-style clips, keyed by product slug. A product with no
  * entry shows no video section. Example:
- *   "bandana-star-camo-hoodie": {
+ *   "valley-zip-hoodie": {
  *     stat: "Over 1M views on TikTok",
  *     videos: [{ src: "/videos/hoodie-1.mp4", poster: "/videos/hoodie-1.webp", alt: "Hoodie on body" }],
  *   },

@@ -43,6 +43,23 @@ export const EXCLUDED_HANDLES: Record<string, string> = {
   "studded-cross-hoodie": "Only photo shows the back of the hoodie; hidden until a front photo is added",
   // Pulled 2026-11-30 after a pass over the live hoodies grid.
   "leather-patch-pullover-coal": "DITCH wordmark embroidered across the chest (brand name on the garment)",
+  "make-art-hoodie": "Removed from the storefront on request",
+  "i-love-ldn-hoodie": "Removed from the storefront on request",
+  "swag-face-hoodie": "Removed from the storefront on request",
+  "faded-red-zip-hoodie": "Removed from the storefront on request",
+  "i-am-grateful-hoodie": "Removed from the storefront on request",
+  "new-york-cross-hoodie": "Removed from the storefront on request",
+  "bandana-star-camo-hoodie": "Removed from the storefront on request",
+  "airbrush-star-hoodie-washed-grey": "Removed from the storefront on request",
+  "1-800-bankroll-zip-up-baby-blue": "Removed from the storefront on request",
+  "graffiti-distressed-hoodie-heather-grey": "Removed from the storefront on request",
+  "nakamoto-rhinestone-sweatshirt": "Removed from the storefront on request",
+  "paint-splatter-hoodie": "Removed from the storefront on request",
+  "apocalypse-graphic-zip-hoodie": "Removed from the storefront on request",
+  "gem-sleeve-zip-hoodie": "Removed from the storefront on request",
+  "faded-denim-jacket-dirty-wash": "Removed from the storefront on request",
+  "faded-denim-jacket-dark-wash": "Removed from the storefront on request",
+  "faded-denim-jacket-light-wash": "Removed from the storefront on request",
 };
 
 /**
