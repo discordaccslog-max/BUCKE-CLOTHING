@@ -5077,6 +5077,57 @@ export const products: Product[] = [
     "featuredRank": 123
   },
   {
+    "id": "leather-patch-pullover-coal",
+    "slug": "leather-patch-pullover-coal",
+    "name": "Leather Patch Pullover",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Leather Patch Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/A93361C7-5AB8-4130-A6B4-1108FC18D1CF.png",
+            "alt": "Leather Patch Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/46D02CDC-BB9B-4475-91DD-2085411999E6.png",
+            "alt": "Leather Patch Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/9B6047EB-A822-434D-AA06-3F688346521A.png",
+            "alt": "Leather Patch Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 124
+  },
+  {
     "id": "japanese-selvedge-slub-double-knees-jet-black",
     "slug": "japanese-selvedge-slub-double-knees-jet-black",
     "name": "Japanese Selvedge Slub Double Knees",
@@ -5125,7 +5176,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 124
+    "featuredRank": 125
+  },
+  {
+    "id": "blank-zipup-camo",
+    "slug": "blank-zipup-camo",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in camo. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Camo",
+        "slug": "camo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09083_Concrete45_eed2e05a-038a-43c6-b245-587a67310aa6.png",
+            "alt": "Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09087_Concrete45_b1412add-16c3-406e-bdd6-5e66ce1e3c6f.png",
+            "alt": "Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00167_copy.jpg",
+            "alt": "Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 126
   },
   {
     "id": "japanese-selvedge-slub-double-knees-indigo",
@@ -5176,7 +5278,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 125
+    "featuredRank": 127
+  },
+  {
+    "id": "slub-pullover-noir",
+    "slug": "slub-pullover-noir",
+    "name": "Slub Pullover",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Slub Pullover in noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9745_1_CONCRETE_b4211b64-f1e3-44d5-93f4-4bc5f4ec675a.jpg",
+            "alt": "Slub Pullover, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9752_CONCRETE.jpg",
+            "alt": "Slub Pullover, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9746_CONCRETE.jpg",
+            "alt": "Slub Pullover, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 128
   },
   {
     "id": "slim-bootcut-coated-denim-waxed-noir",
@@ -5227,7 +5380,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 126
+    "featuredRank": 129
+  },
+  {
+    "id": "knight-zipup-coal",
+    "slug": "knight-zipup-coal",
+    "name": "Knight Zipup",
+    "category": "hoodies",
+    "price": 2499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Knight Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTZIP.png",
+            "alt": "Knight Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_9b70e0a5-8e02-4de4-86e0-5c2646291172.png",
+            "alt": "Knight Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTZIPFRONTDETAIL.png",
+            "alt": "Knight Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 130
   },
   {
     "id": "japanese-selvedge-slim-bootcut-denim-noir",
@@ -5278,7 +5482,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 127
+    "featuredRank": 131
+  },
+  {
+    "id": "fang-pullover-coal",
+    "slug": "fang-pullover-coal",
+    "name": "Fang Pullover",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Fang Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_4295737f-575d-49dc-a599-33a58db53bd3.png",
+            "alt": "Fang Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_f584f464-d784-4e7a-954c-8e81d4896252.png",
+            "alt": "Fang Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_4839ffcf-feb6-45cd-b3f6-35904b2239b9.png",
+            "alt": "Fang Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 132
   },
   {
     "id": "japanese-selvedge-slub-double-knees-coal",
@@ -5329,7 +5584,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-03-31",
-    "featuredRank": 128
+    "featuredRank": 133
+  },
+  {
+    "id": "rivet-pullover-coal",
+    "slug": "rivet-pullover-coal",
+    "name": "Rivet Pullover",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 8400,
+    "currency": "USD",
+    "description": "Rivet Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_39b9ce5c-bcd6-4495-baab-4e8e265bd641.png",
+            "alt": "Rivet Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACKRIVET.png",
+            "alt": "Rivet Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04625_copy-2.jpg",
+            "alt": "Rivet Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 134
   },
   {
     "id": "slim-bootcut-coated-denim-waxed-blue",
@@ -5380,7 +5686,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 129
+    "featuredRank": 135
+  },
+  {
+    "id": "ruin-zipup-coal",
+    "slug": "ruin-zipup-coal",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 2999,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_70d823e4-405d-4dce-9490-4740d560e8a2.png",
+            "alt": "Ruin Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/OPEN_4f01db6b-a29c-4df0-820d-3aa44db3413a.png",
+            "alt": "Ruin Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00638_copy_83a0743f-599b-4855-9850-ec4aa2143b60.jpg",
+            "alt": "Ruin Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 136
   },
   {
     "id": "straight-legged-dark-blue-denim-zc26939",
@@ -5431,7 +5788,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-21",
-    "featuredRank": 130
+    "featuredRank": 137
+  },
+  {
+    "id": "lthdi-a",
+    "slug": "lthdi-a",
+    "name": "Vintage Blank Pullover",
+    "category": "hoodies",
+    "price": 2999,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Vintage Blank Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_3853.png",
+            "alt": "Vintage Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/backwashedhoodie.png",
+            "alt": "Vintage Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04579_copy-2.jpg",
+            "alt": "Vintage Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 138
   },
   {
     "id": "straight-legged-light-blue-denim-zc27899",
@@ -5482,7 +5890,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-19",
-    "featuredRank": 131
+    "featuredRank": 139
+  },
+  {
+    "id": "athletic-zipup-coal",
+    "slug": "athletic-zipup-coal",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9989_45.png",
+            "alt": "Athletic Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0056_45.png",
+            "alt": "Athletic Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0006_45.png",
+            "alt": "Athletic Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 140
   },
   {
     "id": "ditch-cargos-navy",
@@ -5521,7 +5980,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 132
+    "featuredRank": 141
+  },
+  {
+    "id": "slub-zipup-bone",
+    "slug": "slub-zipup-bone",
+    "name": "Slub Zipup",
+    "category": "hoodies",
+    "price": 2399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Slub Zipup in bone. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Bone",
+        "slug": "bone",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9773_CONCRETE_bb39dff0-fb41-4fb9-9829-0a47709606d4.jpg",
+            "alt": "Slub Zipup, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9782_CONCRETE.jpg",
+            "alt": "Slub Zipup, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9776_CONCRETE.jpg",
+            "alt": "Slub Zipup, Bone",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 142
   },
   {
     "id": "ditch-cargos-coal",
@@ -5566,7 +6076,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 133
+    "featuredRank": 143
+  },
+  {
+    "id": "slub-zipup-noir",
+    "slug": "slub-zipup-noir",
+    "name": "Slub Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Slub Zipup in noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9745_2_CONCRETE_9a9a98c7-679d-4f28-b23e-ec4d83dd0974.jpg",
+            "alt": "Slub Zipup, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9737_CONCRETE.jpg",
+            "alt": "Slub Zipup, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9735_CONCRETE.jpg",
+            "alt": "Slub Zipup, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 144
   },
   {
     "id": "basic-denim-blue",
@@ -5611,7 +6172,57 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 134
+    "featuredRank": 145
+  },
+  {
+    "id": "blank-pullover-camo",
+    "slug": "blank-pullover-camo",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 2899,
+    "currency": "USD",
+    "description": "Blank Pullover in camo. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Camo",
+        "slug": "camo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09033_45.png",
+            "alt": "Blank Pullover, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09026_Concrete4_5.png",
+            "alt": "Blank Pullover, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09027_Concrete45.png",
+            "alt": "Blank Pullover, Camo",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 146
   },
   {
     "id": "basic-denim-noir",
@@ -5656,7 +6267,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 135
+    "featuredRank": 147
+  },
+  {
+    "id": "grave-digging-knit-hoodie-noir",
+    "slug": "grave-digging-knit-hoodie-noir",
+    "name": "Grave Digging Knit Hoodie",
+    "category": "hoodies",
+    "price": 2499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Grave Digging Knit Hoodie in noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4792_45-2.png",
+            "alt": "Grave Digging Knit Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4804_45-2.png",
+            "alt": "Grave Digging Knit Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4793_45-2.png",
+            "alt": "Grave Digging Knit Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 148
   },
   {
     "id": "barbed-wire-denim-coal-1",
@@ -5701,7 +6363,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 136
+    "featuredRank": 149
+  },
+  {
+    "id": "blank-zipup-flint",
+    "slug": "blank-zipup-flint",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4901_CONCRETE.jpg",
+            "alt": "Blank Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4911_CONCRETE.jpg",
+            "alt": "Blank Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00769_copy.jpg",
+            "alt": "Blank Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 150
   },
   {
     "id": "basic-denim-stone",
@@ -5746,7 +6459,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 137
+    "featuredRank": 151
+  },
+  {
+    "id": "blank-zipup-heather",
+    "slug": "blank-zipup-heather",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4986_CONCRETE.jpg",
+            "alt": "Blank Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4996_CONCRETE.jpg",
+            "alt": "Blank Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00152_copy.jpg",
+            "alt": "Blank Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 152
   },
   {
     "id": "basic-denim-coffee",
@@ -5791,7 +6555,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 138
+    "featuredRank": 153
+  },
+  {
+    "id": "blank-zipup-matcha",
+    "slug": "blank-zipup-matcha",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in matcha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Matcha",
+        "slug": "matcha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4914_CONCRETE_8cbfefe3-b7ca-4b16-817b-7e553bf9079d.jpg",
+            "alt": "Blank Zipup, Matcha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4924_CONCRETE_15adcf7b-ca7b-40aa-b829-bfabcb6aaa5d.jpg",
+            "alt": "Blank Zipup, Matcha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4923_CONCRETE_83985b6f-3b02-4d33-aa24-a1f843a348fb.jpg",
+            "alt": "Blank Zipup, Matcha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 154
   },
   {
     "id": "basic-denim-pine",
@@ -5836,7 +6651,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 139
+    "featuredRank": 155
+  },
+  {
+    "id": "ruin-zipup-ash",
+    "slug": "ruin-zipup-ash",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 2999,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9184.jpg",
+            "alt": "Ruin Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9196.jpg",
+            "alt": "Ruin Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9225.jpg",
+            "alt": "Ruin Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 156
   },
   {
     "id": "basic-denim-mustard",
@@ -5881,7 +6747,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 140
+    "featuredRank": 157
+  },
+  {
+    "id": "ruin-zipup-dusk",
+    "slug": "ruin-zipup-dusk",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in dusk. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dusk",
+        "slug": "dusk",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9159_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dusk",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9163_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dusk",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9166_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dusk",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 158
   },
   {
     "id": "baggy-denim-blue",
@@ -5931,7 +6848,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 141
+    "featuredRank": 159
+  },
+  {
+    "id": "slub-pullover-bone",
+    "slug": "slub-pullover-bone",
+    "name": "Slub Pullover",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Slub Pullover in bone. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Bone",
+        "slug": "bone",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9757_CONCRETE.jpg",
+            "alt": "Slub Pullover, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9769_CONCRETE.jpg",
+            "alt": "Slub Pullover, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9758_CONCRETE.jpg",
+            "alt": "Slub Pullover, Bone",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 160
   },
   {
     "id": "baggy-denim-noir",
@@ -5981,7 +6949,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 142
+    "featuredRank": 161
+  },
+  {
+    "id": "blank-zipup-bone",
+    "slug": "blank-zipup-bone",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in bone. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Bone",
+        "slug": "bone",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4879_CONCRETE.jpg",
+            "alt": "Blank Zipup, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4892_CONCRETE.jpg",
+            "alt": "Blank Zipup, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00138_copy.jpg",
+            "alt": "Blank Zipup, Bone",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 162
   },
   {
     "id": "cheetah-torn-denim-coal",
@@ -6032,7 +7051,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 143
+    "featuredRank": 163
+  },
+  {
+    "id": "sport-track-hoodie-blk-blk",
+    "slug": "sport-track-hoodie-blk-blk",
+    "name": "Sport Track Hoodie",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Sport Track Hoodie in blk/blk. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Blk/Blk",
+        "slug": "blk-blk",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6616_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6630_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6624_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 164
   },
   {
     "id": "baggy-denim-muddy",
@@ -6082,7 +7152,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2024-11-22",
-    "featuredRank": 144
+    "featuredRank": 165
+  },
+  {
+    "id": "poem-pullover-coal",
+    "slug": "poem-pullover-coal",
+    "name": "Poem Pullover",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Poem Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9da4c934-a690-4f83-85de-aaec0597e475.png",
+            "alt": "Poem Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_401fb756-40bf-4fe7-9b2b-2518146edf03.png",
+            "alt": "Poem Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAILGRAPH.png",
+            "alt": "Poem Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 166
   },
   {
     "id": "daily-denim-noir",
@@ -6132,7 +7253,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-11-09",
-    "featuredRank": 145
+    "featuredRank": 167
+  },
+  {
+    "id": "poem-zipup-coal",
+    "slug": "poem-zipup-coal",
+    "name": "Poem Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
+            "alt": "Poem Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
+            "alt": "Poem Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
+            "alt": "Poem Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 168
   },
   {
     "id": "clawmark-denim-bone",
@@ -6183,7 +7355,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-13",
-    "featuredRank": 146
+    "featuredRank": 169
+  },
+  {
+    "id": "bunny-zipup-coal",
+    "slug": "bunny-zipup-coal",
+    "name": "Bunny Zipup",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Bunny Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_23fe40f8-fad6-49b4-a72e-5d10c962680b.png",
+            "alt": "Bunny Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_1a6c2561-e6e7-4277-95c4-004c89455740.png",
+            "alt": "Bunny Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_128adca7-5f69-4d99-9bff-6c37f8cf4890.png",
+            "alt": "Bunny Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 170
   },
   {
     "id": "clawmark-denim-light-wash",
@@ -6234,7 +7457,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-13",
-    "featuredRank": 147
+    "featuredRank": 171
+  },
+  {
+    "id": "bunny-pullover-coal",
+    "slug": "bunny-pullover-coal",
+    "name": "Bunny Pullover",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Bunny Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_fccfb68e-b229-4a21-aa98-409457c02b2a.png",
+            "alt": "Bunny Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e3e90c5a-1718-44cd-97eb-e2b494bb7f21.png",
+            "alt": "Bunny Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_ecbcd6fb-006e-4e20-8823-37e7bc80662a.png",
+            "alt": "Bunny Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 172
   },
   {
     "id": "handmedown-denim-patched-dirty-wash",
@@ -6285,6 +7559,6670 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-13",
-    "featuredRank": 148
+    "featuredRank": 173
+  },
+  {
+    "id": "knight-pullover-coal",
+    "slug": "knight-pullover-coal",
+    "name": "Knight Pullover",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Knight Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTFRONT.png",
+            "alt": "Knight Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b08205cf-f86d-4ecd-a1d4-e1ab79ce34a1.png",
+            "alt": "Knight Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTGRAPHICDETAIL.png",
+            "alt": "Knight Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 174
+  },
+  {
+    "id": "athletic-zipup-coal-ash",
+    "slug": "athletic-zipup-coal-ash",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in coal/ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal/Ash",
+        "slug": "coal-ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9995_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0009_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0004_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 175
+  },
+  {
+    "id": "fossil-pullover-coal",
+    "slug": "fossil-pullover-coal",
+    "name": "Fossil Pullover",
+    "category": "hoodies",
+    "price": 2699,
+    "currency": "USD",
+    "description": "Fossil Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02856_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02859_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02857_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 176
+  },
+  {
+    "id": "athletic-zipup-crimson-1",
+    "slug": "athletic-zipup-crimson-1",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01768_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01772_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-JYB73IRPveVj.jpg",
+            "alt": "Athletic Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 177
+  },
+  {
+    "id": "racehorse-zipup-coal-1",
+    "slug": "racehorse-zipup-coal-1",
+    "name": "Racehorse Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Racehorse Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03026_CONCRETE_7f579bbe-762e-4e0e-9408-0244cb188a80.jpg",
+            "alt": "Racehorse Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03033_CONCRETE_c04021ee-904f-4b65-81af-f5722fa6f3cf.jpg",
+            "alt": "Racehorse Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03027_CONCRETE_8a6cfb7c-9838-43eb-859d-1ebc6b1a4f5f.jpg",
+            "alt": "Racehorse Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 178
+  },
+  {
+    "id": "athletic-zipup-ash",
+    "slug": "athletic-zipup-ash",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3640_Concrete.jpg",
+            "alt": "Athletic Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3644_Concrete.jpg",
+            "alt": "Athletic Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 179
+  },
+  {
+    "id": "athletic-zipup-flint",
+    "slug": "athletic-zipup-flint",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3559_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3592_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3560_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 180
+  },
+  {
+    "id": "athletic-zipup-navy",
+    "slug": "athletic-zipup-navy",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3596_Concrete.jpg",
+            "alt": "Athletic Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3601_Concrete.jpg",
+            "alt": "Athletic Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 181
+  },
+  {
+    "id": "athletic-barbed-zipup-ash",
+    "slug": "athletic-barbed-zipup-ash",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6652_45-2.png",
+            "alt": "Athletic Barbed Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6653_45-2.png",
+            "alt": "Athletic Barbed Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00117_copy_4590027a-41a5-4c1c-b461-891fd146d1fd.jpg",
+            "alt": "Athletic Barbed Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 182
+  },
+  {
+    "id": "athletic-barbed-zipup-coal",
+    "slug": "athletic-barbed-zipup-coal",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 3399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_82f78665-dafe-4e7a-900c-57d94d75e3d9.png",
+            "alt": "Athletic Barbed Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6688_45-2.png",
+            "alt": "Athletic Barbed Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00091_copy.jpg",
+            "alt": "Athletic Barbed Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 183
+  },
+  {
+    "id": "athletic-barbed-zipup-crimson",
+    "slug": "athletic-barbed-zipup-crimson",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTNEW.png",
+            "alt": "Athletic Barbed Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_df915455-6b9d-429d-ad0f-87590fad8c58.png",
+            "alt": "Athletic Barbed Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00244_copy.jpg",
+            "alt": "Athletic Barbed Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 184
+  },
+  {
+    "id": "athletic-barbed-zipup-heather",
+    "slug": "athletic-barbed-zipup-heather",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6633_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6635_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6638_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 185
+  },
+  {
+    "id": "athletic-barbed-zipup-pine",
+    "slug": "athletic-barbed-zipup-pine",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in pine. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Pine",
+        "slug": "pine",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02920_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02926_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02922_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 186
+  },
+  {
+    "id": "fossil-zipup-coal",
+    "slug": "fossil-zipup-coal",
+    "name": "Fossil Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Fossil Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02956_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02959_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02957_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 187
+  },
+  {
+    "id": "athletic-zipup-sand-1",
+    "slug": "athletic-zipup-sand-1",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01785_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01792_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-g1gho56jbWJUAHD.jpg",
+            "alt": "Athletic Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 188
+  },
+  {
+    "id": "racehorse-pullover-coal",
+    "slug": "racehorse-pullover-coal",
+    "name": "Racehorse Pullover",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Racehorse Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02823_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02825_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02827_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 189
+  },
+  {
+    "id": "pony-pullover-coal",
+    "slug": "pony-pullover-coal",
+    "name": "Pony Pullover",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Pony Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02797_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02801_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02799_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 190
+  },
+  {
+    "id": "athletic-barbed-pullover-coal",
+    "slug": "athletic-barbed-pullover-coal",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6934_45-2_3e673157-fccc-447c-9d49-8e15e3c7d404.png",
+            "alt": "Athletic Barbed Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6935_45-2_8b4da1f5-28f5-48a8-8632-a27f8c7fb56e.png",
+            "alt": "Athletic Barbed Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01788_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 191
+  },
+  {
+    "id": "pony-zipup-coal",
+    "slug": "pony-zipup-coal",
+    "name": "Pony Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Pony Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02971_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02976_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02972_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 192
+  },
+  {
+    "id": "horseshoe-zipup-coal",
+    "slug": "horseshoe-zipup-coal",
+    "name": "Horseshoe Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Horseshoe Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02869_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02874_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02871_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 193
+  },
+  {
+    "id": "athletic-barbed-pullover-ash",
+    "slug": "athletic-barbed-pullover-ash",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7048_45-2.png",
+            "alt": "Athletic Barbed Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7052_45-2.png",
+            "alt": "Athletic Barbed Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00111_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 194
+  },
+  {
+    "id": "athletic-barbed-pullover-heather-grey",
+    "slug": "athletic-barbed-pullover-heather-grey",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in heather grey. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather Grey",
+        "slug": "heather-grey",
+        "swatch": "#a6a5a1",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6977_45-2_1692483b-abe7-4cfc-89aa-44f41c3ce261.png",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6978_45-2_eec53be0-bf07-4d6b-a2d2-09ddf57052f7.png",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00315_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 195
+  },
+  {
+    "id": "athletic-barbed-pullover-crimson",
+    "slug": "athletic-barbed-pullover-crimson",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7012_45-2_74be4b32-75b9-45ba-b264-ea7f7a1f7c82.png",
+            "alt": "Athletic Barbed Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7015_45-2_bab1dfe3-7b3f-42b8-b90b-4d426521e22c.png",
+            "alt": "Athletic Barbed Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01061_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 196
+  },
+  {
+    "id": "athletic-zipup-thermal",
+    "slug": "athletic-zipup-thermal",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in thermal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Thermal",
+        "slug": "thermal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5433_CONCRETE_a9bccfb8-7c37-484d-b1b4-ac076d8a2cda.jpg",
+            "alt": "Athletic Zipup, Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5440_concrete.jpg",
+            "alt": "Athletic Zipup, Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5435_CONCRETE_4c4fba98-ec02-4d32-83b2-198cfd7a7559.jpg",
+            "alt": "Athletic Zipup, Thermal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 197
+  },
+  {
+    "id": "pumpkin-patch-pullover-coal-orange",
+    "slug": "pumpkin-patch-pullover-coal-orange",
+    "name": "Pumpkin Patch Pullover",
+    "category": "hoodies",
+    "price": 3099,
+    "currency": "USD",
+    "description": "Pumpkin Patch Pullover in coal/orange. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal/Orange",
+        "slug": "coal-orange",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1589_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1593_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1590_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 198
+  },
+  {
+    "id": "blank-zipup-coal",
+    "slug": "blank-zipup-coal",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_49882_CONCRETE.jpg",
+            "alt": "Blank Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4888_1__CONCRETE.jpg",
+            "alt": "Blank Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00355_copy.jpg",
+            "alt": "Blank Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 199
+  },
+  {
+    "id": "cheetah-zipup-safari",
+    "slug": "cheetah-zipup-safari",
+    "name": "Cheetah Zipup",
+    "category": "hoodies",
+    "price": 2999,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Cheetah Zipup in safari. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Safari",
+        "slug": "safari",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2261_Concrete.jpg",
+            "alt": "Cheetah Zipup, Safari",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2268_Concrete.jpg",
+            "alt": "Cheetah Zipup, Safari",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00479_copy_b0174580-9527-4b16-b4bb-c9a836cc2b61.jpg",
+            "alt": "Cheetah Zipup, Safari",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 200
+  },
+  {
+    "id": "cheetah-zipup-coal",
+    "slug": "cheetah-zipup-coal",
+    "name": "Cheetah Zipup",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Cheetah Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2278_Concrete.jpg",
+            "alt": "Cheetah Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2282_Concrete.jpg",
+            "alt": "Cheetah Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00513_copy_d5a6d217-62d7-4455-a08f-240f4e184d0a.jpg",
+            "alt": "Cheetah Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 201
+  },
+  {
+    "id": "blank-zipup-sand",
+    "slug": "blank-zipup-sand",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4975_CONCRETE.jpg",
+            "alt": "Blank Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4982_CONCRETE.jpg",
+            "alt": "Blank Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00459_copy.jpg",
+            "alt": "Blank Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 202
+  },
+  {
+    "id": "blank-zipup-baby-pink",
+    "slug": "blank-zipup-baby-pink",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in baby pink. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Baby Pink",
+        "slug": "baby-pink",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4930_CONCRETE.jpg",
+            "alt": "Blank Zipup, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4944_CONCRETE.jpg",
+            "alt": "Blank Zipup, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01095_copy.jpg",
+            "alt": "Blank Zipup, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 203
+  },
+  {
+    "id": "blank-zipup-navy",
+    "slug": "blank-zipup-navy",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4851_CONCRETE.jpg",
+            "alt": "Blank Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4861_CONCRETE.jpg",
+            "alt": "Blank Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00124_copy_e2733fc2-22f2-4771-9037-83e0637a1fc5.jpg",
+            "alt": "Blank Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 204
+  },
+  {
+    "id": "blank-zipup-mocha",
+    "slug": "blank-zipup-mocha",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in mocha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mocha",
+        "slug": "mocha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4962_CONCRETE.jpg",
+            "alt": "Blank Zipup, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4968_CONCRETE.jpg",
+            "alt": "Blank Zipup, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00716_copy.jpg",
+            "alt": "Blank Zipup, Mocha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 205
+  },
+  {
+    "id": "blank-zipup-crimson",
+    "slug": "blank-zipup-crimson",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4866_CONCRETE_13297344-ea76-489e-bbe7-6c7df92e953b.jpg",
+            "alt": "Blank Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4876_CONCRETE_588b5f79-5007-496a-a3f1-5a0746ffb602.jpg",
+            "alt": "Blank Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00908_copy.jpg",
+            "alt": "Blank Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 206
+  },
+  {
+    "id": "blank-zipup-ash",
+    "slug": "blank-zipup-ash",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5007_CONCRETE.jpg",
+            "alt": "Blank Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5020_CONCRETE.jpg",
+            "alt": "Blank Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00387_copy.jpg",
+            "alt": "Blank Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 207
+  },
+  {
+    "id": "ribbed-knit-pullover-coal",
+    "slug": "ribbed-knit-pullover-coal",
+    "name": "Ribbed Knit Pullover",
+    "category": "hoodies",
+    "price": 2299,
+    "currency": "USD",
+    "description": "Ribbed Knit Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0892_Concrete.jpg",
+            "alt": "Ribbed Knit Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0898_Concrete.jpg",
+            "alt": "Ribbed Knit Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 208
+  },
+  {
+    "id": "leftbehind-college-pullover-ash",
+    "slug": "leftbehind-college-pullover-ash",
+    "name": "Leftbehind College Pullover",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Leftbehind College Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1223_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1236_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 209
+  },
+  {
+    "id": "leftbehind-college-pullover-navy",
+    "slug": "leftbehind-college-pullover-navy",
+    "name": "Leftbehind College Pullover",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Leftbehind College Pullover in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1197_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1209_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1201_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 210
+  },
+  {
+    "id": "leftbehind-college-pullover-coal",
+    "slug": "leftbehind-college-pullover-coal",
+    "name": "Leftbehind College Pullover",
+    "category": "hoodies",
+    "price": 2999,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Leftbehind College Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1228_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1229_concrete.jpg",
+            "alt": "Leftbehind College Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 211
+  },
+  {
+    "id": "pumpkin-patch-pullover-orange-white",
+    "slug": "pumpkin-patch-pullover-orange-white",
+    "name": "Pumpkin Patch Pullover",
+    "category": "hoodies",
+    "price": 3499,
+    "currency": "USD",
+    "description": "Pumpkin Patch Pullover in orange/white. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Orange/White",
+        "slug": "orange-white",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1600_Concrete_6a36f7a0-8b0e-45f3-bc70-63ee085f9c4a.jpg",
+            "alt": "Pumpkin Patch Pullover, Orange/White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1604_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Orange/White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1602_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Orange/White",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 212
+  },
+  {
+    "id": "pumpkin-patch-pullover-coal-coal",
+    "slug": "pumpkin-patch-pullover-coal-coal",
+    "name": "Pumpkin Patch Pullover",
+    "category": "hoodies",
+    "price": 3099,
+    "currency": "USD",
+    "description": "Pumpkin Patch Pullover in coal/coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal/Coal",
+        "slug": "coal-coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1568_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1576_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1569_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 213
+  },
+  {
+    "id": "missing-bat-pullover-ash",
+    "slug": "missing-bat-pullover-ash",
+    "name": "Missing Bat Pullover",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Bat Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6153_concrete.jpg",
+            "alt": "Missing Bat Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6156_concrete.jpg",
+            "alt": "Missing Bat Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 214
+  },
+  {
+    "id": "missing-bat-pullover-coal",
+    "slug": "missing-bat-pullover-coal",
+    "name": "Missing Bat Pullover",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Bat Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6142_concrete.jpg",
+            "alt": "Missing Bat Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6145_concrete.jpg",
+            "alt": "Missing Bat Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 215
+  },
+  {
+    "id": "missing-bat-pullover-crimson",
+    "slug": "missing-bat-pullover-crimson",
+    "name": "Missing Bat Pullover",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Bat Pullover in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3282_Concrete.jpg",
+            "alt": "Missing Bat Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3293_Concrete.jpg",
+            "alt": "Missing Bat Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 216
+  },
+  {
+    "id": "track-hoodie-crimson",
+    "slug": "track-hoodie-crimson",
+    "name": "Track Hoodie",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Track Hoodie in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6094_concrete.jpg",
+            "alt": "Track Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6100_concrete.jpg",
+            "alt": "Track Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/45_hoodie_b8c3deb5-2b31-4eb5-9729-801848fb7a4b.jpg",
+            "alt": "Track Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 217
+  },
+  {
+    "id": "track-hoodie-mocha",
+    "slug": "track-hoodie-mocha",
+    "name": "Track Hoodie",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Track Hoodie in mocha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mocha",
+        "slug": "mocha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6109_concrete.jpg",
+            "alt": "Track Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6114_concrete.jpg",
+            "alt": "Track Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/45_hoodie_78c79bf5-e4c1-4160-9ac8-b5d02a031e8d.jpg",
+            "alt": "Track Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 218
+  },
+  {
+    "id": "track-hoodie-sand",
+    "slug": "track-hoodie-sand",
+    "name": "Track Hoodie",
+    "category": "hoodies",
+    "price": 2799,
+    "currency": "USD",
+    "description": "Track Hoodie in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6074_concrete.jpg",
+            "alt": "Track Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6083_concrete.jpg",
+            "alt": "Track Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/45_hoodie_7a68e177-da1e-4bc2-aed4-b2051d05ad0d.jpg",
+            "alt": "Track Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 219
+  },
+  {
+    "id": "track-hoodie-grape",
+    "slug": "track-hoodie-grape",
+    "name": "Track Hoodie",
+    "category": "hoodies",
+    "price": 2099,
+    "currency": "USD",
+    "description": "Track Hoodie in grape. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Grape",
+        "slug": "grape",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6116_concrete.jpg",
+            "alt": "Track Hoodie, Grape",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6118_concrete.jpg",
+            "alt": "Track Hoodie, Grape",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/45_hoodie_d1b346e5-5b57-472a-96ad-fd92bbc74c2e.jpg",
+            "alt": "Track Hoodie, Grape",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 220
+  },
+  {
+    "id": "track-hoodie-coal",
+    "slug": "track-hoodie-coal",
+    "name": "Track Hoodie",
+    "category": "hoodies",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Track Hoodie in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6126_concrete.jpg",
+            "alt": "Track Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6131_concrete.jpg",
+            "alt": "Track Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/45_hoodie.jpg",
+            "alt": "Track Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 221
+  },
+  {
+    "id": "embroidered-vine-pullover-coal",
+    "slug": "embroidered-vine-pullover-coal",
+    "name": "Embroidered Vine Pullover",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Embroidered Vine Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5862_concrete.jpg",
+            "alt": "Embroidered Vine Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5874_concrete.jpg",
+            "alt": "Embroidered Vine Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 222
+  },
+  {
+    "id": "embroidered-vine-zipup-coal",
+    "slug": "embroidered-vine-zipup-coal",
+    "name": "Embroidered Vine Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Embroidered Vine Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6035_concrete.jpg",
+            "alt": "Embroidered Vine Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6044_concrete.jpg",
+            "alt": "Embroidered Vine Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 223
+  },
+  {
+    "id": "blank-pullover-pink-1",
+    "slug": "blank-pullover-pink-1",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 3099,
+    "currency": "USD",
+    "description": "Blank Pullover in baby pink. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Baby Pink",
+        "slug": "baby-pink",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7386_concrete.jpg",
+            "alt": "Blank Pullover, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7389_concrete.jpg",
+            "alt": "Blank Pullover, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 224
+  },
+  {
+    "id": "blank-pullover-pink",
+    "slug": "blank-pullover-pink",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 2799,
+    "currency": "USD",
+    "description": "Blank Pullover in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7403_concrete.jpg",
+            "alt": "Blank Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7405_concrete.jpg",
+            "alt": "Blank Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 225
+  },
+  {
+    "id": "copy-of-blank-pullover-mocha",
+    "slug": "copy-of-blank-pullover-mocha",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Blank Pullover in mocha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mocha",
+        "slug": "mocha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7391_concrete.jpg",
+            "alt": "Blank Pullover, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7394_concrete.jpg",
+            "alt": "Blank Pullover, Mocha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 226
+  },
+  {
+    "id": "blank-pullover-purple",
+    "slug": "blank-pullover-purple",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Blank Pullover in purple. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Purple",
+        "slug": "purple",
+        "swatch": "#6e5a8c",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1557_concrete.jpg",
+            "alt": "Blank Pullover, Purple",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1566_concrete.jpg",
+            "alt": "Blank Pullover, Purple",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-wLHKZpvIhzRAh.jpg",
+            "alt": "Blank Pullover, Purple",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 227
+  },
+  {
+    "id": "blank-pullover-ash",
+    "slug": "blank-pullover-ash",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Blank Pullover in overwashed navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Overwashed Navy",
+        "slug": "overwashed-navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7397_concrete.jpg",
+            "alt": "Blank Pullover, Overwashed Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7400_concrete.jpg",
+            "alt": "Blank Pullover, Overwashed Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-lDUwEvFyK51yh.jpg",
+            "alt": "Blank Pullover, Overwashed Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 228
+  },
+  {
+    "id": "blank-pullover-coal-1",
+    "slug": "blank-pullover-coal-1",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Blank Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7409_concrete.jpg",
+            "alt": "Blank Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7411_concrete.jpg",
+            "alt": "Blank Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 229
+  },
+  {
+    "id": "blank-pullover-coal",
+    "slug": "blank-pullover-coal",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Blank Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7422_concrete.jpg",
+            "alt": "Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7426_concrete.jpg",
+            "alt": "Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 230
+  },
+  {
+    "id": "blank-pullover-sand",
+    "slug": "blank-pullover-sand",
+    "name": "Blank Pullover",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Blank Pullover in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7414_concrete.jpg",
+            "alt": "Blank Pullover, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7416_concrete.jpg",
+            "alt": "Blank Pullover, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 231
+  },
+  {
+    "id": "missing-patch-pullover-flint",
+    "slug": "missing-patch-pullover-flint",
+    "name": "Missing Patch Pullover",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Patch Pullover in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5028_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5034_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5033_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 232
+  },
+  {
+    "id": "missing-patch-pullover-ash",
+    "slug": "missing-patch-pullover-ash",
+    "name": "Missing Patch Pullover",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Patch Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5059_CONCRETE_b0492f44-3de7-4164-af16-21cb547fb7e7.jpg",
+            "alt": "Missing Patch Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5070_CONCRETE_7e6ce1f4-0c21-43a0-8b00-a11df760bd5f.jpg",
+            "alt": "Missing Patch Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5062_CONCRETE_d4a05ef4-6e86-4090-83d4-33a94ed2f9e6.jpg",
+            "alt": "Missing Patch Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 233
+  },
+  {
+    "id": "missing-patch-pullover-purple",
+    "slug": "missing-patch-pullover-purple",
+    "name": "Missing Patch Pullover",
+    "category": "hoodies",
+    "price": 2399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Patch Pullover in purple. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Purple",
+        "slug": "purple",
+        "swatch": "#6e5a8c",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5076_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Purple",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5083_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Purple",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5080_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Purple",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 234
+  },
+  {
+    "id": "missing-patch-pullover-crimson",
+    "slug": "missing-patch-pullover-crimson",
+    "name": "Missing Patch Pullover",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Patch Pullover in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5089_CONCRETE_65d7afff-991c-4694-9feb-f5cfa2a25790.jpg",
+            "alt": "Missing Patch Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5098_CONCRETE_d09d8733-0b9e-47c3-8b9e-f3a64a523775.jpg",
+            "alt": "Missing Patch Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01820_copy.jpg",
+            "alt": "Missing Patch Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 235
+  },
+  {
+    "id": "missing-patch-pullover-coal",
+    "slug": "missing-patch-pullover-coal",
+    "name": "Missing Patch Pullover",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Missing Patch Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5043_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_5051_CONCRETE.jpg",
+            "alt": "Missing Patch Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01950_copy.jpg",
+            "alt": "Missing Patch Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 236
+  },
+  {
+    "id": "masked-hoodie-baby-pink",
+    "slug": "masked-hoodie-baby-pink",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in baby pink. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Baby Pink",
+        "slug": "baby-pink",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9636_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9639_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9644_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 237
+  },
+  {
+    "id": "knitted-pullover-coal",
+    "slug": "knitted-pullover-coal",
+    "name": "Knitted Pullover",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Knitted Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5411_concrete.jpg",
+            "alt": "Knitted Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5419_concrete.jpg",
+            "alt": "Knitted Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5412_concrete.jpg",
+            "alt": "Knitted Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 238
+  },
+  {
+    "id": "masked-hoodie-navy",
+    "slug": "masked-hoodie-navy",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 3399,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9556_CONCRETE_0c8bfcae-b956-4753-b135-901c3c2bb5d6.jpg",
+            "alt": "Masked Hoodie, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9565_CONCRETE_2c4d14c2-cf41-4706-8a69-d3dc51872713.jpg",
+            "alt": "Masked Hoodie, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00294_copy.jpg",
+            "alt": "Masked Hoodie, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 239
+  },
+  {
+    "id": "masked-hoodie-crimson-1",
+    "slug": "masked-hoodie-crimson-1",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9120_CONCRETE_4ee47795-37d9-4bef-997b-383ca819d7cf.jpg",
+            "alt": "Masked Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9121_CONCRETE_eff4207c-2eaf-467e-9aea-927311fb8845.jpg",
+            "alt": "Masked Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9124_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 240
+  },
+  {
+    "id": "masked-hoodie-mocha",
+    "slug": "masked-hoodie-mocha",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 3199,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in mocha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mocha",
+        "slug": "mocha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9529_CONCRETE_402d6bfc-5513-483b-8a7a-2b47cc624141.jpg",
+            "alt": "Masked Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9543_CONCRETE_ab5d25da-b0f4-4e23-9a95-ccc9204e66ae.jpg",
+            "alt": "Masked Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9549_2__CONCRETE_203e7a7a-3c1f-4e9d-8408-1151525def4f.jpg",
+            "alt": "Masked Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 241
+  },
+  {
+    "id": "masked-hoodie-ash-1",
+    "slug": "masked-hoodie-ash-1",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_95333_CONCRETE_73375b24-3024-4ca5-9ed4-b0179391ebcd.jpg",
+            "alt": "Masked Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_95344_CONCRETE_e71358d5-bfd2-43d9-ad3a-6ce35affc243.jpg",
+            "alt": "Masked Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00874_copy_1fa4f722-e20c-41f4-9a84-f6457db59068.jpg",
+            "alt": "Masked Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 242
+  },
+  {
+    "id": "masked-hoodie-coal",
+    "slug": "masked-hoodie-coal",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_954244_CONCRETE_89088d83-e1f0-4b25-bfbf-3b1d8e397154.jpg",
+            "alt": "Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9110_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01071_copy_24b1fd47-5108-45cf-8790-ee0493a695c5.jpg",
+            "alt": "Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 243
+  },
+  {
+    "id": "masked-hoodie-creme",
+    "slug": "masked-hoodie-creme",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in creme. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Creme",
+        "slug": "creme",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6201_concrete.jpg",
+            "alt": "Masked Hoodie, Creme",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6205_concrete.jpg",
+            "alt": "Masked Hoodie, Creme",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 244
+  },
+  {
+    "id": "masked-hoodie-pine-1",
+    "slug": "masked-hoodie-pine-1",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9574_CONCRETE_0a0f7d01-3aa0-450c-8c9f-4e5fc4081aba.jpg",
+            "alt": "Masked Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9580_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9573_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 245
+  },
+  {
+    "id": "masked-hoodie-sand",
+    "slug": "masked-hoodie-sand",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2999,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9625_CONCRETE_a761d640-ea36-455d-a5ad-a904f6c6472d.jpg",
+            "alt": "Masked Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9631_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00942_copy_ad354acd-729e-4bb5-941b-38d707b3472a.jpg",
+            "alt": "Masked Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 246
+  },
+  {
+    "id": "womens-cropped-zip-coal",
+    "slug": "womens-cropped-zip-coal",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5998_concrete.jpg",
+            "alt": "Womens Cropped Zip, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6003_concrete.jpg",
+            "alt": "Womens Cropped Zip, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6000_concrete.jpg",
+            "alt": "Womens Cropped Zip, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 247
+  },
+  {
+    "id": "womens-cropped-zip-baby-pink",
+    "slug": "womens-cropped-zip-baby-pink",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in baby pink. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Baby Pink",
+        "slug": "baby-pink",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9893_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9903_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9909_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Baby Pink",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 248
+  },
+  {
+    "id": "womens-cropped-zip-ash",
+    "slug": "womens-cropped-zip-ash",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9931_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9935_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 249
+  },
+  {
+    "id": "womens-cropped-zip-crimson",
+    "slug": "womens-cropped-zip-crimson",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9951_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9953_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 250
+  },
+  {
+    "id": "womens-cropped-zip-flint",
+    "slug": "womens-cropped-zip-flint",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9915_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9918_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9920_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 251
+  },
+  {
+    "id": "womens-cropped-zip-heather",
+    "slug": "womens-cropped-zip-heather",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9880_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9887_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9881_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 252
+  },
+  {
+    "id": "womens-cropped-zip-navy",
+    "slug": "womens-cropped-zip-navy",
+    "name": "Womens Cropped Zip",
+    "category": "hoodies",
+    "price": 3399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Womens Cropped Zip in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9940_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9946_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9941_Concrete.jpg",
+            "alt": "Womens Cropped Zip, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 253
+  },
+  {
+    "id": "athletic-barbed-pullover-pine",
+    "slug": "athletic-barbed-pullover-pine",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in pine. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Pine",
+        "slug": "pine",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8541_CONCRETE.jpg",
+            "alt": "Athletic Barbed Pullover, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8546_CONCRETE.jpg",
+            "alt": "Athletic Barbed Pullover, Pine",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 254
+  },
+  {
+    "id": "biker-hoodie-ash",
+    "slug": "biker-hoodie-ash",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 2699,
+    "currency": "USD",
+    "description": "Biker Hoodie in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8975_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8983_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-RktR3JOH5QR8.jpg",
+            "alt": "Biker Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 255
+  },
+  {
+    "id": "biker-hoodie-coal",
+    "slug": "biker-hoodie-coal",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Biker Hoodie in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9030_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9043_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-rG8VME9nAND.jpg",
+            "alt": "Biker Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 256
+  },
+  {
+    "id": "biker-hoodie-crimson",
+    "slug": "biker-hoodie-crimson",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 2999,
+    "currency": "USD",
+    "description": "Biker Hoodie in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8957_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8970_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-9U6sBvR6876_1.jpg",
+            "alt": "Biker Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 257
+  },
+  {
+    "id": "biker-hoodie-flint",
+    "slug": "biker-hoodie-flint",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Biker Hoodie in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9062_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9069_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-Ft2p1ledjUR.jpg",
+            "alt": "Biker Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 258
+  },
+  {
+    "id": "biker-hoodie-heather-grey",
+    "slug": "biker-hoodie-heather-grey",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 2599,
+    "currency": "USD",
+    "description": "Biker Hoodie in heather grey. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather Grey",
+        "slug": "heather-grey",
+        "swatch": "#a6a5a1",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9107_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9111_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-YXKyZCuaAN52yLpL.jpg",
+            "alt": "Biker Hoodie, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 259
+  },
+  {
+    "id": "biker-hoodie-mocha",
+    "slug": "biker-hoodie-mocha",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Biker Hoodie in mocha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mocha",
+        "slug": "mocha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9090_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9091_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-atwgCxtEsEw.jpg",
+            "alt": "Biker Hoodie, Mocha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 260
+  },
+  {
+    "id": "biker-hoodie-sand",
+    "slug": "biker-hoodie-sand",
+    "name": "Biker Hoodie",
+    "category": "hoodies",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Biker Hoodie in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A8997_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A9014_CONCRETE.jpg",
+            "alt": "Biker Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-wcSObdx1EK31A.jpg",
+            "alt": "Biker Hoodie, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 261
+  },
+  {
+    "id": "summit-zipup-coal",
+    "slug": "summit-zipup-coal",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 2599,
+    "currency": "USD",
+    "description": "Summit Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00352_CONCRETE.jpg",
+            "alt": "Summit Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00360_CONCRETE.jpg",
+            "alt": "Summit Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-0miRZFhwgJu.jpg",
+            "alt": "Summit Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 262
+  },
+  {
+    "id": "summit-zipup-coal-thermal",
+    "slug": "summit-zipup-coal-thermal",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Summit Zipup in coal/thermal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal/Thermal",
+        "slug": "coal-thermal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00384_CONCRETE.jpg",
+            "alt": "Summit Zipup, Coal/Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00391_CONCRETE.jpg",
+            "alt": "Summit Zipup, Coal/Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-0zdFDbR5z8gkGD.jpg",
+            "alt": "Summit Zipup, Coal/Thermal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 263
+  },
+  {
+    "id": "summit-zipup-ash",
+    "slug": "summit-zipup-ash",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Summit Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00367_CONCRETE_a173b71f-3b41-4fd9-a47e-9e1850c439e6.jpg",
+            "alt": "Summit Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00373_CONCRETE.jpg",
+            "alt": "Summit Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-lTNaBJF0C5y7931C.jpg",
+            "alt": "Summit Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 264
+  },
+  {
+    "id": "summit-zipup-bleu",
+    "slug": "summit-zipup-bleu",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Summit Zipup in bleu. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Bleu",
+        "slug": "bleu",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00273_CONCRETE.jpg",
+            "alt": "Summit Zipup, Bleu",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00281_CONCRETE.jpg",
+            "alt": "Summit Zipup, Bleu",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-Cb90ce0EkF.jpg",
+            "alt": "Summit Zipup, Bleu",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 265
+  },
+  {
+    "id": "summit-zipup-crimson",
+    "slug": "summit-zipup-crimson",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Summit Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00256_CONCRETE.jpg",
+            "alt": "Summit Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00263_CONCRETE.jpg",
+            "alt": "Summit Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-vFmoeGomEFwd7dH.jpg",
+            "alt": "Summit Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 266
+  },
+  {
+    "id": "summit-zipup-flint",
+    "slug": "summit-zipup-flint",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 2799,
+    "currency": "USD",
+    "description": "Summit Zipup in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00288_CONCRETE.jpg",
+            "alt": "Summit Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00295_CONCRETE.jpg",
+            "alt": "Summit Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-57axIzn91P1WpCp.jpg",
+            "alt": "Summit Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 267
+  },
+  {
+    "id": "summit-zipup-heather-grey",
+    "slug": "summit-zipup-heather-grey",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Summit Zipup in heather grey. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather Grey",
+        "slug": "heather-grey",
+        "swatch": "#a6a5a1",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00304_CONCRETE.jpg",
+            "alt": "Summit Zipup, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00309_CONCRETE.jpg",
+            "alt": "Summit Zipup, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-vDNoHh07fuY6jbBN.jpg",
+            "alt": "Summit Zipup, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 268
+  },
+  {
+    "id": "summit-zipup-pine",
+    "slug": "summit-zipup-pine",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 2499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Summit Zipup in pine. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Pine",
+        "slug": "pine",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00334_CONCRETE.jpg",
+            "alt": "Summit Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00343_CONCRETE.jpg",
+            "alt": "Summit Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-KansKqORLUXw.jpg",
+            "alt": "Summit Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 269
+  },
+  {
+    "id": "summit-zipup-white",
+    "slug": "summit-zipup-white",
+    "name": "Summit Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Summit Zipup in white. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "White",
+        "slug": "white",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00318_CONCRETE.jpg",
+            "alt": "Summit Zipup, White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00327_CONCRETE.jpg",
+            "alt": "Summit Zipup, White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-tKR32WA3MlAuz.jpg",
+            "alt": "Summit Zipup, White",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 270
+  },
+  {
+    "id": "summit-masked-hoodie-ash",
+    "slug": "summit-masked-hoodie-ash",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 2299,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00636_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00640_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-51BvgzLHCo.jpg",
+            "alt": "Summit Masked Hoodie, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 271
+  },
+  {
+    "id": "summit-masked-hoodie-bleu",
+    "slug": "summit-masked-hoodie-bleu",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in bleu. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Bleu",
+        "slug": "bleu",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00691_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Bleu",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00695_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Bleu",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-gL3cpceS3BH3FW.jpg",
+            "alt": "Summit Masked Hoodie, Bleu",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 272
+  },
+  {
+    "id": "summit-masked-hoodie-coal",
+    "slug": "summit-masked-hoodie-coal",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 2599,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00698_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00704_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-antonkHOqgEBk.jpg",
+            "alt": "Summit Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 273
+  },
+  {
+    "id": "summit-masked-hoodie-coal-thermal",
+    "slug": "summit-masked-hoodie-coal-thermal",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in coal/thermal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal/Thermal",
+        "slug": "coal-thermal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00627_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Coal/Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00630_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Coal/Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-8jrGGc4e2T4noa.jpg",
+            "alt": "Summit Masked Hoodie, Coal/Thermal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 274
+  },
+  {
+    "id": "summit-masked-hoodie-crimson",
+    "slug": "summit-masked-hoodie-crimson",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00684_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00689_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-nBvtIbjdl4UjS.jpg",
+            "alt": "Summit Masked Hoodie, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 275
+  },
+  {
+    "id": "summit-masked-hoodie-flint",
+    "slug": "summit-masked-hoodie-flint",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 2699,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00664_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00671_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-9evYaXagZqC.jpg",
+            "alt": "Summit Masked Hoodie, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 276
+  },
+  {
+    "id": "summit-masked-hoodie-heather-grey",
+    "slug": "summit-masked-hoodie-heather-grey",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in heather grey. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather Grey",
+        "slug": "heather-grey",
+        "swatch": "#a6a5a1",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00654_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00660_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-llmwrAHPUlZ2RzU.jpg",
+            "alt": "Summit Masked Hoodie, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 277
+  },
+  {
+    "id": "summit-masked-hoodie-pine",
+    "slug": "summit-masked-hoodie-pine",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in pine. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Pine",
+        "slug": "pine",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00675_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00679_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-I251DrriWIjqgii.jpg",
+            "alt": "Summit Masked Hoodie, Pine",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 278
+  },
+  {
+    "id": "summit-masked-hoodie-white",
+    "slug": "summit-masked-hoodie-white",
+    "name": "Summit Masked Hoodie",
+    "category": "hoodies",
+    "price": 3099,
+    "currency": "USD",
+    "description": "Summit Masked Hoodie in white. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "White",
+        "slug": "white",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00645_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00649_CONCRETE.jpg",
+            "alt": "Summit Masked Hoodie, White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-La8MZKZCUm.jpg",
+            "alt": "Summit Masked Hoodie, White",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 279
+  },
+  {
+    "id": "mended-zipup-coal",
+    "slug": "mended-zipup-coal",
+    "name": "Mended Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Mended Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02946_CONCRETE.jpg",
+            "alt": "Mended Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02950_CONCRETE.jpg",
+            "alt": "Mended Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02947_CONCRETE.jpg",
+            "alt": "Mended Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 280
+  },
+  {
+    "id": "untitled-aug9_16-38",
+    "slug": "untitled-aug9_16-38",
+    "name": "Barbed Wire Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Barbed Wire Zipup in remastered. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Remastered",
+        "slug": "remastered",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FullSizeRender_3ee609fc-63ae-4034-b866-85a755bfce78.jpg",
+            "alt": "Barbed Wire Zipup, Remastered",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FullSizeRender_dcb135ec-6689-448e-9ce3-cab7d9b694d2.jpg",
+            "alt": "Barbed Wire Zipup, Remastered",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/F6A3ADB9-8C3F-44D3-BDD0-AEE8EFEE438A.jpg",
+            "alt": "Barbed Wire Zipup, Remastered",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 281
+  },
+  {
+    "id": "masked-hoodie-noir",
+    "slug": "masked-hoodie-noir",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_954244_1__CONCRETE.jpg",
+            "alt": "Masked Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9110_1__CONCRETE.jpg",
+            "alt": "Masked Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01027_copy_12d74ce1-451d-49bb-9171-c480e5842cb4.jpg",
+            "alt": "Masked Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 282
+  },
+  {
+    "id": "nightmare-pullover-coal",
+    "slug": "nightmare-pullover-coal",
+    "name": "Nightmare Pullover",
+    "category": "hoodies",
+    "price": 2499,
+    "currency": "USD",
+    "description": "Nightmare Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/D217095C-1AB7-41D7-B2ED-247FB80F595E.png",
+            "alt": "Nightmare Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_bbbb82eb-4052-4da1-8470-944d827a1750.png",
+            "alt": "Nightmare Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_b0e2049d-f366-4942-a06f-143ab6db33ca.png",
+            "alt": "Nightmare Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 283
+  },
+  {
+    "id": "faces-pullover-coal",
+    "slug": "faces-pullover-coal",
+    "name": "Faces Pullover",
+    "category": "hoodies",
+    "price": 2799,
+    "currency": "USD",
+    "description": "Faces Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_d8a9b2f2-8109-41f4-a3c4-b8421ff27dd3.png",
+            "alt": "Faces Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_39bac5ce-5456-4337-bb5e-d79f45473d22.png",
+            "alt": "Faces Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_3dfc4d70-1897-4178-bf99-7ddc7c478ba1.png",
+            "alt": "Faces Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 284
+  },
+  {
+    "id": "resort-zipup-navy",
+    "slug": "resort-zipup-navy",
+    "name": "Resort Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Resort Zipup in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_c045064e-1554-48e4-8f83-3afdbfeb0006.png",
+            "alt": "Resort Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_721c169f-dfbc-47f4-9a8e-3b5c75d72bcd.png",
+            "alt": "Resort Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_7edbfb47-cf6d-4de6-be97-d48f5d6515e5.png",
+            "alt": "Resort Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 285
+  },
+  {
+    "id": "resort-zipup-heather",
+    "slug": "resort-zipup-heather",
+    "name": "Resort Zipup",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Resort Zipup in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_63236f67-fb25-4bd5-bba9-ae1cd887910b.png",
+            "alt": "Resort Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_5267ce5e-e38e-4a3b-9999-cc027eab7414.png",
+            "alt": "Resort Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/vertical_45_267c3cab-b27f-42b7-9382-80d1623d8778.png",
+            "alt": "Resort Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 286
+  },
+  {
+    "id": "double-layered-blank-zipup-camo",
+    "slug": "double-layered-blank-zipup-camo",
+    "name": "Double Layered Blank Zipup",
+    "category": "hoodies",
+    "price": 2499,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Double Layered Blank Zipup in camo. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Camo",
+        "slug": "camo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02811_45.png",
+            "alt": "Double Layered Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02828_45.png",
+            "alt": "Double Layered Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02817_45.png",
+            "alt": "Double Layered Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 287
+  },
+  {
+    "id": "snow-tribal-zipup-white",
+    "slug": "snow-tribal-zipup-white",
+    "name": "Snow Tribal Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Snow Tribal Zipup in white. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "White",
+        "slug": "white",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03199_45.png",
+            "alt": "Snow Tribal Zipup, White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03208_45.png",
+            "alt": "Snow Tribal Zipup, White",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03205_45.png",
+            "alt": "Snow Tribal Zipup, White",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 288
+  },
+  {
+    "id": "sport-track-hoodie-blk-ash",
+    "slug": "sport-track-hoodie-blk-ash",
+    "name": "Sport Track Hoodie",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Sport Track Hoodie in blk/ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Blk/Ash",
+        "slug": "blk-ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03301_45.png",
+            "alt": "Sport Track Hoodie, Blk/Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03311_45.png",
+            "alt": "Sport Track Hoodie, Blk/Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03302_45.png",
+            "alt": "Sport Track Hoodie, Blk/Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 289
+  },
+  {
+    "id": "sport-track-hoodie-wht-flint",
+    "slug": "sport-track-hoodie-wht-flint",
+    "name": "Sport Track Hoodie",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Sport Track Hoodie in wht/flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Wht/Flint",
+        "slug": "wht-flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03275-__45.png",
+            "alt": "Sport Track Hoodie, Wht/Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03295_45.png",
+            "alt": "Sport Track Hoodie, Wht/Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03288_45.png",
+            "alt": "Sport Track Hoodie, Wht/Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 290
+  },
+  {
+    "id": "masked-hoodie-matcha",
+    "slug": "masked-hoodie-matcha",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in matcha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Matcha",
+        "slug": "matcha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_95113_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Matcha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9114_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Matcha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9117_1_CONCRETE.jpg",
+            "alt": "Masked Hoodie, Matcha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 291
+  },
+  {
+    "id": "masked-hoodie-pine",
+    "slug": "masked-hoodie-pine",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in pine. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Pine",
+        "slug": "pine",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9586_CONCRETE_56318e0f-b1cd-41a3-a888-e0c6159b16a6.jpg",
+            "alt": "Masked Hoodie, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9597_CONCRETE_b4c41596-d434-4a7a-a19b-c36b9b2aa7ef.jpg",
+            "alt": "Masked Hoodie, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9588_CONCRETE_ab3d0984-90f4-40b8-bcd4-0395e1590f68.jpg",
+            "alt": "Masked Hoodie, Pine",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 292
+  },
+  {
+    "id": "ruin-zipup-blue",
+    "slug": "ruin-zipup-blue",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in blue. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9485_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9493_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9501_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Blue",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 293
+  },
+  {
+    "id": "ruin-zipup-sand",
+    "slug": "ruin-zipup-sand",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9204_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9210_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9215_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 294
+  },
+  {
+    "id": "ruin-zipup-dawn",
+    "slug": "ruin-zipup-dawn",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in dawn. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dawn",
+        "slug": "dawn",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9159_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dawn",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9163_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dawn",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9166_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dawn",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 295
+  },
+  {
+    "id": "ruin-zipup-cement",
+    "slug": "ruin-zipup-cement",
+    "name": "Ruin Zipup",
+    "category": "hoodies",
+    "price": 3399,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Zipup in cement. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Cement",
+        "slug": "cement",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9168_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Cement",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9177_CONCRETE.jpg",
+            "alt": "Ruin Zipup, Cement",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9184_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Cement",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 296
+  },
+  {
+    "id": "ruin-pullover-ash",
+    "slug": "ruin-pullover-ash",
+    "name": "Ruin Pullover",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Ruin Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9506.jpg",
+            "alt": "Ruin Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9517.jpg",
+            "alt": "Ruin Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9507.jpg",
+            "alt": "Ruin Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 297
+  },
+  {
+    "id": "masked-hoodie-heather",
+    "slug": "masked-hoodie-heather",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9613_CONCRETE_784f45b5-76ba-414b-8d95-3b3bf0c7a082.jpg",
+            "alt": "Masked Hoodie, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9619_CONCRETE_f4fb4d2e-c69c-4218-9a1e-daff036445f3.jpg",
+            "alt": "Masked Hoodie, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01010_copy_10c74d0f-8b0a-44ae-8fb6-7dca9753eb3f.jpg",
+            "alt": "Masked Hoodie, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 298
+  },
+  {
+    "id": "double-layered-canvas-hoodie-noir",
+    "slug": "double-layered-canvas-hoodie-noir",
+    "name": "Double Layered Canvas Hoodie",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 10400,
+    "currency": "USD",
+    "description": "Double Layered Canvas Hoodie in noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7909_45-2.png",
+            "alt": "Double Layered Canvas Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7925_45-2.png",
+            "alt": "Double Layered Canvas Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7922_45-2.png",
+            "alt": "Double Layered Canvas Hoodie, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 299
+  },
+  {
+    "id": "ruin-masked-hoodie-coal",
+    "slug": "ruin-masked-hoodie-coal",
+    "name": "Ruin Masked Hoodie",
+    "category": "hoodies",
+    "price": 3199,
+    "compareAtPrice": 10200,
+    "currency": "USD",
+    "description": "Ruin Masked Hoodie in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/COALMASKEDBACK.png",
+            "alt": "Ruin Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/COALMASKEDRUIN.png",
+            "alt": "Ruin Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/COALMASKEDRUINFRONTDETAIL_a0716a5a-fc45-4e63-92b1-f1b05f9edade.png",
+            "alt": "Ruin Masked Hoodie, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 300
+  },
+  {
+    "id": "ruin-masked-hoodie-heather",
+    "slug": "ruin-masked-hoodie-heather",
+    "name": "Ruin Masked Hoodie",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 10200,
+    "currency": "USD",
+    "description": "Ruin Masked Hoodie in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/MAKEDGREYFRONT.png",
+            "alt": "Ruin Masked Hoodie, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/MASKEDGREYBACK.png",
+            "alt": "Ruin Masked Hoodie, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/TOPFRONTDETAIL.png",
+            "alt": "Ruin Masked Hoodie, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 301
+  },
+  {
+    "id": "masked-hoodie-camo",
+    "slug": "masked-hoodie-camo",
+    "name": "Masked Hoodie",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 9600,
+    "currency": "USD",
+    "description": "Masked Hoodie in camo. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Camo",
+        "slug": "camo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/camo_masked_hoodie_front.png",
+            "alt": "Masked Hoodie, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACKCAMOMASKED.png",
+            "alt": "Masked Hoodie, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00013_copy_ee53c6bb-9b00-41c2-b450-8e1a47544274.jpg",
+            "alt": "Masked Hoodie, Camo",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 302
+  },
+  {
+    "id": "coated-zipup-waxed-noir",
+    "slug": "coated-zipup-waxed-noir",
+    "name": "Coated Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 8400,
+    "currency": "USD",
+    "description": "Coated Zipup in waxed noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Waxed Noir",
+        "slug": "waxed-noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9560.png",
+            "alt": "Coated Zipup, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9569.png",
+            "alt": "Coated Zipup, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01211_copy.jpg",
+            "alt": "Coated Zipup, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 303
+  },
+  {
+    "id": "reverse-coated-zipup-waxed-noir",
+    "slug": "reverse-coated-zipup-waxed-noir",
+    "name": "Reverse Coated Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 8400,
+    "currency": "USD",
+    "description": "Reverse Coated Zipup in waxed noir. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Waxed Noir",
+        "slug": "waxed-noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9549.png",
+            "alt": "Reverse Coated Zipup, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9557.png",
+            "alt": "Reverse Coated Zipup, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9553.png",
+            "alt": "Reverse Coated Zipup, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 304
+  },
+  {
+    "id": "cross-zipup-coal",
+    "slug": "cross-zipup-coal",
+    "name": "Cross Zipup",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Cross Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9365.png",
+            "alt": "Cross Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9370.png",
+            "alt": "Cross Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01124_copy.jpg",
+            "alt": "Cross Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 305
+  },
+  {
+    "id": "warden-pullover-cement",
+    "slug": "warden-pullover-cement",
+    "name": "Warden Pullover",
+    "category": "hoodies",
+    "price": 2699,
+    "currency": "USD",
+    "description": "Warden Pullover in cement. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Cement",
+        "slug": "cement",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/image_0b0d2cf8-f1ac-4f59-a6e6-3f6da6ba102a.jpg",
+            "alt": "Warden Pullover, Cement",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/image_27a4c5d6-b9fc-403f-b312-1ae8f31c1ce2.jpg",
+            "alt": "Warden Pullover, Cement",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/image_3b4f5914-396b-4967-b92a-90271752f30a.jpg",
+            "alt": "Warden Pullover, Cement",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 306
+  },
+  {
+    "id": "warden-pullover-coal",
+    "slug": "warden-pullover-coal",
+    "name": "Warden Pullover",
+    "category": "hoodies",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Warden Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/image_852424be-3069-4481-8e4a-a3b321e42062.jpg",
+            "alt": "Warden Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/image_a3b69736-2419-4d99-8116-da89015c2d7f.jpg",
+            "alt": "Warden Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/image_19c388e5-f002-4ae9-aaaf-343dacffff43.jpg",
+            "alt": "Warden Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 307
   }
 ];

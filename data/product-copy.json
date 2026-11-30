@@ -656,5 +656,482 @@
   },
   "handmedown-denim-patched-dirty-wash": {
     "price": 2699
+  },
+  "leather-patch-pullover-coal": {
+    "price": 2099
+  },
+  "blank-zipup-camo": {
+    "price": 3099
+  },
+  "slub-pullover-noir": {
+    "price": 2199
+  },
+  "knight-zipup-coal": {
+    "price": 2499
+  },
+  "fang-pullover-coal": {
+    "price": 2599
+  },
+  "rivet-pullover-coal": {
+    "price": 2599
+  },
+  "ruin-zipup-coal": {
+    "price": 2999
+  },
+  "lthdi-a": {
+    "price": 2999
+  },
+  "athletic-zipup-coal": {
+    "price": 2399
+  },
+  "slub-zipup-bone": {
+    "price": 2399
+  },
+  "slub-zipup-noir": {
+    "price": 2199
+  },
+  "blank-pullover-camo": {
+    "price": 2899
+  },
+  "grave-digging-knit-hoodie-noir": {
+    "price": 2499
+  },
+  "blank-zipup-flint": {
+    "price": 3099
+  },
+  "blank-zipup-heather": {
+    "price": 2699
+  },
+  "blank-zipup-matcha": {
+    "price": 3099
+  },
+  "ruin-zipup-ash": {
+    "price": 2999
+  },
+  "ruin-zipup-dusk": {
+    "price": 2899
+  },
+  "slub-pullover-bone": {
+    "price": 2299
+  },
+  "blank-zipup-bone": {
+    "price": 2299
+  },
+  "sport-track-hoodie-blk-blk": {
+    "price": 2699
+  },
+  "poem-pullover-coal": {
+    "price": 2699
+  },
+  "poem-zipup-coal": {
+    "price": 3299
+  },
+  "bunny-zipup-coal": {
+    "price": 2599
+  },
+  "bunny-pullover-coal": {
+    "price": 3499
+  },
+  "knight-pullover-coal": {
+    "price": 2299
+  },
+  "athletic-zipup-coal-ash": {
+    "price": 3299
+  },
+  "fossil-pullover-coal": {
+    "price": 2699
+  },
+  "athletic-zipup-crimson-1": {
+    "price": 3099
+  },
+  "racehorse-zipup-coal-1": {
+    "price": 3199
+  },
+  "athletic-zipup-ash": {
+    "price": 2899
+  },
+  "athletic-zipup-flint": {
+    "price": 3499
+  },
+  "athletic-zipup-navy": {
+    "price": 3199
+  },
+  "athletic-barbed-zipup-ash": {
+    "price": 2099
+  },
+  "athletic-barbed-zipup-coal": {
+    "price": 3399
+  },
+  "athletic-barbed-zipup-crimson": {
+    "price": 2899
+  },
+  "athletic-barbed-zipup-heather": {
+    "price": 2799
+  },
+  "athletic-barbed-zipup-pine": {
+    "price": 2199
+  },
+  "fossil-zipup-coal": {
+    "price": 3199
+  },
+  "athletic-zipup-sand-1": {
+    "price": 2099
+  },
+  "racehorse-pullover-coal": {
+    "price": 2799
+  },
+  "pony-pullover-coal": {
+    "price": 2799
+  },
+  "athletic-barbed-pullover-coal": {
+    "price": 2699
+  },
+  "pony-zipup-coal": {
+    "price": 2099
+  },
+  "horseshoe-zipup-coal": {
+    "price": 2199
+  },
+  "athletic-barbed-pullover-ash": {
+    "price": 2299
+  },
+  "athletic-barbed-pullover-heather-grey": {
+    "price": 2599
+  },
+  "athletic-barbed-pullover-crimson": {
+    "price": 2199
+  },
+  "athletic-zipup-thermal": {
+    "price": 2599
+  },
+  "pumpkin-patch-pullover-coal-orange": {
+    "price": 3099
+  },
+  "blank-zipup-coal": {
+    "price": 2099
+  },
+  "cheetah-zipup-safari": {
+    "price": 2999
+  },
+  "cheetah-zipup-coal": {
+    "price": 2799
+  },
+  "blank-zipup-sand": {
+    "price": 2699
+  },
+  "blank-zipup-baby-pink": {
+    "price": 2099
+  },
+  "blank-zipup-navy": {
+    "price": 2899
+  },
+  "blank-zipup-mocha": {
+    "price": 2699
+  },
+  "blank-zipup-crimson": {
+    "price": 2699
+  },
+  "blank-zipup-ash": {
+    "price": 2799
+  },
+  "ribbed-knit-pullover-coal": {
+    "price": 2299
+  },
+  "leftbehind-college-pullover-ash": {
+    "price": 2199
+  },
+  "leftbehind-college-pullover-navy": {
+    "price": 2699
+  },
+  "leftbehind-college-pullover-coal": {
+    "price": 2999
+  },
+  "pumpkin-patch-pullover-orange-white": {
+    "price": 3499
+  },
+  "pumpkin-patch-pullover-coal-coal": {
+    "price": 3099
+  },
+  "missing-bat-pullover-ash": {
+    "price": 3099
+  },
+  "missing-bat-pullover-coal": {
+    "price": 2599
+  },
+  "missing-bat-pullover-crimson": {
+    "price": 3099
+  },
+  "track-hoodie-crimson": {
+    "price": 2399
+  },
+  "track-hoodie-mocha": {
+    "price": 2399
+  },
+  "track-hoodie-sand": {
+    "price": 2799
+  },
+  "track-hoodie-grape": {
+    "price": 2099
+  },
+  "track-hoodie-coal": {
+    "price": 3299
+  },
+  "embroidered-vine-pullover-coal": {
+    "price": 2199
+  },
+  "embroidered-vine-zipup-coal": {
+    "price": 3199
+  },
+  "blank-pullover-pink-1": {
+    "price": 3099
+  },
+  "blank-pullover-pink": {
+    "price": 2799
+  },
+  "copy-of-blank-pullover-mocha": {
+    "price": 2399
+  },
+  "blank-pullover-purple": {
+    "price": 3299
+  },
+  "blank-pullover-ash": {
+    "price": 3399
+  },
+  "blank-pullover-coal-1": {
+    "price": 2199
+  },
+  "blank-pullover-coal": {
+    "price": 2399
+  },
+  "blank-pullover-sand": {
+    "price": 2399
+  },
+  "missing-patch-pullover-flint": {
+    "price": 2099
+  },
+  "missing-patch-pullover-ash": {
+    "price": 2599
+  },
+  "missing-patch-pullover-purple": {
+    "price": 2399
+  },
+  "missing-patch-pullover-crimson": {
+    "price": 3299
+  },
+  "missing-patch-pullover-coal": {
+    "price": 3299
+  },
+  "masked-hoodie-baby-pink": {
+    "price": 3499
+  },
+  "knitted-pullover-coal": {
+    "price": 3499
+  },
+  "masked-hoodie-navy": {
+    "price": 3399
+  },
+  "masked-hoodie-crimson-1": {
+    "price": 2299
+  },
+  "masked-hoodie-mocha": {
+    "price": 3199
+  },
+  "masked-hoodie-ash-1": {
+    "price": 2299
+  },
+  "masked-hoodie-coal": {
+    "price": 2099
+  },
+  "masked-hoodie-creme": {
+    "price": 2899
+  },
+  "masked-hoodie-pine-1": {
+    "price": 2699
+  },
+  "masked-hoodie-sand": {
+    "price": 2999
+  },
+  "womens-cropped-zip-coal": {
+    "price": 3099
+  },
+  "womens-cropped-zip-baby-pink": {
+    "price": 2699
+  },
+  "womens-cropped-zip-ash": {
+    "price": 3299
+  },
+  "womens-cropped-zip-crimson": {
+    "price": 2599
+  },
+  "womens-cropped-zip-flint": {
+    "price": 3299
+  },
+  "womens-cropped-zip-heather": {
+    "price": 2699
+  },
+  "womens-cropped-zip-navy": {
+    "price": 3399
+  },
+  "athletic-barbed-pullover-pine": {
+    "price": 3299
+  },
+  "biker-hoodie-ash": {
+    "price": 2699
+  },
+  "biker-hoodie-coal": {
+    "price": 3399
+  },
+  "biker-hoodie-crimson": {
+    "price": 2999
+  },
+  "biker-hoodie-flint": {
+    "price": 3299
+  },
+  "biker-hoodie-heather-grey": {
+    "price": 2599
+  },
+  "biker-hoodie-mocha": {
+    "price": 3199
+  },
+  "biker-hoodie-sand": {
+    "price": 3299
+  },
+  "summit-zipup-coal": {
+    "price": 2599
+  },
+  "summit-zipup-coal-thermal": {
+    "price": 3299
+  },
+  "summit-zipup-ash": {
+    "price": 2699
+  },
+  "summit-zipup-bleu": {
+    "price": 2599
+  },
+  "summit-zipup-crimson": {
+    "price": 2799
+  },
+  "summit-zipup-flint": {
+    "price": 2799
+  },
+  "summit-zipup-heather-grey": {
+    "price": 3199
+  },
+  "summit-zipup-pine": {
+    "price": 2499
+  },
+  "summit-zipup-white": {
+    "price": 3199
+  },
+  "summit-masked-hoodie-ash": {
+    "price": 2299
+  },
+  "summit-masked-hoodie-bleu": {
+    "price": 3399
+  },
+  "summit-masked-hoodie-coal": {
+    "price": 2599
+  },
+  "summit-masked-hoodie-coal-thermal": {
+    "price": 3199
+  },
+  "summit-masked-hoodie-crimson": {
+    "price": 2399
+  },
+  "summit-masked-hoodie-flint": {
+    "price": 2699
+  },
+  "summit-masked-hoodie-heather-grey": {
+    "price": 3399
+  },
+  "summit-masked-hoodie-pine": {
+    "price": 2399
+  },
+  "summit-masked-hoodie-white": {
+    "price": 3099
+  },
+  "mended-zipup-coal": {
+    "price": 2199
+  },
+  "untitled-aug9_16-38": {
+    "price": 3199
+  },
+  "masked-hoodie-noir": {
+    "price": 2199
+  },
+  "nightmare-pullover-coal": {
+    "price": 2499
+  },
+  "faces-pullover-coal": {
+    "price": 2799
+  },
+  "resort-zipup-navy": {
+    "price": 3299
+  },
+  "resort-zipup-heather": {
+    "price": 2299
+  },
+  "double-layered-blank-zipup-camo": {
+    "price": 2499
+  },
+  "snow-tribal-zipup-white": {
+    "price": 2199
+  },
+  "sport-track-hoodie-blk-ash": {
+    "price": 3499
+  },
+  "sport-track-hoodie-wht-flint": {
+    "price": 2099
+  },
+  "masked-hoodie-matcha": {
+    "price": 3099
+  },
+  "masked-hoodie-pine": {
+    "price": 2699
+  },
+  "ruin-zipup-blue": {
+    "price": 2899
+  },
+  "ruin-zipup-sand": {
+    "price": 3099
+  },
+  "ruin-zipup-dawn": {
+    "price": 2299
+  },
+  "ruin-zipup-cement": {
+    "price": 3399
+  },
+  "ruin-pullover-ash": {
+    "price": 2899
+  },
+  "masked-hoodie-heather": {
+    "price": 2099
+  },
+  "double-layered-canvas-hoodie-noir": {
+    "price": 2299
+  },
+  "ruin-masked-hoodie-coal": {
+    "price": 3199
+  },
+  "ruin-masked-hoodie-heather": {
+    "price": 2199
+  },
+  "masked-hoodie-camo": {
+    "price": 3099
+  },
+  "coated-zipup-waxed-noir": {
+    "price": 3299
+  },
+  "reverse-coated-zipup-waxed-noir": {
+    "price": 3299
+  },
+  "cross-zipup-coal": {
+    "price": 3499
+  },
+  "warden-pullover-cement": {
+    "price": 2699
+  },
+  "warden-pullover-coal": {
+    "price": 3399
   }
 }
