@@ -3364,6 +3364,57 @@ export const products: Product[] = [
     "featuredRank": 88
   },
   {
+    "id": "slub-repaired-denim-dirty-wash",
+    "slug": "slub-repaired-denim-dirty-wash",
+    "name": "Slub Repaired Denim",
+    "category": "pants-jeans",
+    "price": 3299,
+    "compareAtPrice": 10600,
+    "currency": "USD",
+    "description": "Slub Repaired Denim in dirty wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8107.png",
+            "alt": "Slub Repaired Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8109.png",
+            "alt": "Slub Repaired Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02327_copy.jpg",
+            "alt": "Slub Repaired Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-23",
+    "featuredRank": 89
+  },
+  {
     "id": "orbit-patchwork-zip-hoodie-washed-red",
     "slug": "orbit-patchwork-zip-hoodie-washed-red",
     "name": "Orbit Patchwork Zip Hoodie",
@@ -3399,7 +3450,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 89
+    "featuredRank": 90
+  },
+  {
+    "id": "zc27209-repaired-claw-mark-denim",
+    "slug": "zc27209-repaired-claw-mark-denim",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 2299,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in repaired coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Repaired Coal",
+        "slug": "repaired-coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4627.png",
+            "alt": "Clawmark Denim, Repaired Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4628.png",
+            "alt": "Clawmark Denim, Repaired Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00888_copy_c932920e-0fef-46f4-a3df-95b4d583322f.jpg",
+            "alt": "Clawmark Denim, Repaired Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-10-20",
+    "featuredRank": 91
   },
   {
     "id": "salvage-patch-zip-hoodie-washed-olive",
@@ -3437,7 +3539,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 90
+    "featuredRank": 92
+  },
+  {
+    "id": "clawmark-denim-dark-wash",
+    "slug": "clawmark-denim-dark-wash",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 2999,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in dark wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dark Wash",
+        "slug": "dark-wash",
+        "swatch": "#2c3546",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_3ca9d1e5-1fd5-4393-b502-721f340619f9.png",
+            "alt": "Clawmark Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_be750ce2-b9fc-4476-8671-cbfa7fbe0335.png",
+            "alt": "Clawmark Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_e028d223-008f-4cc0-aa67-34ad5cba7744.png",
+            "alt": "Clawmark Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-06-22",
+    "featuredRank": 93
   },
   {
     "id": "fade-core-zip-hoodie-washed-burgundy",
@@ -3475,7 +3628,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 91
+    "featuredRank": 94
+  },
+  {
+    "id": "clawmark-denim-repaired-light-wash",
+    "slug": "clawmark-denim-repaired-light-wash",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 2099,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in repaired light wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Repaired Light Wash",
+        "slug": "repaired-light-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_1fb7c778-128e-493f-863d-c0a2373ac027.png",
+            "alt": "Clawmark Denim, Repaired Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e95a2c98-90bd-4a8e-8bf0-6f47ae8aeab9.png",
+            "alt": "Clawmark Denim, Repaired Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02422_copy.jpg",
+            "alt": "Clawmark Denim, Repaired Light Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-06-22",
+    "featuredRank": 95
   },
   {
     "id": "drift-panel-zip-hoodie-washed-charcoal",
@@ -3513,7 +3717,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 92
+    "featuredRank": 96
+  },
+  {
+    "id": "handmedown-denim-coal",
+    "slug": "handmedown-denim-coal",
+    "name": "Handmedown Denim",
+    "category": "pants-jeans",
+    "price": 2599,
+    "compareAtPrice": 18800,
+    "currency": "USD",
+    "description": "Handmedown Denim in distressed coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Distressed Coal",
+        "slug": "distressed-coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4644.png",
+            "alt": "Handmedown Denim, Distressed Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4645.png",
+            "alt": "Handmedown Denim, Distressed Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00062_copy_81ba615c-33b8-4a06-94ce-5dc54cee86e5.jpg",
+            "alt": "Handmedown Denim, Distressed Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-10-20",
+    "featuredRank": 97
   },
   {
     "id": "akira-winners-club-hoodie",
@@ -3551,7 +3806,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 93
+    "featuredRank": 98
+  },
+  {
+    "id": "zc28687-seamed-denim-dirty-blue",
+    "slug": "zc28687-seamed-denim-dirty-blue",
+    "name": "Biker Denim",
+    "category": "pants-jeans",
+    "price": 3499,
+    "compareAtPrice": 9800,
+    "currency": "USD",
+    "description": "Biker Denim in dirty wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4650.png",
+            "alt": "Biker Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4653.png",
+            "alt": "Biker Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01103_copy.jpg",
+            "alt": "Biker Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-10-20",
+    "featuredRank": 99
   },
   {
     "id": "chaotic-athletics-hoodie",
@@ -3589,7 +3895,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 94
+    "featuredRank": 100
+  },
+  {
+    "id": "zc27481-handmedown-denim-dark-blue",
+    "slug": "zc27481-handmedown-denim-dark-blue",
+    "name": "Handmedown Denim",
+    "category": "pants-jeans",
+    "price": 2599,
+    "compareAtPrice": 18800,
+    "currency": "USD",
+    "description": "Handmedown Denim in distressed dark wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Distressed Dark Wash",
+        "slug": "distressed-dark-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4740.png",
+            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4742.png",
+            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02447_copy.jpg",
+            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-10-20",
+    "featuredRank": 101
   },
   {
     "id": "make-art-hoodie",
@@ -3627,7 +3984,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 95
+    "featuredRank": 102
+  },
+  {
+    "id": "handmedown-denim-dirty-wash-copy",
+    "slug": "handmedown-denim-dirty-wash-copy",
+    "name": "Handmedown Denim",
+    "category": "pants-jeans",
+    "price": 2499,
+    "compareAtPrice": 18800,
+    "currency": "USD",
+    "description": "Handmedown Denim in dirty wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/30569E11-F501-4AD8-A113-914327D9BFDE.png",
+            "alt": "Handmedown Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1F2B39EB-00EA-4A4C-A467-D216761A4F8C.png",
+            "alt": "Handmedown Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00991_copy_3576cf56-b599-447b-8c5d-3a3e0eb0e11c.jpg",
+            "alt": "Handmedown Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-10-21",
+    "featuredRank": 103
   },
   {
     "id": "i-love-ldn-hoodie",
@@ -3665,7 +4073,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 96
+    "featuredRank": 104
+  },
+  {
+    "id": "handmedown-denim-dirty-wash",
+    "slug": "handmedown-denim-dirty-wash",
+    "name": "Handmedown Denim",
+    "category": "pants-jeans",
+    "price": 2199,
+    "compareAtPrice": 18800,
+    "currency": "USD",
+    "description": "Handmedown Denim in distressed dirty wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Distressed Dirty Wash",
+        "slug": "distressed-dirty-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_3efe4d7f-56be-470c-b791-350040fe3237.png",
+            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_4f134a70-53fe-4390-ba9e-7e8961f763a4.png",
+            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_8f1ef3e4-09f1-423a-806a-7d1045d8212c.png",
+            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-06-22",
+    "featuredRank": 105
   },
   {
     "id": "swag-face-hoodie",
@@ -3703,7 +4162,46 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 97
+    "featuredRank": 106
+  },
+  {
+    "id": "japanese-selvedge-slub-denim-coal",
+    "slug": "japanese-selvedge-slub-denim-coal",
+    "name": "Japanese Selvedge Slub Denim",
+    "category": "pants-jeans",
+    "price": 3199,
+    "compareAtPrice": 17600,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slub Denim in coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02648_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-05-06",
+    "featuredRank": 107
   },
   {
     "id": "camo-zip-hoodie-pink-hood",
@@ -3741,7 +4239,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 98
+    "featuredRank": 108
+  },
+  {
+    "id": "clawmark-denim-coal",
+    "slug": "clawmark-denim-coal",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 3099,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_92bc5763-e18e-414c-9d75-ee75dd7c2c6f.png",
+            "alt": "Clawmark Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_5397b413-3ad2-4849-8278-9a604a10b2f9.png",
+            "alt": "Clawmark Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02475_copy.jpg",
+            "alt": "Clawmark Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-06-22",
+    "featuredRank": 109
   },
   {
     "id": "cloud-camo-zip-hoodie",
@@ -3883,7 +4432,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 99
+    "featuredRank": 110
+  },
+  {
+    "id": "slub-repaired-denim-light-wash",
+    "slug": "slub-repaired-denim-light-wash",
+    "name": "Slub Repaired Denim",
+    "category": "pants-jeans",
+    "price": 3399,
+    "compareAtPrice": 10600,
+    "currency": "USD",
+    "description": "Slub Repaired Denim in light wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/20260821144805_28_16.png",
+            "alt": "Slub Repaired Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8187.png",
+            "alt": "Slub Repaired Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02290_copy.jpg",
+            "alt": "Slub Repaired Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-23",
+    "featuredRank": 111
   },
   {
     "id": "faded-red-zip-hoodie",
@@ -3927,7 +4527,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 100
+    "featuredRank": 112
+  },
+  {
+    "id": "japanese-selvedge-slub-denim-jet-black",
+    "slug": "japanese-selvedge-slub-denim-jet-black",
+    "name": "Japanese Selvedge Slub Denim",
+    "category": "pants-jeans",
+    "price": 3199,
+    "compareAtPrice": 17600,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slub Denim in jet black. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Jet Black",
+        "slug": "jet-black",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02677_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02682_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02679_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-05-06",
+    "featuredRank": 113
   },
   {
     "id": "i-am-grateful-hoodie",
@@ -3971,7 +4622,58 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 101
+    "featuredRank": 114
+  },
+  {
+    "id": "japanese-selvedge-slub-denim-indigo",
+    "slug": "japanese-selvedge-slub-denim-indigo",
+    "name": "Japanese Selvedge Slub Denim",
+    "category": "pants-jeans",
+    "price": 3099,
+    "compareAtPrice": 17600,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slub Denim in indigo. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Indigo",
+        "slug": "indigo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02665_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02670_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04660_copy_c0e9dd81-8d98-444b-abd8-807fcfe2e3a4.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-05-06",
+    "featuredRank": 115
   },
   {
     "id": "new-york-cross-hoodie",
@@ -4015,6 +4717,1574 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-30",
-    "featuredRank": 102
+    "featuredRank": 116
+  },
+  {
+    "id": "j-shaped-selvedge-denim-zc27210",
+    "slug": "j-shaped-selvedge-denim-zc27210",
+    "name": "Japanese Selvedge Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 3399,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Japanese Selvedge Clawmark Denim in jet black. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Jet Black",
+        "slug": "jet-black",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_a0222c06-29c3-4c1c-a200-38b6e8781271.png",
+            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2.png",
+            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/3.png",
+            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-08-19",
+    "featuredRank": 117
+  },
+  {
+    "id": "faded-denim-jacket-dirty-wash",
+    "slug": "faded-denim-jacket-dirty-wash",
+    "name": "Faded Denim Jacket",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Faded Denim Jacket in dirty wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_b0fe9844-8cc9-434f-b3ad-4165040bd923.png",
+            "alt": "Faded Denim Jacket, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_84990411-5825-4002-b639-bcf1ff4a15e4.png",
+            "alt": "Faded Denim Jacket, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTBOTTOMDETAILS_e5c5a197-b5e3-4f68-9dee-fed554bfc77f.png",
+            "alt": "Faded Denim Jacket, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-03-31",
+    "featuredRank": 118
+  },
+  {
+    "id": "flared-bootcut-coated-denim-waxed-noir",
+    "slug": "flared-bootcut-coated-denim-waxed-noir",
+    "name": "Flared Bootcut Coated Denim",
+    "category": "pants-jeans",
+    "price": 3099,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Flared Bootcut Coated Denim in waxed noir. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Waxed Noir",
+        "slug": "waxed-noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_bff8468e-b73a-42c8-82db-7f5a1bbda513.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_1496a1f6-887c-4c5c-8b38-2a36e304878a.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04764_copy_02d04e2e-af65-43e3-83e9-8792a99bd440.jpg",
+            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-07",
+    "featuredRank": 119
+  },
+  {
+    "id": "faded-denim-jacket-dark-wash",
+    "slug": "faded-denim-jacket-dark-wash",
+    "name": "Faded Denim Jacket",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Faded Denim Jacket in dark wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dark Wash",
+        "slug": "dark-wash",
+        "swatch": "#2c3546",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09118_45.png",
+            "alt": "Faded Denim Jacket, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09124_45.png",
+            "alt": "Faded Denim Jacket, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09117_45.png",
+            "alt": "Faded Denim Jacket, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-11-09",
+    "featuredRank": 120
+  },
+  {
+    "id": "repaired-denim-dark-wash",
+    "slug": "repaired-denim-dark-wash",
+    "name": "Repaired Denim",
+    "category": "pants-jeans",
+    "price": 3299,
+    "compareAtPrice": 10600,
+    "currency": "USD",
+    "description": "Repaired Denim in dark wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dark Wash",
+        "slug": "dark-wash",
+        "swatch": "#2c3546",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8194.png",
+            "alt": "Repaired Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8198.png",
+            "alt": "Repaired Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02365_copy.jpg",
+            "alt": "Repaired Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-23",
+    "featuredRank": 121
+  },
+  {
+    "id": "faded-denim-jacket-light-wash",
+    "slug": "faded-denim-jacket-light-wash",
+    "name": "Faded Denim Jacket",
+    "category": "hoodies",
+    "price": 3199,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Faded Denim Jacket in light wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09103_45.png",
+            "alt": "Faded Denim Jacket, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09109_45.png",
+            "alt": "Faded Denim Jacket, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09095_45.png",
+            "alt": "Faded Denim Jacket, Light Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-11-09",
+    "featuredRank": 122
+  },
+  {
+    "id": "flared-bootcut-coated-denim-waxed-blue",
+    "slug": "flared-bootcut-coated-denim-waxed-blue",
+    "name": "Flared Bootcut Coated Denim",
+    "category": "pants-jeans",
+    "price": 3099,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Flared Bootcut Coated Denim in waxed blue. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Waxed Blue",
+        "slug": "waxed-blue",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_e9279d3c-5d32-470d-91f9-939e87ab54e8.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_69a589d1-1d4e-4a95-80ea-99ee1d642299.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04746_copy_2d5aa0ed-8b90-459b-8c03-25087541aa1e.jpg",
+            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-07",
+    "featuredRank": 123
+  },
+  {
+    "id": "japanese-selvedge-slub-double-knees-jet-black",
+    "slug": "japanese-selvedge-slub-double-knees-jet-black",
+    "name": "Japanese Selvedge Slub Double Knees",
+    "category": "pants-jeans",
+    "price": 2499,
+    "compareAtPrice": 18200,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slub Double Knees in jet black. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Jet Black",
+        "slug": "jet-black",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02526_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02532_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02527_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-05-06",
+    "featuredRank": 124
+  },
+  {
+    "id": "japanese-selvedge-slub-double-knees-indigo",
+    "slug": "japanese-selvedge-slub-double-knees-indigo",
+    "name": "Japanese Selvedge Slub Double Knees",
+    "category": "pants-jeans",
+    "price": 3499,
+    "compareAtPrice": 18200,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slub Double Knees in indigo. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Indigo",
+        "slug": "indigo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02517_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02523_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02518_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-05-06",
+    "featuredRank": 125
+  },
+  {
+    "id": "slim-bootcut-coated-denim-waxed-noir",
+    "slug": "slim-bootcut-coated-denim-waxed-noir",
+    "name": "Slim Bootcut Coated Denim",
+    "category": "pants-jeans",
+    "price": 2099,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Slim Bootcut Coated Denim in waxed noir. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Waxed Noir",
+        "slug": "waxed-noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_feb28baa-1bc8-46eb-95e1-24d5b23841de.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_d30d445e-f323-4eec-b806-62c5c30f36f6.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04764_copy_e79569fc-8134-473f-8f2d-5e53bf299aa2.jpg",
+            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-07",
+    "featuredRank": 126
+  },
+  {
+    "id": "japanese-selvedge-slim-bootcut-denim-noir",
+    "slug": "japanese-selvedge-slim-bootcut-denim-noir",
+    "name": "Japanese Selvedge Slim Bootcut Denim",
+    "category": "pants-jeans",
+    "price": 2399,
+    "compareAtPrice": 12800,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slim Bootcut Denim in jet black. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Jet Black",
+        "slug": "jet-black",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_42768a22-9489-4627-8ccc-1a3be05838dd.png",
+            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_2481767b-d393-4a15-b146-55be044185a4.png",
+            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04649_copy_3f4f4b08-eda5-45da-8b92-b88549167c26.jpg",
+            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-07",
+    "featuredRank": 127
+  },
+  {
+    "id": "japanese-selvedge-slub-double-knees-coal",
+    "slug": "japanese-selvedge-slub-double-knees-coal",
+    "name": "Japanese Selvedge Slub Double Knees",
+    "category": "pants-jeans",
+    "price": 2199,
+    "compareAtPrice": 18200,
+    "currency": "USD",
+    "description": "Japanese Selvedge Slub Double Knees in coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/COAL_SELVEDGE_SLUB.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02498_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02494_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-03-31",
+    "featuredRank": 128
+  },
+  {
+    "id": "slim-bootcut-coated-denim-waxed-blue",
+    "slug": "slim-bootcut-coated-denim-waxed-blue",
+    "name": "Slim Bootcut Coated Denim",
+    "category": "pants-jeans",
+    "price": 3499,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Slim Bootcut Coated Denim in waxed blue. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Waxed Blue",
+        "slug": "waxed-blue",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_dbe356bb-ac20-4b52-9b58-c6b252a1dccc.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_3ee68e60-c794-4fcb-8872-85bbe2cf06d3.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04757_copy_4ecbaf77-8909-436a-a51c-ef004cff6245.jpg",
+            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-09-07",
+    "featuredRank": 129
+  },
+  {
+    "id": "straight-legged-dark-blue-denim-zc26939",
+    "slug": "straight-legged-dark-blue-denim-zc26939",
+    "name": "Core Denim",
+    "category": "pants-jeans",
+    "price": 3099,
+    "compareAtPrice": 8400,
+    "currency": "USD",
+    "description": "Core Denim in dark wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Dark Wash",
+        "slug": "dark-wash",
+        "swatch": "#2c3546",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_de5962f6-30c0-400e-be72-27f8bf4c2ad0.png",
+            "alt": "Core Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_126e36c9-02f9-4cf6-b2c3-8dc22fe60b98.png",
+            "alt": "Core Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02237_copy.jpg",
+            "alt": "Core Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-08-21",
+    "featuredRank": 130
+  },
+  {
+    "id": "straight-legged-light-blue-denim-zc27899",
+    "slug": "straight-legged-light-blue-denim-zc27899",
+    "name": "Core Denim",
+    "category": "pants-jeans",
+    "price": 3399,
+    "compareAtPrice": 8400,
+    "currency": "USD",
+    "description": "Core Denim in light wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_41fc58ff-a4b2-47bc-a934-0d8cdc331562.png",
+            "alt": "Core Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_03ec7c60-7232-4be6-926d-8f5e989982b7.png",
+            "alt": "Core Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02369_copy.jpg",
+            "alt": "Core Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-08-19",
+    "featuredRank": 131
+  },
+  {
+    "id": "ditch-cargos-navy",
+    "slug": "ditch-cargos-navy",
+    "name": "Denim Cargos",
+    "category": "pants-jeans",
+    "price": 2399,
+    "compareAtPrice": 7200,
+    "currency": "USD",
+    "description": "Denim Cargos in navy. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7516_Concrete.jpg",
+            "alt": "Denim Cargos, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 132
+  },
+  {
+    "id": "ditch-cargos-coal",
+    "slug": "ditch-cargos-coal",
+    "name": "Denim Cargos",
+    "category": "pants-jeans",
+    "price": 2599,
+    "compareAtPrice": 7200,
+    "currency": "USD",
+    "description": "Denim Cargos in coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7621_Concrete.jpg",
+            "alt": "Denim Cargos, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6680_Concrete.jpg",
+            "alt": "Denim Cargos, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 133
+  },
+  {
+    "id": "basic-denim-blue",
+    "slug": "basic-denim-blue",
+    "name": "Basic Denim",
+    "category": "pants-jeans",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Basic Denim in blue. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5635_concrete.jpg",
+            "alt": "Basic Denim, Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5645_concrete.jpg",
+            "alt": "Basic Denim, Blue",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 134
+  },
+  {
+    "id": "basic-denim-noir",
+    "slug": "basic-denim-noir",
+    "name": "Basic Denim",
+    "category": "pants-jeans",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Basic Denim in noir. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5654_concrete.jpg",
+            "alt": "Basic Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5661_concrete.jpg",
+            "alt": "Basic Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 135
+  },
+  {
+    "id": "barbed-wire-denim-coal-1",
+    "slug": "barbed-wire-denim-coal-1",
+    "name": "Barbed Wire Denim",
+    "category": "pants-jeans",
+    "price": 2699,
+    "compareAtPrice": 12600,
+    "currency": "USD",
+    "description": "Barbed Wire Denim in coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5886_concrete.jpg",
+            "alt": "Barbed Wire Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5905_concrete.jpg",
+            "alt": "Barbed Wire Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 136
+  },
+  {
+    "id": "basic-denim-stone",
+    "slug": "basic-denim-stone",
+    "name": "Basic Denim",
+    "category": "pants-jeans",
+    "price": 2499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Basic Denim in stone. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Stone",
+        "slug": "stone",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5407_concrete.jpg",
+            "alt": "Basic Denim, Stone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5427_concrete.jpg",
+            "alt": "Basic Denim, Stone",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 137
+  },
+  {
+    "id": "basic-denim-coffee",
+    "slug": "basic-denim-coffee",
+    "name": "Basic Denim",
+    "category": "pants-jeans",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Basic Denim in mocha. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mocha",
+        "slug": "mocha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5456_concrete.jpg",
+            "alt": "Basic Denim, Mocha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5470_concrete.jpg",
+            "alt": "Basic Denim, Mocha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 138
+  },
+  {
+    "id": "basic-denim-pine",
+    "slug": "basic-denim-pine",
+    "name": "Basic Denim",
+    "category": "pants-jeans",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Basic Denim in olive. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Olive",
+        "slug": "olive",
+        "swatch": "#5f6440",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5487_concrete.jpg",
+            "alt": "Basic Denim, Olive",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5501_concrete.jpg",
+            "alt": "Basic Denim, Olive",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 139
+  },
+  {
+    "id": "basic-denim-mustard",
+    "slug": "basic-denim-mustard",
+    "name": "Basic Denim",
+    "category": "pants-jeans",
+    "price": 3399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Basic Denim in mustard. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Mustard",
+        "slug": "mustard",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5432_concrete.jpg",
+            "alt": "Basic Denim, Mustard",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5446_concrete.jpg",
+            "alt": "Basic Denim, Mustard",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 140
+  },
+  {
+    "id": "baggy-denim-blue",
+    "slug": "baggy-denim-blue",
+    "name": "Baggy Denim",
+    "category": "pants-jeans",
+    "price": 2999,
+    "currency": "USD",
+    "description": "Baggy Denim in blue. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4935_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4938_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4943_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 141
+  },
+  {
+    "id": "baggy-denim-noir",
+    "slug": "baggy-denim-noir",
+    "name": "Baggy Denim",
+    "category": "pants-jeans",
+    "price": 2899,
+    "currency": "USD",
+    "description": "Baggy Denim in noir. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4957_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4966_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4961_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 142
+  },
+  {
+    "id": "cheetah-torn-denim-coal",
+    "slug": "cheetah-torn-denim-coal",
+    "name": "Cheetah Torn Denim",
+    "category": "pants-jeans",
+    "price": 2999,
+    "compareAtPrice": 10800,
+    "currency": "USD",
+    "description": "Cheetah Torn Denim in coal. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2234_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2247_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2235_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-30",
+    "featuredRank": 143
+  },
+  {
+    "id": "baggy-denim-muddy",
+    "slug": "baggy-denim-muddy",
+    "name": "Baggy Denim",
+    "category": "pants-jeans",
+    "price": 2999,
+    "currency": "USD",
+    "description": "Baggy Denim in muddy. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Muddy",
+        "slug": "muddy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0678_Concrete.jpg",
+            "alt": "Baggy Denim, Muddy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0690_Concrete.jpg",
+            "alt": "Baggy Denim, Muddy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0684_Concrete.jpg",
+            "alt": "Baggy Denim, Muddy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2024-11-22",
+    "featuredRank": 144
+  },
+  {
+    "id": "daily-denim-noir",
+    "slug": "daily-denim-noir",
+    "name": "Daily Denim",
+    "category": "pants-jeans",
+    "price": 2099,
+    "currency": "USD",
+    "description": "Daily Denim in noir. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02783_45.png",
+            "alt": "Daily Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02794_45.png",
+            "alt": "Daily Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02784_45.png",
+            "alt": "Daily Denim, Noir",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2025-11-09",
+    "featuredRank": 145
+  },
+  {
+    "id": "clawmark-denim-bone",
+    "slug": "clawmark-denim-bone",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 2199,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in bone. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Bone",
+        "slug": "bone",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0750_e6a8e1aa-9be6-48df-98c0-77b95dd46fd8.png",
+            "alt": "Clawmark Denim, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0752.png",
+            "alt": "Clawmark Denim, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02158copy.jpg",
+            "alt": "Clawmark Denim, Bone",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-13",
+    "featuredRank": 146
+  },
+  {
+    "id": "clawmark-denim-light-wash",
+    "slug": "clawmark-denim-light-wash",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 2399,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in light wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0852_4a2f2c3f-4d18-4446-90fb-770b51a0ca5a.png",
+            "alt": "Clawmark Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0853_679725fc-886d-42c6-bff6-06c8e57bbae7.png",
+            "alt": "Clawmark Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02399copy.jpg",
+            "alt": "Clawmark Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-13",
+    "featuredRank": 147
+  },
+  {
+    "id": "handmedown-denim-patched-dirty-wash",
+    "slug": "handmedown-denim-patched-dirty-wash",
+    "name": "Handmedown Denim",
+    "category": "pants-jeans",
+    "price": 2699,
+    "compareAtPrice": 18800,
+    "currency": "USD",
+    "description": "Handmedown Denim in patched dirty wash. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Patched Dirty Wash",
+        "slug": "patched-dirty-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0806.png",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0808.png",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02119copy.jpg",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-13",
+    "featuredRank": 148
   }
 ];

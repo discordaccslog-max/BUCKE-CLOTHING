@@ -21,6 +21,13 @@ const nextConfig: NextConfig = {
         pathname: "/s/files/1/0773/2369/8223/files/**",
         search: "",
       },
+      // Ditch denim (ditch.la CDN), for the 46 products imported from
+      // data/21-ditch-denim.csv.
+      {
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        pathname: "/s/files/1/0604/4536/0290/files/**",
+      },
     ],
   },
   turbopack: {
