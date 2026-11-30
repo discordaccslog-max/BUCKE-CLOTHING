@@ -11,7 +11,7 @@ export const products: Product[] = [
     "slug": "bandana-star-camo-hoodie",
     "name": "Bandana Star Camo Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 2399,
     "currency": "USD",
     "description": "Heavyweight dark camo hoodie with an all-over star print that carries right up through the hood. Finished with a kangaroo pocket and ribbed cuffs. A camo staple with more edge — wear it with washed denim or cargos.",
     "details": [],
@@ -49,7 +49,7 @@ export const products: Product[] = [
     "slug": "cross-long-sleeve-tee",
     "name": "Cross Long Sleeve Tee",
     "category": "longsleeves",
-    "price": 400,
+    "price": 2799,
     "currency": "USD",
     "description": "Off-white heavyweight long sleeve tee with ornate black gothic crosses running down both sleeves. The front is left clean so the sleeve artwork does the talking. Relaxed drop-shoulder fit that layers easily under a zip hoodie or jacket.",
     "details": [],
@@ -87,7 +87,7 @@ export const products: Product[] = [
     "slug": "1-800-bankroll-hotline-tee",
     "name": "1-800-Bankroll Hotline Tee",
     "category": "shirts",
-    "price": 2800,
+    "price": 2399,
     "currency": "USD",
     "description": "Boxy heavyweight cream tee with an iced-out 1-800-BANKROLL phone graphic across the front. Cut oversized with dropped shoulders for a relaxed, structured drape. A statement graphic that works with anything from baggy denim to cargos.",
     "details": [],
@@ -125,7 +125,7 @@ export const products: Product[] = [
     "slug": "bunny-alex-crystal-wash-jeans",
     "name": "Bunny & Alex Crystal Wash Jeans",
     "category": "pants-jeans",
-    "price": 800,
+    "price": 2299,
     "currency": "USD",
     "description": "Wide-leg baggy jeans with a marbled bleach wash and crystal studs scattered from the waist down. Available in a light ice wash or a dark indigo wash. A relaxed, oversized silhouette with sparkle that catches the light as you move.",
     "details": [],
@@ -176,7 +176,7 @@ export const products: Product[] = [
     "slug": "airbrush-star-hoodie-washed-grey",
     "name": "Airbrush Star Hoodie",
     "category": "hoodies",
-    "price": 600,
+    "price": 2699,
     "currency": "USD",
     "description": "Washed grey heavyweight pullover hoodie with a blue airbrushed swirl and starburst graphic across the chest. Finished with a kangaroo pocket and ribbed cuffs. The washed finish gives it a broken-in, vintage feel from the first wear.",
     "details": [],
@@ -214,7 +214,7 @@ export const products: Product[] = [
     "slug": "bankroll-club-long-sleeve",
     "name": "Bankroll Club Long Sleeve",
     "category": "longsleeves",
-    "price": 3200,
+    "price": 3199,
     "currency": "USD",
     "description": "Bone long sleeve with distressed pink BANKROLL CLUB lettering framing a grunge lips portrait. Ribbed cuffs and a relaxed fit. A bold graphic piece that stands on its own or layers under an open zip hoodie.",
     "details": [],
@@ -252,7 +252,7 @@ export const products: Product[] = [
     "slug": "bankroll-grill-tee",
     "name": "Bankroll Grill Tee",
     "category": "shirts",
-    "price": 2600,
+    "price": 2799,
     "currency": "USD",
     "description": "White tee with glossy red lips and an iced-out BANKROLL grill printed large across the chest. A loud, playful graphic built to be the centerpiece of the fit — keep the rest simple with black or washed denim.",
     "details": [],
@@ -290,7 +290,7 @@ export const products: Product[] = [
     "slug": "spray-paint-jeans",
     "name": "Spray Paint Jeans",
     "category": "pants-jeans",
-    "price": 5200,
+    "price": 3299,
     "currency": "USD",
     "description": "Wide-leg jeans in a heavy grey acid wash, hit with hot-pink graffiti spray paint down both legs and white paint flecks throughout. Ripped knee and thigh distressing adds to the worn-in look. Five-pocket build with a relaxed, baggy fit.",
     "details": [],
@@ -320,7 +320,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 8
   },
   {
@@ -328,7 +328,7 @@ export const products: Product[] = [
     "slug": "1-800-bankroll-zip-up-baby-blue",
     "name": "1-800-Bankroll Zip Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 3399,
     "currency": "USD",
     "description": "Baby blue full-zip hoodie printed with a 1-800 call-receipt graphic and a starburst accent across the chest. Split kangaroo pockets and ribbed cuffs. A softer colorway from the 1-800-Bankroll line that is easy to layer year-round.",
     "details": [],
@@ -366,7 +366,7 @@ export const products: Product[] = [
     "slug": "afterlife-fc-maroon-away-jersey",
     "name": "Afterlife FC Maroon Away Jersey",
     "category": "longsleeves",
-    "price": 3500,
+    "price": 3199,
     "currency": "USD",
     "description": "White long-sleeve football jersey with a maroon portrait print sweeping across the body and sleeves. Details include a Cyrillic chest graphic, contrast piping and a crew collar. Wear it loose over baggy denim. See the second photo for the back.",
     "details": [],
@@ -404,7 +404,7 @@ export const products: Product[] = [
     "slug": "american-psycho-tee",
     "name": "American Psycho Tee",
     "category": "shirts",
-    "price": 2900,
+    "price": 3399,
     "currency": "USD",
     "description": "Washed black heavyweight tee with an oversized halftone screaming-face print across the front. Boxy fit with dropped shoulders. The washed finish gives the print a faded, vintage look.",
     "details": [],
@@ -442,7 +442,7 @@ export const products: Product[] = [
     "slug": "rhinestone-jeans",
     "name": "Rhinestone Jeans",
     "category": "pants-jeans",
-    "price": 7800,
+    "price": 2799,
     "currency": "USD",
     "description": "Dark indigo wide-leg jeans with a rhinestone-studded design on the back pocket and contrast stitching. Five-pocket build with a relaxed, baggy fit. Clean from the front, a statement from behind.",
     "details": [],
@@ -472,7 +472,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 12
   },
   {
@@ -480,7 +480,7 @@ export const products: Product[] = [
     "slug": "valley-zip-hoodie",
     "name": "Valley Zip Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 2899,
     "currency": "USD",
     "description": "Full-zip hoodie in an all-over vintage print with \"Valley\" lettering, finished with raw-edge pink fringe panels. Patch pockets and a lined hood complete the build. Boxy, cropped fit that sits right over wide-leg denim.",
     "details": [],
@@ -518,7 +518,7 @@ export const products: Product[] = [
     "slug": "camo-raglan",
     "name": "Camo Raglan",
     "category": "longsleeves",
-    "price": 2500,
+    "price": 2399,
     "currency": "USD",
     "description": "White long sleeve raglan tee with contrast digital camo sleeves and a ringer collar. A clean, sporty base layer with a utility twist — wear it on its own or under a hoodie.",
     "details": [],
@@ -556,7 +556,7 @@ export const products: Product[] = [
     "slug": "halo-rhinestone-tee-washed-grey",
     "name": "Halo Rhinestone Tee",
     "category": "shirts",
-    "price": 2700,
+    "price": 2899,
     "currency": "USD",
     "description": "Washed grey tee with a rhinestone halo ellipse and twin starbursts set across the chest. Boxy fit with dropped shoulders. Subtle from a distance, it catches the light up close.",
     "details": [],
@@ -594,7 +594,7 @@ export const products: Product[] = [
     "slug": "flame-denim-pink-acid-wash",
     "name": "Flame Denim",
     "category": "pants-jeans",
-    "price": 3500,
+    "price": 2999,
     "currency": "USD",
     "description": "Wide-leg baggy jeans in a pink and sand acid wash, with gothic flame lettering printed down the back of both legs. A loud, washed-out pair made to be the focal point of the fit.",
     "details": [],
@@ -632,7 +632,7 @@ export const products: Product[] = [
     "slug": "bandana-patchwork-zip-hoodie",
     "name": "Bandana Patchwork Zip Hoodie - Sage Multi",
     "category": "hoodies",
-    "price": 3600,
+    "price": 2099,
     "currency": "USD",
     "description": "Full-zip hoodie built from diagonal patchwork panels of distressed paisley bandana jacquard in washed sage, olive and bone. Raw-edge seams, a front kangaroo pocket and a contrast-lined hood. Faded ribbed cuffs and hem finish the worn-in look.",
     "details": [],
@@ -670,7 +670,7 @@ export const products: Product[] = [
     "slug": "script-longsleeve",
     "name": "Script Long Sleeve",
     "category": "longsleeves",
-    "price": 2600,
+    "price": 3199,
     "currency": "USD",
     "description": "Black boxy long sleeve with white gothic script embroidered down both sleeves and a clean front. Minimal up top and detailed on the arms — an everyday piece with a premium finish.",
     "details": [],
@@ -708,7 +708,7 @@ export const products: Product[] = [
     "slug": "1-800-pinksex-tee",
     "name": "1-800-PINKSEX Tee",
     "category": "shirts",
-    "price": 2500,
+    "price": 2699,
     "currency": "USD",
     "description": "Washed black tee with a vintage black-and-white pin-up photo print and hot pink 1-800-PINKSEX lettering. Boxy fit. A cheeky, retro-inspired graphic with a washed, lived-in feel.",
     "details": [],
@@ -746,7 +746,7 @@ export const products: Product[] = [
     "slug": "snake-denim-teal-python",
     "name": "Snake Denim",
     "category": "pants-jeans",
-    "price": 3300,
+    "price": 3299,
     "currency": "USD",
     "description": "Straight-to-flare jeans in washed teal denim with an all-over faded python print. Five-pocket build. A standout alternative to classic blue denim that pairs well with black or white tops.",
     "details": [],
@@ -784,7 +784,7 @@ export const products: Product[] = [
     "slug": "graffiti-distressed-hoodie-heather-grey",
     "name": "Graffiti Distressed Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 3099,
     "currency": "USD",
     "description": "Heavily distressed heather grey hoodie covered in hand-drawn graffiti sketches and scrawled text. Pearl-studded lettering sits across the chest, with shredded detailing throughout. Every angle has something to look at.",
     "details": [],
@@ -822,7 +822,7 @@ export const products: Product[] = [
     "slug": "flag-raglan-ls",
     "name": "Flag Raglan Long Sleeve",
     "category": "longsleeves",
-    "price": 4800,
+    "price": 2199,
     "currency": "USD",
     "description": "Off-white raglan long sleeve with camo sleeves and a distressed American flag print featuring a lion crest and star border. A vintage Americana graphic with a military edge.",
     "details": [],
@@ -852,7 +852,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 22
   },
   {
@@ -860,7 +860,7 @@ export const products: Product[] = [
     "slug": "summer-ballet-tee",
     "name": "Summer Ballet Tee",
     "category": "shirts",
-    "price": 200,
+    "price": 3399,
     "currency": "USD",
     "description": "Cream tee with a layered vintage-style print: \"summer ballet ca. 2002\", race numbers and crayon scribble details. A playful, archival-feeling graphic that pairs well with light-wash denim.",
     "details": [],
@@ -898,7 +898,7 @@ export const products: Product[] = [
     "slug": "saint-studded-denim-washed-tan",
     "name": "Saint Studded Denim",
     "category": "pants-jeans",
-    "price": 3500,
+    "price": 3499,
     "currency": "USD",
     "description": "Wide-leg jeans in a heavily washed tan and black marble finish, with spray-painted SAINT lettering and an S emblem. Raw rips and silver studs are scattered down both legs. A heavy-hitting statement pair.",
     "details": [],
@@ -936,7 +936,7 @@ export const products: Product[] = [
     "slug": "bandana-patchwork-zip-hoodie-olive-grey-multi",
     "name": "Bandana Patchwork Zip Hoodie - Olive Grey Multi",
     "category": "hoodies",
-    "price": 3300,
+    "price": 2099,
     "currency": "USD",
     "description": "Full-zip hoodie built from washed bandana-print patchwork panels in olive and grey tones. Raw-edge seams, a kangaroo pocket and ribbed cuffs. A more muted take on the patchwork zip that pairs easily with dark or washed denim.",
     "details": [],
@@ -974,7 +974,7 @@ export const products: Product[] = [
     "slug": "sketch-collage-ls",
     "name": "Sketch Collage Long Sleeve",
     "category": "longsleeves",
-    "price": 5200,
+    "price": 2699,
     "currency": "USD",
     "description": "Cream long sleeve covered in a hand-drawn collage of handwritten text blocks, a sketched portrait, a photo patch and paint splatter. An art-journal look with new details every time you look.",
     "details": [],
@@ -1004,7 +1004,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 26
   },
   {
@@ -1012,7 +1012,7 @@ export const products: Product[] = [
     "slug": "grill-tee",
     "name": "Grill Tee",
     "category": "shirts",
-    "price": 2300,
+    "price": 2399,
     "currency": "USD",
     "description": "Black heavyweight tee with a stacked black-and-white grill smile print on the front. A bold, high-contrast graphic that keeps the palette simple and the impact high.",
     "details": [],
@@ -1050,7 +1050,7 @@ export const products: Product[] = [
     "slug": "saint-faded-jeans",
     "name": "Saint Faded Jeans",
     "category": "pants-jeans",
-    "price": 3500,
+    "price": 3299,
     "currency": "USD",
     "description": "Heavily acid-washed wide-leg jeans with raised script embroidery, a \"23\" varsity patch, distressed patchwork and stitched text down the leg. Relaxed baggy fit, loaded with detail from waist to hem.",
     "details": [],
@@ -1088,7 +1088,7 @@ export const products: Product[] = [
     "slug": "cigarette-graphic-zip-hoodie-washed-olive",
     "name": "Cigarette Graphic Zip Hoodie",
     "category": "hoodies",
-    "price": 3200,
+    "price": 2799,
     "currency": "USD",
     "description": "Sun-faded olive full-zip hoodie with a row of photo-real cigarette butt graphics across the chest. Kangaroo pocket, ribbed cuffs and hem. A darkly humorous graphic on a broken-in, vintage-washed base.",
     "details": [],
@@ -1126,7 +1126,7 @@ export const products: Product[] = [
     "slug": "camo-text-ls",
     "name": "Camo Text Long Sleeve",
     "category": "longsleeves",
-    "price": 4800,
+    "price": 2399,
     "currency": "USD",
     "description": "Woodland camo long sleeve with a yellow stacked text print on the chest and yellow script embroidery down both sleeves. The bright accents pop against the camo for a bold, layered look.",
     "details": [],
@@ -1156,7 +1156,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 30
   },
   {
@@ -1164,7 +1164,7 @@ export const products: Product[] = [
     "slug": "blessed-script-tee",
     "name": "Blessed Script Tee",
     "category": "shirts",
-    "price": 3400,
+    "price": 3299,
     "currency": "USD",
     "description": "Heather grey tee with an oversized black \"Blessed\" script print running diagonally up the front. Simple, bold and easy to style with any wash of denim.",
     "details": [],
@@ -1194,7 +1194,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 31
   },
   {
@@ -1202,7 +1202,7 @@ export const products: Product[] = [
     "slug": "ggg-patch-denim-jeans",
     "name": "GGG Patch Denim Jeans",
     "category": "pants-jeans",
-    "price": 3000,
+    "price": 2199,
     "currency": "USD",
     "description": "Light-wash wide-leg jeans with stacked multicolor chenille \"G\" patches down one leg and frayed, distressed hems. A playful, textured detail on an easy everyday wash.",
     "details": [],
@@ -1240,7 +1240,7 @@ export const products: Product[] = [
     "slug": "notebook-zip-hoodie",
     "name": "Notebook Zip Hoodie",
     "category": "hoodies",
-    "price": 3400,
+    "price": 2199,
     "currency": "USD",
     "description": "Cream full-zip hoodie printed like a page of lined notebook paper, with blue rules and red margin lines running across the body and up the hood. Covered in hand-drawn graffiti scribbles in black, purple and orange, finished with a red zip and contrast stitching.",
     "details": [],
@@ -1278,7 +1278,7 @@ export const products: Product[] = [
     "slug": "union-distressed-ls",
     "name": "Union Distressed Long Sleeve",
     "category": "longsleeves",
-    "price": 4600,
+    "price": 2099,
     "currency": "USD",
     "description": "Cream long sleeve with a distressed black Union Jack print rendered in mixed leopard and marble textures, with small text underneath. A British flag graphic with a gritty, textured twist.",
     "details": [],
@@ -1308,7 +1308,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 34
   },
   {
@@ -1316,7 +1316,7 @@ export const products: Product[] = [
     "slug": "tulsa-sketch-tee",
     "name": "Tulsa Sketch Tee",
     "category": "shirts",
-    "price": 4400,
+    "price": 2099,
     "currency": "USD",
     "description": "Off-white tee covered in a hand-drawn sketch collage: scrawled \"I met you in Tulsa\" text, cartoon faces, green paint marks and PALY lettering. A sketchbook-style graphic with plenty of character.",
     "details": [],
@@ -1346,7 +1346,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 35
   },
   {
@@ -1354,7 +1354,7 @@ export const products: Product[] = [
     "slug": "embellished-cargo-denim",
     "name": "Embellished Cargo Denim",
     "category": "pants-jeans",
-    "price": 3400,
+    "price": 2199,
     "currency": "USD",
     "description": "Wide-leg cargo jeans in a muddy vintage wash with pearl-studded swirl and starburst embellishments. Raw rips and oversized flap cargo pockets on both legs. Utility meets embellishment in one heavily detailed pair.",
     "details": [],
@@ -1392,7 +1392,7 @@ export const products: Product[] = [
     "slug": "star-applique-zip-hoodie-cream",
     "name": "Star Appliqué Zip Hoodie",
     "category": "hoodies",
-    "price": 3100,
+    "price": 2899,
     "currency": "USD",
     "description": "Washed cream full-zip hoodie with raised puff star appliqués on the chest and sleeves. Eyelet-trimmed hood and a stitched kangaroo pocket. A soft neutral with standout texture.",
     "details": [],
@@ -1430,7 +1430,7 @@ export const products: Product[] = [
     "slug": "graffiti-art-ls",
     "name": "Graffiti Art Long Sleeve",
     "category": "longsleeves",
-    "price": 6800,
+    "price": 2399,
     "currency": "USD",
     "description": "Cream long sleeve with airbrushed graffiti faces, hearts and stars across the front. A gold chain print runs down one sleeve and stars down the other. A colorful, hand-painted look made to stand out.",
     "details": [],
@@ -1460,7 +1460,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 38
   },
   {
@@ -1468,7 +1468,7 @@ export const products: Product[] = [
     "slug": "distressed-text-tee",
     "name": "Distressed Text Tee",
     "category": "shirts",
-    "price": 5200,
+    "price": 3099,
     "currency": "USD",
     "description": "Washed off-white tee with a printed text slogan across the chest, red paint marks and a smudged, distressed finish. A lived-in, thrifted look from the very first wear.",
     "details": [],
@@ -1498,7 +1498,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 39
   },
   {
@@ -1506,7 +1506,7 @@ export const products: Product[] = [
     "slug": "painters-cargo-pants",
     "name": "Painter's Cargo Pants",
     "category": "pants-jeans",
-    "price": 3200,
+    "price": 2399,
     "currency": "USD",
     "description": "Wide-leg cargo pants in a crackled, paint-splattered wash of red, yellow and blue over sand. Raw rips and oversized flap cargo pockets complete the workwear-inspired look.",
     "details": [],
@@ -1544,7 +1544,7 @@ export const products: Product[] = [
     "slug": "painted-faces-hoodie-washed-black",
     "name": "Painted Faces Hoodie",
     "category": "hoodies",
-    "price": 3300,
+    "price": 3099,
     "currency": "USD",
     "description": "Washed black heavyweight hoodie covered in hand-painted splatter, chalk scribbles and graffiti strokes in pink, yellow and blue, with dripping green painted faces across the chest. Kangaroo pocket and ribbed cuffs.",
     "details": [],
@@ -1582,7 +1582,7 @@ export const products: Product[] = [
     "slug": "distressed-text-ls",
     "name": "Distressed Text Long Sleeve - Washed Grey",
     "category": "longsleeves",
-    "price": 5800,
+    "price": 2899,
     "currency": "USD",
     "description": "Washed grey long sleeve with a typewriter-style text print and paint marks. Dirt-washed cuffs and hem plus small holes throughout give it a genuinely worn-in feel.",
     "details": [],
@@ -1612,7 +1612,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 42
   },
   {
@@ -1620,7 +1620,7 @@ export const products: Product[] = [
     "slug": "distressed-symbol-tee",
     "name": "Distressed Symbol Tee",
     "category": "shirts",
-    "price": 6800,
+    "price": 2099,
     "currency": "USD",
     "description": "Washed olive tee with a pink cross-and-triangle symbol print, gold foil marks and heavy distressing. Elbow-length sleeves give it a relaxed, oversized drape.",
     "details": [],
@@ -1650,7 +1650,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 43
   },
   {
@@ -1658,7 +1658,7 @@ export const products: Product[] = [
     "slug": "saints-leopard-jeans",
     "name": "Saints Leopard Jeans",
     "category": "pants-jeans",
-    "price": 7800,
+    "price": 3399,
     "currency": "USD",
     "description": "Straight-leg jeans in washed leopard-print denim with distressed SAINTS appliqué lettering across the front. A patched, paint-streaked knee, a printed label patch, studded seams and raw hems pile on the detail.",
     "details": [],
@@ -1688,7 +1688,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 44
   },
   {
@@ -1696,7 +1696,7 @@ export const products: Product[] = [
     "slug": "camo-graffiti-zip-hoodie",
     "name": "Graffiti Camo Zip Hoodie",
     "category": "hoodies",
-    "price": 3400,
+    "price": 2099,
     "currency": "USD",
     "description": "Woodland camo full-zip hoodie covered in hand-scrawled graffiti, with pink and purple frayed trim around the hood, pockets and cuffs. Mesh-lined hood and pin-badge details on the chest. Camo with a chaotic twist.",
     "details": [],
@@ -1734,7 +1734,7 @@ export const products: Product[] = [
     "slug": "spike-orbit-ls",
     "name": "Spike Orbit Long Sleeve",
     "category": "longsleeves",
-    "price": 5400,
+    "price": 2999,
     "currency": "USD",
     "description": "Cream long sleeve with a black spiked orb and orbit-ring illustration across the front. A sharp graphic on a clean base — easy to wear, hard to miss.",
     "details": [],
@@ -1764,7 +1764,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 46
   },
   {
@@ -1772,7 +1772,7 @@ export const products: Product[] = [
     "slug": "fangs-tee",
     "name": "Fangs Tee",
     "category": "shirts",
-    "price": 3800,
+    "price": 3399,
     "currency": "USD",
     "description": "Oversized acid-washed black tee with a bold, distressed vampire fangs graphic screen-printed in white across the chest. High contrast and a little menacing.",
     "details": [],
@@ -1802,7 +1802,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 47
   },
   {
@@ -1810,7 +1810,7 @@ export const products: Product[] = [
     "slug": "camo-graffiti-jeans",
     "name": "Camo Graffiti Jeans",
     "category": "pants-jeans",
-    "price": 7800,
+    "price": 2299,
     "currency": "USD",
     "description": "Wide-leg jeans in washed woodland camo denim with tonal script embroidery down the side seam and a red GALLERY patch. Finished with a stitched star on the leg, button fly, a ripped knee and raw frayed hems.",
     "details": [],
@@ -1840,7 +1840,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 48
   },
   {
@@ -1848,7 +1848,7 @@ export const products: Product[] = [
     "slug": "nakamoto-rhinestone-sweatshirt",
     "name": "Nakamoto Rhinestone Sweatshirt",
     "category": "hoodies",
-    "price": 3200,
+    "price": 2099,
     "currency": "USD",
     "description": "Washed sage-green crewneck with a distressed \"Satoshi Nakamoto\" chest print and pearl and rhinestone studs scattered across the shoulders. Oversized drop-shoulder fit with ribbed cuffs and hem.",
     "details": [],
@@ -1886,7 +1886,7 @@ export const products: Product[] = [
     "slug": "camo-thermal-ls",
     "name": "Camo Thermal Long Sleeve",
     "category": "longsleeves",
-    "price": 5800,
+    "price": 3399,
     "currency": "USD",
     "description": "Waffle-knit thermal long sleeve in an all-over woodland camo print with ribbed cuffs. A textured layering essential that works alone or under a zip hoodie.",
     "details": [],
@@ -1916,7 +1916,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 50
   },
   {
@@ -1924,7 +1924,7 @@ export const products: Product[] = [
     "slug": "star-arc-tee",
     "name": "Star Arc Tee",
     "category": "shirts",
-    "price": 3800,
+    "price": 2199,
     "currency": "USD",
     "description": "Cream oversized tee with a bold, distressed graphic of a biting arc jaw and starburst cross motif printed in washed black across the front. A striking, abstract design on a neutral base.",
     "details": [],
@@ -1954,7 +1954,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 51
   },
   {
@@ -1962,7 +1962,7 @@ export const products: Product[] = [
     "slug": "text-graphic-jeans",
     "name": "Text Graphic Jeans",
     "category": "pants-jeans",
-    "price": 7800,
+    "price": 3399,
     "currency": "USD",
     "description": "Black wide-leg jeans covered in multicolor printed text in pink, yellow, green and blue across the back and down the legs. Relaxed, baggy fit. Pair with a simple black tee and let the denim do the talking.",
     "details": [],
@@ -1992,7 +1992,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 52
   },
   {
@@ -2000,7 +2000,7 @@ export const products: Product[] = [
     "slug": "paint-splatter-hoodie",
     "name": "Paint Splatter Hoodie",
     "category": "hoodies",
-    "price": 2800,
+    "price": 3399,
     "currency": "USD",
     "description": "Heather grey pullover hoodie covered in multicolor paint splatter and brush strokes, with a small chest script. Kangaroo pocket and a relaxed, oversized fit. The studio-worn look without the mess.",
     "details": [],
@@ -2038,7 +2038,7 @@ export const products: Product[] = [
     "slug": "military-raglan-ls",
     "name": "Military Raglan Long Sleeve",
     "category": "longsleeves",
-    "price": 4600,
+    "price": 3299,
     "currency": "USD",
     "description": "Heather grey raglan long sleeve with camo sleeves and a distressed number 7 graphic surrounded by stencil text blocks. A military-meets-varsity look.",
     "details": [],
@@ -2068,7 +2068,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 54
   },
   {
@@ -2076,7 +2076,7 @@ export const products: Product[] = [
     "slug": "gallery-sketch-ringer-tee",
     "name": "Gallery Sketch Ringer Tee",
     "category": "shirts",
-    "price": 4000,
+    "price": 2499,
     "currency": "USD",
     "description": "Cream ringer tee with black collar and cuff trim, featuring a hand-drawn sketch collage graphic across the front. The contrast trim gives it a vintage, retro-sport feel.",
     "details": [],
@@ -2106,7 +2106,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 55
   },
   {
@@ -2114,7 +2114,7 @@ export const products: Product[] = [
     "slug": "patchwork-jeans",
     "name": "Patchwork Jeans - Vintage Wash",
     "category": "pants-jeans",
-    "price": 7800,
+    "price": 3299,
     "currency": "USD",
     "description": "Vintage-wash wide-leg jeans with a studded script appliqué across the front and a drawstring waist. Racing-style patches run down both legs: stars, a 14, USA plates and more.",
     "details": [],
@@ -2144,7 +2144,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 56
   },
   {
@@ -2152,7 +2152,7 @@ export const products: Product[] = [
     "slug": "apocalypse-graphic-zip-hoodie",
     "name": "Apocalypse Graphic Zip Hoodie",
     "category": "hoodies",
-    "price": 3400,
+    "price": 2699,
     "currency": "USD",
     "description": "Black full-zip hoodie with a stacked pink and mint \"apocalypse\" sleeve print, an eyelet-trimmed hood and a leopard stripe down the center of the hood. Cropped boxy fit.",
     "details": [],
@@ -2190,7 +2190,7 @@ export const products: Product[] = [
     "slug": "cross-henley-ls",
     "name": "Cross Henley Long Sleeve",
     "category": "longsleeves",
-    "price": 4600,
+    "price": 2499,
     "currency": "USD",
     "description": "Washed black henley long sleeve with a button placket and a distressed gothic cross patch on the chest. A darker take on the classic henley.",
     "details": [],
@@ -2220,7 +2220,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 58
   },
   {
@@ -2228,7 +2228,7 @@ export const products: Product[] = [
     "slug": "chrome-grill-tee",
     "name": "Chrome Grill Tee",
     "category": "shirts",
-    "price": 4000,
+    "price": 2299,
     "currency": "USD",
     "description": "Black oversized tee with a photorealistic chrome grillz graphic printed large across the chest. Shiny, loud and made to be seen.",
     "details": [],
@@ -2258,7 +2258,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 59
   },
   {
@@ -2266,7 +2266,7 @@ export const products: Product[] = [
     "slug": "distressed-baggy-jeans",
     "name": "Distressed Baggy Jeans",
     "category": "pants-jeans",
-    "price": 6800,
+    "price": 2099,
     "currency": "USD",
     "description": "Light-wash baggy jeans with intentional rips and distressing throughout for a raw streetwear look. An easy go-to pair that works with any graphic tee or hoodie.",
     "details": [],
@@ -2296,7 +2296,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 60
   },
   {
@@ -2304,7 +2304,7 @@ export const products: Product[] = [
     "slug": "gem-sleeve-zip-hoodie",
     "name": "Gem Sleeve Zip Hoodie",
     "category": "hoodies",
-    "price": 3300,
+    "price": 3499,
     "currency": "USD",
     "description": "Washed black full-zip hoodie with multicolor rhinestone gems scattered down one sleeve, raw-edge pockets and a yellow sleeve tab. Boxy cropped fit.",
     "details": [],
@@ -2342,7 +2342,7 @@ export const products: Product[] = [
     "slug": "star-camo-ls",
     "name": "Star Camo Long Sleeve",
     "category": "longsleeves",
-    "price": 4600,
+    "price": 2699,
     "currency": "USD",
     "description": "Camo long sleeve with a mirrored pink graffiti graphic and scattered star prints across the chest. Pink flame graphics run down each sleeve for a bold, high-contrast finish.",
     "details": [],
@@ -2372,7 +2372,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 62
   },
   {
@@ -2380,7 +2380,7 @@ export const products: Product[] = [
     "slug": "gallery-sketch-tee-cream",
     "name": "Gallery Sketch Tee",
     "category": "shirts",
-    "price": 4000,
+    "price": 3499,
     "currency": "USD",
     "description": "Cream oversized tee with an abstract hand-drawn sketch collage printed across the front. A clean, art-forward graphic that pairs easily with washed denim.",
     "details": [],
@@ -2410,7 +2410,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 63
   },
   {
@@ -2418,7 +2418,7 @@ export const products: Product[] = [
     "slug": "patchwork-jeans-light-blue",
     "name": "Patchwork Jeans - Light Blue",
     "category": "pants-jeans",
-    "price": 7000,
+    "price": 2199,
     "currency": "USD",
     "description": "Light blue baggy jeans with patchwork detailing and a badge graphic on the back pocket. A relaxed everyday pair with just enough detail.",
     "details": [],
@@ -2448,7 +2448,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 64
   },
   {
@@ -2456,7 +2456,7 @@ export const products: Product[] = [
     "slug": "camo-14-zip-hoodie",
     "name": "Camo 14 Zip Hoodie",
     "category": "hoodies",
-    "price": 3200,
+    "price": 2599,
     "currency": "USD",
     "description": "Faded desert-camo full-zip hoodie with a gold \"14\" varsity appliqué and a leopard-print kangaroo pocket. Relaxed oversized fit.",
     "details": [],
@@ -2494,7 +2494,7 @@ export const products: Product[] = [
     "slug": "flag-camo-thermal",
     "name": "Flag Camo Thermal",
     "category": "longsleeves",
-    "price": 4800,
+    "price": 3199,
     "currency": "USD",
     "description": "White thermal raglan with an American flag panel on one sleeve and grey camo with a cross floral print on the other. Mismatched sleeves make this an easy statement piece.",
     "details": [],
@@ -2524,7 +2524,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 66
   },
   {
@@ -2532,7 +2532,7 @@ export const products: Product[] = [
     "slug": "porsche-text-tee",
     "name": "Porsche Text Tee",
     "category": "shirts",
-    "price": 3600,
+    "price": 3199,
     "currency": "USD",
     "description": "White oversized tee with a bold hand-drawn text graphic reading \"Need Money For Porsche\" across the chest. Tongue-in-cheek and easy to wear.",
     "details": [],
@@ -2562,7 +2562,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 67
   },
   {
@@ -2570,7 +2570,7 @@ export const products: Product[] = [
     "slug": "floral-pocket-jeans",
     "name": "Floral Pocket Jeans",
     "category": "pants-jeans",
-    "price": 7200,
+    "price": 3299,
     "currency": "USD",
     "description": "Dark navy baggy jeans with an oversized cherry blossom embroidery panel running down one leg. An eye-catching detail on a classic dark wash.",
     "details": [],
@@ -2600,7 +2600,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 68
   },
   {
@@ -2608,7 +2608,7 @@ export const products: Product[] = [
     "slug": "sketch-graphic-hoodie",
     "name": "Sketch Graphic Hoodie",
     "category": "hoodies",
-    "price": 3000,
+    "price": 3399,
     "currency": "USD",
     "description": "Cream pullover hoodie with an all-over hand-sketched city collage on the back and sleeves: graffiti, script and pastel color pops. Relaxed fit.",
     "details": [],
@@ -2646,7 +2646,7 @@ export const products: Product[] = [
     "slug": "camo-script-raglan",
     "name": "Camo Script Raglan",
     "category": "longsleeves",
-    "price": 4800,
+    "price": 2899,
     "currency": "USD",
     "description": "Oatmeal raglan long sleeve with camo sleeves featuring red script lettering running vertically down each arm. A sporty raglan with a bold sleeve detail.",
     "details": [],
@@ -2676,7 +2676,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 70
   },
   {
@@ -2684,7 +2684,7 @@ export const products: Product[] = [
     "slug": "guardian-angel-tee",
     "name": "Guardian Angel Tee",
     "category": "shirts",
-    "price": 4000,
+    "price": 2399,
     "currency": "USD",
     "description": "White oversized tee with a bold text graphic asking \"Do you ever feel like your Guardian Angel went out for a Smoke break?\" with scattered cigarette imagery. Dark humor, clean execution.",
     "details": [],
@@ -2714,7 +2714,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 71
   },
   {
@@ -2722,7 +2722,7 @@ export const products: Product[] = [
     "slug": "faded-baggy-jeans",
     "name": "Faded Baggy Jeans",
     "category": "pants-jeans",
-    "price": 6600,
+    "price": 2999,
     "currency": "USD",
     "description": "Black baggy jeans with a washed-out, faded finish and a relaxed fit throughout. An easy everyday base for louder graphic tops.",
     "details": [],
@@ -2752,7 +2752,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 72
   },
   {
@@ -2760,7 +2760,7 @@ export const products: Product[] = [
     "slug": "pink-star-stud-zip-hoodie",
     "name": "Pink Star Stud Zip Hoodie",
     "category": "hoodies",
-    "price": 3200,
+    "price": 2899,
     "currency": "USD",
     "description": "Washed pink full-zip hoodie with studded star outlines on the hood and chest and scattered rhinestones across the front. Kangaroo pocket and a boxy fit.",
     "details": [],
@@ -2798,7 +2798,7 @@ export const products: Product[] = [
     "slug": "script-oversized-ls",
     "name": "Script Oversized Long Sleeve",
     "category": "longsleeves",
-    "price": 4400,
+    "price": 2399,
     "currency": "USD",
     "description": "Washed burgundy oversized long sleeve with a large, flowing black script graphic across the chest. A rich color paired with a clean, bold graphic.",
     "details": [],
@@ -2828,7 +2828,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 74
   },
   {
@@ -2836,7 +2836,7 @@ export const products: Product[] = [
     "slug": "pure-love-graphic-tee",
     "name": "Pure Love Graphic Tee",
     "category": "shirts",
-    "price": 3800,
+    "price": 2299,
     "currency": "USD",
     "description": "White oversized tee with large kanji characters and a bold \"pure love\" overlay in pink and black. Clean, graphic and easy to style.",
     "details": [],
@@ -2866,7 +2866,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 75
   },
   {
@@ -2874,7 +2874,7 @@ export const products: Product[] = [
     "slug": "cargo-baggy-jeans",
     "name": "Cargo Baggy Jeans",
     "category": "pants-jeans",
-    "price": 7000,
+    "price": 2199,
     "currency": "USD",
     "description": "Dark olive baggy cargo jeans with utility pockets and a relaxed wide-leg fit. A practical everyday cargo with plenty of room.",
     "details": [],
@@ -2904,7 +2904,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 76
   },
   {
@@ -2912,7 +2912,7 @@ export const products: Product[] = [
     "slug": "camo-stud-cross-zip-hoodie",
     "name": "Camo Stud Cross Zip Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 2199,
     "currency": "USD",
     "description": "Woodland camo full-zip hoodie with a large silver-studded cross down the front and studded trails along the hood and sleeves. Oversized fit.",
     "details": [],
@@ -2950,7 +2950,7 @@ export const products: Product[] = [
     "slug": "pink-camo-thermal-ls",
     "name": "Pink Camo Thermal Long Sleeve",
     "category": "longsleeves",
-    "price": 4600,
+    "price": 2599,
     "currency": "USD",
     "description": "All-over camo thermal long sleeve with pink script lettering running vertically along each side seam. A textured layering piece with a softer color twist.",
     "details": [],
@@ -2980,7 +2980,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 78
   },
   {
@@ -2988,7 +2988,7 @@ export const products: Product[] = [
     "slug": "chrow-text-tee",
     "name": "Chrow Text Tee",
     "category": "shirts",
-    "price": 3600,
+    "price": 3099,
     "currency": "USD",
     "description": "White oversized tee with a hand-drawn grunge text graphic reading \"Need Money For Chrow\" across the chest. A raw, handwritten-style slogan tee.",
     "details": [],
@@ -3018,7 +3018,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 79
   },
   {
@@ -3026,7 +3026,7 @@ export const products: Product[] = [
     "slug": "tiger-embroidery-jeans",
     "name": "Tiger Embroidery Jeans",
     "category": "pants-jeans",
-    "price": 7600,
+    "price": 2899,
     "currency": "USD",
     "description": "Dark indigo wide-leg jeans with a large embroidered tiger leaping through clouds on one leg and gold bamboo stalks climbing the other. Red brocade pocket facings and an embroidered patch at the waist finish the look.",
     "details": [],
@@ -3056,7 +3056,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 80
   },
   {
@@ -3064,7 +3064,7 @@ export const products: Product[] = [
     "slug": "embellished-denim-bomber",
     "name": "Embellished Denim Bomber",
     "category": "hoodies",
-    "price": 3500,
+    "price": 3099,
     "currency": "USD",
     "description": "Cropped denim bomber in a dirty vintage teal wash with pearl-studded swirl embellishments across the chest. Stud-trimmed pockets, raw rips and distressed tan rib trim.",
     "details": [],
@@ -3102,7 +3102,7 @@ export const products: Product[] = [
     "slug": "text-oversized-ls",
     "name": "Text Oversized Long Sleeve",
     "category": "longsleeves",
-    "price": 4400,
+    "price": 3299,
     "currency": "USD",
     "description": "White oversized long sleeve with a bold, distressed editorial text graphic on the chest. Minimal, typographic and easy to layer.",
     "details": [],
@@ -3132,7 +3132,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 82
   },
   {
@@ -3140,7 +3140,7 @@ export const products: Product[] = [
     "slug": "rhinestone-wash-jeans",
     "name": "Rhinestone Wash Jeans",
     "category": "pants-jeans",
-    "price": 7800,
+    "price": 2799,
     "currency": "USD",
     "description": "Grey acid-washed baggy jeans with rhinestone and crystal detailing throughout. A relaxed fit with plenty of sparkle.",
     "details": [],
@@ -3170,7 +3170,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 83
   },
   {
@@ -3178,7 +3178,7 @@ export const products: Product[] = [
     "slug": "saint-los-santos-zip-hoodie-washed-navy",
     "name": "Saint Los Santos Zip Hoodie",
     "category": "hoodies",
-    "price": 3300,
+    "price": 2499,
     "currency": "USD",
     "description": "Washed navy zip hoodie with studded SAINT varsity lettering, a laurel crown crest and a LOS SANTOS coordinates print. Scattered rhinestones run down the sleeves, with distressed rips throughout.",
     "details": [],
@@ -3216,7 +3216,7 @@ export const products: Product[] = [
     "slug": "distressed-text-ls-white",
     "name": "Distressed Text Long Sleeve - White",
     "category": "longsleeves",
-    "price": 4400,
+    "price": 3399,
     "currency": "USD",
     "description": "White oversized long sleeve with a layered, distressed typography graphic on the chest. A clean base with a gritty, editorial finish.",
     "details": [],
@@ -3246,7 +3246,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 85
   },
   {
@@ -3254,7 +3254,7 @@ export const products: Product[] = [
     "slug": "camo-baggy-jeans",
     "name": "Camo Baggy Jeans",
     "category": "pants-jeans",
-    "price": 7000,
+    "price": 2499,
     "currency": "USD",
     "description": "All-over camo print baggy jeans with a relaxed wide-leg fit and orange hardware details.",
     "details": [],
@@ -3284,7 +3284,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 86
   },
   {
@@ -3292,7 +3292,7 @@ export const products: Product[] = [
     "slug": "beaded-workwear-zip-hoodie-washed-brown",
     "name": "Beaded Workwear Zip Hoodie",
     "category": "hoodies",
-    "price": 3400,
+    "price": 2799,
     "currency": "USD",
     "description": "Sun-faded brown workwear zip hoodie with hand-beaded starburst embroidery across the shoulders and pockets. A studded hood rim and light distressing throughout.",
     "details": [],
@@ -3330,7 +3330,7 @@ export const products: Product[] = [
     "slug": "distressed-collage-ls",
     "name": "Distressed Collage Long Sleeve",
     "category": "longsleeves",
-    "price": 4800,
+    "price": 2499,
     "currency": "USD",
     "description": "Washed black distressed long sleeve with a layered collage graphic and red number details across the chest and sleeves.",
     "details": [],
@@ -3360,7 +3360,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 88
   },
   {
@@ -3368,7 +3368,7 @@ export const products: Product[] = [
     "slug": "orbit-patchwork-zip-hoodie-washed-red",
     "name": "Orbit Patchwork Zip Hoodie",
     "category": "hoodies",
-    "price": 3300,
+    "price": 2199,
     "currency": "USD",
     "description": "Washed red zip hoodie with raw-edge suede-look appliqués: an orbit swirl, flame sleeve, star, 08 and globe patches. Patchwork sleeve panels and distressed rips finish the look.",
     "details": [],
@@ -3406,7 +3406,7 @@ export const products: Product[] = [
     "slug": "salvage-patch-zip-hoodie-washed-olive",
     "name": "Salvage Patch Zip Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 3299,
     "currency": "USD",
     "description": "Washed olive zip hoodie built from salvaged patchwork: camo, denim and red panels, a 13 varsity patch and tribal flame stitching. Eyelet details and heavy raw-edge distressing throughout.",
     "details": [],
@@ -3444,7 +3444,7 @@ export const products: Product[] = [
     "slug": "fade-core-zip-hoodie-washed-burgundy",
     "name": "Fade Core Zip Hoodie",
     "category": "hoodies",
-    "price": 2800,
+    "price": 3399,
     "currency": "USD",
     "description": "Burgundy waffle-knit zip hoodie with a sun-faded spray wash and a small tonal embroidered logo on the chest. Kangaroo pocket, ribbed cuffs and a boxy fit.",
     "details": [],
@@ -3482,7 +3482,7 @@ export const products: Product[] = [
     "slug": "drift-panel-zip-hoodie-washed-charcoal",
     "name": "Drift Panel Zip Hoodie",
     "category": "hoodies",
-    "price": 3000,
+    "price": 2499,
     "currency": "USD",
     "description": "Washed charcoal waffle-knit zip hoodie with sweeping contrast swoosh panels across the body and sleeves. Tonal chest logo, kangaroo pocket and a boxy fit.",
     "details": [],
@@ -3520,7 +3520,7 @@ export const products: Product[] = [
     "slug": "akira-winners-club-hoodie",
     "name": "Akira Winners Club Hoodie",
     "category": "hoodies",
-    "price": 3300,
+    "price": 2099,
     "currency": "USD",
     "description": "Washed olive zip hoodie with a stitched arch-letter appliqué across the chest, rhinestone studs all over and printed detailing on the hood.",
     "details": [],
@@ -3558,7 +3558,7 @@ export const products: Product[] = [
     "slug": "chaotic-athletics-hoodie",
     "name": "Chaotic Athletics Hoodie",
     "category": "hoodies",
-    "price": 3100,
+    "price": 2499,
     "currency": "USD",
     "description": "Faded pink pullover hoodie with a cracked \"Chaotic Athl. Div\" print, a sun-washed finish and distressed holes on the sleeves and body.",
     "details": [],
@@ -3596,7 +3596,7 @@ export const products: Product[] = [
     "slug": "make-art-hoodie",
     "name": "Make Art Hoodie",
     "category": "hoodies",
-    "price": 2900,
+    "price": 2399,
     "currency": "USD",
     "description": "Washed grey pullover hoodie with raised black \"Make Art Not Friends\" lettering and shredded distressing on the sleeves and pocket.",
     "details": [],
@@ -3634,7 +3634,7 @@ export const products: Product[] = [
     "slug": "i-love-ldn-hoodie",
     "name": "I Love LDN Hoodie",
     "category": "hoodies",
-    "price": 2900,
+    "price": 2199,
     "currency": "USD",
     "description": "Light blue washed pullover hoodie with a bold black \"I ♥ LDN\" print and a red heart with gold script detail.",
     "details": [],
@@ -3672,7 +3672,7 @@ export const products: Product[] = [
     "slug": "swag-face-hoodie",
     "name": "Swag Face Hoodie",
     "category": "hoodies",
-    "price": 3200,
+    "price": 2099,
     "currency": "USD",
     "description": "Brown washed pullover hoodie with a large portrait print and \"SWAG\" across the front, finished with bleach splatter on the sleeves.",
     "details": [],
@@ -3710,7 +3710,7 @@ export const products: Product[] = [
     "slug": "camo-zip-hoodie-pink-hood",
     "name": "Camo Zip Hoodie",
     "category": "hoodies",
-    "price": 3300,
+    "price": 3399,
     "currency": "USD",
     "description": "Classic woodland camo zip hoodie with a contrast hot-pink lined hood, front pouch pockets and ribbed cuffs.",
     "details": [],
@@ -3748,7 +3748,7 @@ export const products: Product[] = [
     "slug": "cloud-camo-zip-hoodie",
     "name": "Cloud Camo Zip Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 2699,
     "currency": "USD",
     "description": "Heavyweight washed zip hoodie in an all-over cloud camo print. Double-zip front, kangaroo pockets and ribbed cuffs. Available in 9 colorways.",
     "details": [],
@@ -3890,7 +3890,7 @@ export const products: Product[] = [
     "slug": "faded-red-zip-hoodie",
     "name": "Faded Red Zip Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 2999,
     "currency": "USD",
     "description": "Washed red heavyweight zip hoodie with a sun-faded finish across the chest, back, hood and sleeves. Brass zip, kangaroo pockets and ribbed cuffs and hem. A boxy, dropped-shoulder fit that wears like an old favourite from day one.",
     "details": [],
@@ -3926,7 +3926,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 100
   },
   {
@@ -3934,7 +3934,7 @@ export const products: Product[] = [
     "slug": "i-am-grateful-hoodie",
     "name": "I Am Grateful Hoodie",
     "category": "hoodies",
-    "price": 3400,
+    "price": 3499,
     "currency": "USD",
     "description": "White heavyweight pullover hoodie with a layered I AM GRATEFUL graphic across the chest, a bold condensed line printed over a tall serif one. Kangaroo pocket, ribbed cuffs and hem, and a clean back.",
     "details": [],
@@ -3970,7 +3970,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 101
   },
   {
@@ -3978,7 +3978,7 @@ export const products: Product[] = [
     "slug": "new-york-cross-hoodie",
     "name": "New York Cross Hoodie",
     "category": "hoodies",
-    "price": 3500,
+    "price": 3099,
     "currency": "USD",
     "description": "Black heavyweight pullover hoodie with a large icy blue chrome cross across the front, outlined in rhinestone-style studs, with an NY monogram at its centre. The same cross runs down both sleeves. Kangaroo pocket, ribbed cuffs and hem, and a clean back.",
     "details": [],
@@ -4014,7 +4014,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-15",
+    "releasedAt": "2026-11-30",
     "featuredRank": 102
   }
 ];
