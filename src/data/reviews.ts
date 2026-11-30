@@ -764,7 +764,7 @@ export const reviews: Review[] = [
     body: "this shit hard ngl",
     date: "2026-11-18",
     verified: true,
-    productSlug: "chaotic-athletics-hoodie",
+    productSlug: "athletic-barbed-pullover-crimson",
     purchasedAt: "2026-11-12",
     photo: null,
   },
