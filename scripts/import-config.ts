@@ -42,10 +42,6 @@ export const EXCLUDED_HANDLES: Record<string, string> = {
   "rhinestone-graphic-hoodie-sand": "Only photo shows the back of the hoodie; hidden until a front photo is added",
   "studded-cross-hoodie": "Only photo shows the back of the hoodie; hidden until a front photo is added",
   // Pulled 2026-11-30 after a pass over the live hoodies grid.
-  "chaotic-athletics-hoodie": "Removed from the storefront on request",
-  "valley-zip-hoodie": "Removed from the storefront on request",
-  "bandana-patchwork-zip-hoodie": "Removed from the storefront on request",
-  "blank-zipup-camo": "Removed from the storefront on request",
   "leather-patch-pullover-coal": "DITCH wordmark embroidered across the chest (brand name on the garment)",
 };
 
