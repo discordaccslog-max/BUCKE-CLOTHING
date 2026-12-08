@@ -35,6 +35,13 @@ const nextConfig: NextConfig = {
         hostname: "cdn.shopify.com",
         pathname: "/s/files/1/0952/8662/4585/files/**",
       },
+      // Fyredwrld (fyredwrld.com CDN), for the 7 jeans imported from
+      // data/23-fyredwrld-jeans.csv.
+      {
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        pathname: "/s/files/1/0997/3157/0820/files/**",
+      },
     ],
   },
   turbopack: {

@@ -205,7 +205,7 @@ export const IMAGE_OVERRIDES: Record<string, { src: string; alt?: string }[]> = 
  * Words removed from titles, descriptions and URL slugs (whole words, any
  * case). Products whose photos show these words are excluded above.
  */
-export const BRAND_WORDS_TO_STRIP = ["noirix", "stocka"];
+export const BRAND_WORDS_TO_STRIP = ["noirix", "stocka", "fyredwrld"];
 
 /**
  * Sizes offered on every product, replacing whatever the CSV lists

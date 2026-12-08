@@ -8112,6 +8112,62 @@ export const products: Product[] = [
     "featuredRank": 181
   },
   {
+    "id": "matcha-green-denim",
+    "slug": "matcha-green-denim",
+    "name": "Matcha Green Denim",
+    "category": "pants-jeans",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Baggy-fit jeans in a 14oz denim with a matcha green wash. Zipper fly, clean back pockets. Cut wide through the leg with a full break over the shoe.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Matcha Green",
+        "slug": "matcha-green",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H3135_19e80164-1617-43d2-ab8e-f1bfc0b25195.jpg",
+            "alt": "Matcha Green Denim, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/11.5.jpg",
+            "alt": "Matcha Green Denim, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/11_c8ea905a-c594-40a9-b725-66d0e0bc1824.jpg",
+            "alt": "Matcha Green Denim, fabric",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H3138.jpg",
+            "alt": "Matcha Green Denim, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-07-10",
+    "featuredRank": 182
+  },
+  {
     "id": "horseshoe-zipup-coal",
     "slug": "horseshoe-zipup-coal",
     "name": "Horseshoe Zipup",
@@ -8159,7 +8215,63 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 182
+    "featuredRank": 183
+  },
+  {
+    "id": "vintage-distressed-jeans",
+    "slug": "vintage-distressed-jeans",
+    "name": "Vintage Distressed Jeans",
+    "category": "pants-jeans",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Bell-bottom jeans in 100% cotton 14oz denim, ripped through both knees and fastened with a safety pin at the upper thigh. Zippered fly, heavy vintage wash.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Vintage Wash",
+        "slug": "vintage-wash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2849_87abcb85-dc0e-4e8d-96ad-ba52fff5c7f7.jpg",
+            "alt": "Vintage Distressed Jeans, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/21_dbd485e0-8dea-4fe5-8644-ef969dac3cf0.jpg",
+            "alt": "Vintage Distressed Jeans, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/16.jpg",
+            "alt": "Vintage Distressed Jeans, knee rip",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/17_ebb506de-c9f3-40d2-abc3-e52c76044dc9.jpg",
+            "alt": "Vintage Distressed Jeans, hem",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-17",
+    "featuredRank": 184
   },
   {
     "id": "athletic-barbed-pullover-ash",
@@ -8210,7 +8322,63 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 183
+    "featuredRank": 185
+  },
+  {
+    "id": "plaid-selvedge-jeans-navy",
+    "slug": "plaid-selvedge-jeans-navy",
+    "name": "Plaid Selvedge Jeans - Navy",
+    "category": "pants-jeans",
+    "price": 3499,
+    "currency": "USD",
+    "description": "Selvedge jeans in 100% cotton with plaid-lined pockets and a selvedge coin pocket. Adjustable waist, straight leg.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H3144.webp",
+            "alt": "Plaid Selvedge Jeans, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/2026-11-25_132836_375.jpg",
+            "alt": "Plaid Selvedge Jeans, pocket detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/2026-11-25_132840_295.jpg",
+            "alt": "Plaid Selvedge Jeans, waist",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H3141.webp",
+            "alt": "Plaid Selvedge Jeans, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-08-18",
+    "featuredRank": 186
   },
   {
     "id": "athletic-barbed-pullover-heather-grey",
@@ -8261,7 +8429,63 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 184
+    "featuredRank": 187
+  },
+  {
+    "id": "black-japanese-selvedge-denim",
+    "slug": "black-japanese-selvedge-denim",
+    "name": "Black Japanese Selvedge Denim",
+    "category": "pants-jeans",
+    "price": 3499,
+    "currency": "USD",
+    "description": "Raw Japanese selvedge denim at 14.5oz, cut to a relaxed uniform fit with the selvedge ID showing on the coin pocket. Breaks in and fades with wear.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Raw Black",
+        "slug": "raw-black",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/1_bc1c276d-2ad1-44dd-aa23-9fef5e8344ee.jpg",
+            "alt": "Black Japanese Selvedge Denim, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3367.webp",
+            "alt": "Black Japanese Selvedge Denim, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3369.jpg",
+            "alt": "Black Japanese Selvedge Denim, coin pocket",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3374.webp",
+            "alt": "Black Japanese Selvedge Denim, hem",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-07-10",
+    "featuredRank": 188
   },
   {
     "id": "athletic-barbed-pullover-crimson",
@@ -8312,7 +8536,64 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 185
+    "featuredRank": 189
+  },
+  {
+    "id": "raw-denim-selvedge-jeans",
+    "slug": "raw-denim-selvedge-jeans",
+    "name": "Raw Denim Selvedge Jeans",
+    "category": "pants-jeans",
+    "price": 3199,
+    "compareAtPrice": 3699,
+    "currency": "USD",
+    "description": "14oz selvedge denim in 100% cotton, cut to a relaxed wide leg in a single solid indigo. No distressing, no graphics.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Raw Indigo",
+        "slug": "raw-indigo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3527_a9f6fd1c-deab-42be-93fb-edec022d688c.webp",
+            "alt": "Raw Denim Selvedge Jeans, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3533_9e12cc60-8c76-451f-afa4-be2ce43ad9a5.webp",
+            "alt": "Raw Denim Selvedge Jeans, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3529.jpg",
+            "alt": "Raw Denim Selvedge Jeans, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3536.jpg",
+            "alt": "Raw Denim Selvedge Jeans, hem",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-07-10",
+    "featuredRank": 190
   },
   {
     "id": "athletic-zipup-thermal",
@@ -8363,7 +8644,63 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 186
+    "featuredRank": 191
+  },
+  {
+    "id": "jet-black-selvedge-jeans",
+    "slug": "jet-black-selvedge-jeans",
+    "name": "Jet Black Selvedge Jeans",
+    "category": "pants-jeans",
+    "price": 3499,
+    "currency": "USD",
+    "description": "14oz selvedge denim in 100% cotton, relaxed wide-leg cut in a flat jet black. Clean lines, no fading or distressing.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Jet Black",
+        "slug": "jet-black",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2134.webp",
+            "alt": "Jet Black Selvedge Jeans, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/63.jpg",
+            "alt": "Jet Black Selvedge Jeans, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/64.jpg",
+            "alt": "Jet Black Selvedge Jeans, pocket",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2132.webp",
+            "alt": "Jet Black Selvedge Jeans, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-07-10",
+    "featuredRank": 192
   },
   {
     "id": "pumpkin-patch-pullover-coal-orange",
@@ -8413,7 +8750,63 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 187
+    "featuredRank": 193
+  },
+  {
+    "id": "cream-selvedge-jeans",
+    "slug": "cream-selvedge-jeans",
+    "name": "Cream Selvedge Jeans",
+    "category": "pants-jeans",
+    "price": 3399,
+    "currency": "USD",
+    "description": "14oz selvedge denim in 100% cotton, relaxed wide-leg cut in an undyed cream. Clean, minimal, nothing on the back pockets.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Cream",
+        "slug": "cream",
+        "swatch": "#e6d9bf",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2148.webp",
+            "alt": "Cream Selvedge Jeans, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/ca98706a9b13b25378b55eacae818312.webp",
+            "alt": "Cream Selvedge Jeans, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2138.webp",
+            "alt": "Cream Selvedge Jeans, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3189.webp",
+            "alt": "Cream Selvedge Jeans, hem",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-07-10",
+    "featuredRank": 194
   },
   {
     "id": "blank-zipup-coal",
@@ -8464,7 +8857,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 188
+    "featuredRank": 195
   },
   {
     "id": "cheetah-zipup-safari",
@@ -8515,7 +8908,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 189
+    "featuredRank": 196
   },
   {
     "id": "cheetah-zipup-coal",
@@ -8566,7 +8959,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 190
+    "featuredRank": 197
   },
   {
     "id": "blank-zipup-sand",
@@ -8617,7 +9010,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 191
+    "featuredRank": 198
   },
   {
     "id": "blank-zipup-baby-pink",
@@ -8668,7 +9061,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 192
+    "featuredRank": 199
   },
   {
     "id": "blank-zipup-navy",
@@ -8719,7 +9112,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 193
+    "featuredRank": 200
   },
   {
     "id": "blank-zipup-mocha",
@@ -8770,7 +9163,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 194
+    "featuredRank": 201
   },
   {
     "id": "blank-zipup-crimson",
@@ -8821,7 +9214,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 195
+    "featuredRank": 202
   },
   {
     "id": "blank-zipup-ash",
@@ -8872,7 +9265,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 196
+    "featuredRank": 203
   },
   {
     "id": "ribbed-knit-pullover-coal",
@@ -8916,7 +9309,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 197
+    "featuredRank": 204
   },
   {
     "id": "leftbehind-college-pullover-ash",
@@ -8961,7 +9354,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 198
+    "featuredRank": 205
   },
   {
     "id": "leftbehind-college-pullover-navy",
@@ -9012,7 +9405,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 199
+    "featuredRank": 206
   },
   {
     "id": "leftbehind-college-pullover-coal",
@@ -9057,7 +9450,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 200
+    "featuredRank": 207
   },
   {
     "id": "pumpkin-patch-pullover-orange-white",
@@ -9107,7 +9500,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 201
+    "featuredRank": 208
   },
   {
     "id": "pumpkin-patch-pullover-coal-coal",
@@ -9157,7 +9550,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 202
+    "featuredRank": 209
   },
   {
     "id": "missing-bat-pullover-ash",
@@ -9202,7 +9595,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 203
+    "featuredRank": 210
   },
   {
     "id": "missing-bat-pullover-coal",
@@ -9247,7 +9640,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 204
+    "featuredRank": 211
   },
   {
     "id": "missing-bat-pullover-crimson",
@@ -9292,7 +9685,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 205
+    "featuredRank": 212
   },
   {
     "id": "track-hoodie-crimson",
@@ -9342,7 +9735,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 206
+    "featuredRank": 213
   },
   {
     "id": "track-hoodie-mocha",
@@ -9392,7 +9785,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 207
+    "featuredRank": 214
   },
   {
     "id": "track-hoodie-sand",
@@ -9442,7 +9835,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 208
+    "featuredRank": 215
   },
   {
     "id": "track-hoodie-grape",
@@ -9492,7 +9885,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 209
+    "featuredRank": 216
   },
   {
     "id": "track-hoodie-coal",
@@ -9542,7 +9935,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 210
+    "featuredRank": 217
   },
   {
     "id": "embroidered-vine-pullover-coal",
@@ -9587,7 +9980,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 211
+    "featuredRank": 218
   },
   {
     "id": "embroidered-vine-zipup-coal",
@@ -9631,7 +10024,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 212
+    "featuredRank": 219
   },
   {
     "id": "blank-pullover-pink-1",
@@ -9675,7 +10068,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 213
+    "featuredRank": 220
   },
   {
     "id": "blank-pullover-pink",
@@ -9719,7 +10112,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 214
+    "featuredRank": 221
   },
   {
     "id": "copy-of-blank-pullover-mocha",
@@ -9763,7 +10156,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 215
+    "featuredRank": 222
   },
   {
     "id": "blank-pullover-purple",
@@ -9813,7 +10206,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 216
+    "featuredRank": 223
   },
   {
     "id": "blank-pullover-ash",
@@ -9863,7 +10256,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 217
+    "featuredRank": 224
   },
   {
     "id": "blank-pullover-coal-1",
@@ -9907,7 +10300,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 218
+    "featuredRank": 225
   },
   {
     "id": "blank-pullover-coal",
@@ -9951,7 +10344,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 219
+    "featuredRank": 226
   },
   {
     "id": "blank-pullover-sand",
@@ -9995,7 +10388,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 220
+    "featuredRank": 227
   },
   {
     "id": "missing-patch-pullover-flint",
@@ -10046,7 +10439,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 221
+    "featuredRank": 228
   },
   {
     "id": "missing-patch-pullover-ash",
@@ -10097,7 +10490,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 222
+    "featuredRank": 229
   },
   {
     "id": "missing-patch-pullover-purple",
@@ -10148,7 +10541,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 223
+    "featuredRank": 230
   },
   {
     "id": "missing-patch-pullover-crimson",
@@ -10199,7 +10592,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 224
+    "featuredRank": 231
   },
   {
     "id": "missing-patch-pullover-coal",
@@ -10250,7 +10643,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 225
+    "featuredRank": 232
   },
   {
     "id": "masked-hoodie-baby-pink",
@@ -10301,7 +10694,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 226
+    "featuredRank": 233
   },
   {
     "id": "knitted-pullover-coal",
@@ -10352,7 +10745,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 227
+    "featuredRank": 234
   },
   {
     "id": "masked-hoodie-navy",
@@ -10403,7 +10796,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 228
+    "featuredRank": 235
   },
   {
     "id": "masked-hoodie-crimson-1",
@@ -10454,7 +10847,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 229
+    "featuredRank": 236
   },
   {
     "id": "masked-hoodie-mocha",
@@ -10505,7 +10898,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 230
+    "featuredRank": 237
   },
   {
     "id": "masked-hoodie-ash-1",
@@ -10556,7 +10949,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 231
+    "featuredRank": 238
   },
   {
     "id": "masked-hoodie-coal",
@@ -10607,7 +11000,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 232
+    "featuredRank": 239
   },
   {
     "id": "masked-hoodie-creme",
@@ -10652,7 +11045,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 233
+    "featuredRank": 240
   },
   {
     "id": "masked-hoodie-pine-1",
@@ -10703,7 +11096,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 234
+    "featuredRank": 241
   },
   {
     "id": "masked-hoodie-sand",
@@ -10754,7 +11147,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 235
+    "featuredRank": 242
   },
   {
     "id": "womens-cropped-zip-coal",
@@ -10805,7 +11198,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 236
+    "featuredRank": 243
   },
   {
     "id": "womens-cropped-zip-baby-pink",
@@ -10856,7 +11249,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 237
+    "featuredRank": 244
   },
   {
     "id": "womens-cropped-zip-ash",
@@ -10901,7 +11294,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 238
+    "featuredRank": 245
   },
   {
     "id": "womens-cropped-zip-crimson",
@@ -10946,7 +11339,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 239
+    "featuredRank": 246
   },
   {
     "id": "womens-cropped-zip-flint",
@@ -10997,7 +11390,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 240
+    "featuredRank": 247
   },
   {
     "id": "womens-cropped-zip-heather",
@@ -11048,7 +11441,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 241
+    "featuredRank": 248
   },
   {
     "id": "womens-cropped-zip-navy",
@@ -11099,7 +11492,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 242
+    "featuredRank": 249
   },
   {
     "id": "athletic-barbed-pullover-pine",
@@ -11144,7 +11537,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 243
+    "featuredRank": 250
   },
   {
     "id": "biker-hoodie-ash",
@@ -11194,7 +11587,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 244
+    "featuredRank": 251
   },
   {
     "id": "biker-hoodie-coal",
@@ -11244,7 +11637,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 245
+    "featuredRank": 252
   },
   {
     "id": "biker-hoodie-crimson",
@@ -11294,7 +11687,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 246
+    "featuredRank": 253
   },
   {
     "id": "biker-hoodie-flint",
@@ -11344,7 +11737,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 247
+    "featuredRank": 254
   },
   {
     "id": "biker-hoodie-heather-grey",
@@ -11394,7 +11787,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 248
+    "featuredRank": 255
   },
   {
     "id": "biker-hoodie-mocha",
@@ -11444,7 +11837,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 249
+    "featuredRank": 256
   },
   {
     "id": "biker-hoodie-sand",
@@ -11494,7 +11887,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 250
+    "featuredRank": 257
   },
   {
     "id": "summit-zipup-coal",
@@ -11544,7 +11937,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 251
+    "featuredRank": 258
   },
   {
     "id": "summit-zipup-coal-thermal",
@@ -11594,7 +11987,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 252
+    "featuredRank": 259
   },
   {
     "id": "summit-zipup-ash",
@@ -11645,7 +12038,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 253
+    "featuredRank": 260
   },
   {
     "id": "summit-zipup-bleu",
@@ -11696,7 +12089,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 254
+    "featuredRank": 261
   },
   {
     "id": "summit-zipup-crimson",
@@ -11747,7 +12140,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 255
+    "featuredRank": 262
   },
   {
     "id": "summit-zipup-flint",
@@ -11797,7 +12190,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 256
+    "featuredRank": 263
   },
   {
     "id": "summit-zipup-heather-grey",
@@ -11847,7 +12240,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 257
+    "featuredRank": 264
   },
   {
     "id": "summit-zipup-pine",
@@ -11898,7 +12291,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 258
+    "featuredRank": 265
   },
   {
     "id": "summit-zipup-white",
@@ -11948,7 +12341,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 259
+    "featuredRank": 266
   },
   {
     "id": "summit-masked-hoodie-ash",
@@ -11998,7 +12391,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 260
+    "featuredRank": 267
   },
   {
     "id": "summit-masked-hoodie-bleu",
@@ -12048,7 +12441,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 261
+    "featuredRank": 268
   },
   {
     "id": "summit-masked-hoodie-coal",
@@ -12098,7 +12491,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 262
+    "featuredRank": 269
   },
   {
     "id": "summit-masked-hoodie-coal-thermal",
@@ -12148,7 +12541,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 263
+    "featuredRank": 270
   },
   {
     "id": "summit-masked-hoodie-crimson",
@@ -12198,7 +12591,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 264
+    "featuredRank": 271
   },
   {
     "id": "summit-masked-hoodie-flint",
@@ -12248,7 +12641,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 265
+    "featuredRank": 272
   },
   {
     "id": "summit-masked-hoodie-heather-grey",
@@ -12298,7 +12691,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 266
+    "featuredRank": 273
   },
   {
     "id": "summit-masked-hoodie-pine",
@@ -12348,7 +12741,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 267
+    "featuredRank": 274
   },
   {
     "id": "summit-masked-hoodie-white",
@@ -12398,7 +12791,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 268
+    "featuredRank": 275
   },
   {
     "id": "mended-zipup-coal",
@@ -12448,7 +12841,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 269
+    "featuredRank": 276
   },
   {
     "id": "untitled-aug9_16-38",
@@ -12498,7 +12891,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 270
+    "featuredRank": 277
   },
   {
     "id": "masked-hoodie-noir",
@@ -12549,7 +12942,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 271
+    "featuredRank": 278
   },
   {
     "id": "nightmare-pullover-coal",
@@ -12599,7 +12992,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 272
+    "featuredRank": 279
   },
   {
     "id": "faces-pullover-coal",
@@ -12649,7 +13042,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 273
+    "featuredRank": 280
   },
   {
     "id": "resort-zipup-navy",
@@ -12700,7 +13093,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 274
+    "featuredRank": 281
   },
   {
     "id": "resort-zipup-heather",
@@ -12751,7 +13144,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 275
+    "featuredRank": 282
   },
   {
     "id": "double-layered-blank-zipup-camo",
@@ -12802,7 +13195,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 276
+    "featuredRank": 283
   },
   {
     "id": "snow-tribal-zipup-white",
@@ -12852,7 +13245,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 277
+    "featuredRank": 284
   },
   {
     "id": "sport-track-hoodie-blk-ash",
@@ -12903,7 +13296,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 278
+    "featuredRank": 285
   },
   {
     "id": "sport-track-hoodie-wht-flint",
@@ -12954,7 +13347,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 279
+    "featuredRank": 286
   },
   {
     "id": "masked-hoodie-matcha",
@@ -13005,7 +13398,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 280
+    "featuredRank": 287
   },
   {
     "id": "masked-hoodie-pine",
@@ -13056,7 +13449,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 281
+    "featuredRank": 288
   },
   {
     "id": "ruin-zipup-blue",
@@ -13107,7 +13500,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 282
+    "featuredRank": 289
   },
   {
     "id": "ruin-zipup-sand",
@@ -13158,7 +13551,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 283
+    "featuredRank": 290
   },
   {
     "id": "ruin-zipup-dawn",
@@ -13209,7 +13602,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 284
+    "featuredRank": 291
   },
   {
     "id": "ruin-zipup-cement",
@@ -13260,7 +13653,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 285
+    "featuredRank": 292
   },
   {
     "id": "ruin-pullover-ash",
@@ -13311,7 +13704,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 286
+    "featuredRank": 293
   },
   {
     "id": "masked-hoodie-heather",
@@ -13362,7 +13755,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 287
+    "featuredRank": 294
   },
   {
     "id": "double-layered-canvas-hoodie-noir",
@@ -13413,7 +13806,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 288
+    "featuredRank": 295
   },
   {
     "id": "ruin-masked-hoodie-coal",
@@ -13464,7 +13857,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 289
+    "featuredRank": 296
   },
   {
     "id": "ruin-masked-hoodie-heather",
@@ -13515,7 +13908,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 290
+    "featuredRank": 297
   },
   {
     "id": "masked-hoodie-camo",
@@ -13566,7 +13959,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 291
+    "featuredRank": 298
   },
   {
     "id": "coated-zipup-waxed-noir",
@@ -13617,7 +14010,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 292
+    "featuredRank": 299
   },
   {
     "id": "reverse-coated-zipup-waxed-noir",
@@ -13668,7 +14061,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 293
+    "featuredRank": 300
   },
   {
     "id": "cross-zipup-coal",
@@ -13719,7 +14112,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 294
+    "featuredRank": 301
   },
   {
     "id": "warden-pullover-cement",
@@ -13769,7 +14162,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 295
+    "featuredRank": 302
   },
   {
     "id": "warden-pullover-coal",
@@ -13819,6 +14212,6 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-08",
-    "featuredRank": 296
+    "featuredRank": 303
   }
 ];
