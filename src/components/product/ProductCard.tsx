@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { cn, formatPrice } from "@/lib/format";
+import { cn, formatPrice, isShopifyCdn} from "@/lib/format";
 import { UNNAMED_COLOR, type Product } from "@/types/product";
 
 interface ProductCardProps {
@@ -24,6 +24,7 @@ export function ProductCard({ product, sizes, preload, className }: ProductCardP
         <div className="relative aspect-[4/5] overflow-hidden bg-white">
           <Image
             src={primary.src}
+            unoptimized={isShopifyCdn(primary.src)}
             alt={primary.alt}
             fill
             sizes={sizes}
@@ -34,6 +35,7 @@ export function ProductCard({ product, sizes, preload, className }: ProductCardP
           {secondary && (
             <Image
               src={secondary.src}
+              unoptimized={isShopifyCdn(secondary.src)}
               alt=""
               fill
               sizes={sizes}

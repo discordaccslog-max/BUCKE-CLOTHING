@@ -14,3 +14,14 @@ export function formatPrice(cents: number): string {
 export function cn(...classes: (string | false | null | undefined)[]): string {
   return classes.filter(Boolean).join(" ");
 }
+
+/**
+ * Shopify CDN URLs are served direct to the browser rather than through the
+ * Next/Vercel image optimizer: the storefront carries 250+ CDN-hosted products
+ * (Ditch + Stocka imports), and routing those through the optimizer blows
+ * through Vercel's free-tier quota and the image comes back as a 402. Images
+ * in /public/products/ are still optimized normally.
+ */
+export function isShopifyCdn(src: string): boolean {
+  return src.startsWith("https://cdn.shopify.com/");
+}

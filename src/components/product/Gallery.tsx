@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
-import { cn } from "@/lib/format";
+import { cn, isShopifyCdn} from "@/lib/format";
 import type { ProductImage } from "@/types/product";
 
 interface GalleryProps {
@@ -75,6 +75,7 @@ export function Gallery({ images, productName, focusSrc }: GalleryProps) {
             >
               <Image
                 src={img.src}
+                unoptimized={isShopifyCdn(img.src)}
                 alt={img.alt}
                 fill
                 sizes={MAIN_SIZES}
@@ -126,7 +127,8 @@ export function Gallery({ images, productName, focusSrc }: GalleryProps) {
                   i === index ? "ring-2 ring-black" : "ring-1 ring-black/10 hover:ring-black/40",
                 )}
               >
-                <Image src={img.src} alt="" fill sizes="96px" loading="lazy" className="object-contain p-1" />
+                <Image src={img.src}
+ unoptimized={isShopifyCdn(img.src)} alt="" fill sizes="96px" loading="lazy" className="object-contain p-1" />
               </button>
             </li>
           ))}

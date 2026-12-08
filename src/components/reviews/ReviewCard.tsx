@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CheckIcon } from "@/components/ui/icons";
-import { formatPrice } from "@/lib/format";
+import { formatPrice, isShopifyCdn} from "@/lib/format";
 import type { Review } from "@/types/review";
 import { ReviewPhotoThumbnail } from "./ReviewPhotoThumbnail";
 import { TrustpilotStars } from "./Stars";
@@ -51,7 +51,8 @@ export function ReviewCard({ review, product }: { review: Review; product?: Revi
             className="flex items-center gap-3 bg-paper p-2.5 transition-colors hover:bg-bone"
           >
             <span className="relative h-14 w-14 shrink-0 overflow-hidden bg-white">
-              <Image src={product.image.src} alt="" fill sizes="56px" className="object-contain p-0.5" />
+              <Image src={product.image.src}
+ unoptimized={isShopifyCdn(product.image.src)} alt="" fill sizes="56px" className="object-contain p-0.5" />
             </span>
             <span className="min-w-0 text-xs leading-snug">
               <span className="block truncate text-sm font-semibold">{product.name}</span>
