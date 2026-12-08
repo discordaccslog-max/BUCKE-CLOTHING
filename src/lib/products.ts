@@ -12,6 +12,9 @@
 import { categories } from "@/data/categories";
 import { lookbook } from "@/data/lookbook";
 import { products } from "@/data/products";
+import { sizeGuides, type SizeGuide } from "@/data/size-guides";
+
+export type { SizeGuide };
 import type { Category, CategorySlug, Product } from "@/types/product";
 import { CATEGORY_SLUGS } from "@/types/product";
 
@@ -96,4 +99,37 @@ export async function getProductsBySlugs(slugs: string[]): Promise<Product[]> {
   return slugs
     .map((s) => products.find((p) => p.slug === s))
     .filter((p): p is Product => Boolean(p));
+}
+
+export interface CatalogueStats {
+  /** Number of products in the catalogue. */
+  count: number;
+  /** Lowest and highest price, in cents. */
+  minPrice: number;
+  maxPrice: number;
+  /** Lowest price per category, in cents. */
+  fromPrice: Record<CategorySlug, number>;
+}
+
+/** Price facts the homepage quotes, so its claims follow the catalogue. */
+export async function getCatalogueStats(): Promise<CatalogueStats> {
+  "use cache";
+  const prices = products.map((p) => p.price);
+  const fromPrice = Object.fromEntries(
+    CATEGORY_SLUGS.map((slug) => {
+      const inCategory = products.filter((p) => p.category === slug).map((p) => p.price);
+      return [slug, inCategory.length ? Math.min(...inCategory) : 0];
+    }),
+  ) as Record<CategorySlug, number>;
+  return {
+    count: products.length,
+    minPrice: Math.min(...prices),
+    maxPrice: Math.max(...prices),
+    fromPrice,
+  };
+}
+
+export async function getSizeGuide(slug: CategorySlug): Promise<SizeGuide> {
+  "use cache";
+  return sizeGuides[slug];
 }

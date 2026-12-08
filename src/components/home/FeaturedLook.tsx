@@ -52,7 +52,7 @@ export function FeaturedLook({ products }: { products: Product[] }) {
             data-fl-headline=""
             className="featured-look-title type-display relative z-30 mt-4 text-display-lg leading-none tracking-tighter text-paper mix-blend-difference lg:mt-6"
           >
-            Winter 26’
+            Winter 26
             <br className="featured-look-break" /> Collection
             <br />
             Shop the drop

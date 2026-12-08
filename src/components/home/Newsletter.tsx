@@ -28,7 +28,7 @@ export function Newsletter() {
 
   return (
     <section aria-labelledby="newsletter-title" className="bg-grey-100">
-      <div className="container-page grid gap-10 py-24 md:grid-cols-12 md:py-32">
+      <div className="container-page grid grid-cols-1 gap-10 py-24 md:grid-cols-12 md:py-32">
         <Reveal className="md:col-span-6">
           <p className="type-label text-grey-600">Newsletter</p>
           <h2 id="newsletter-title" className="type-display mt-3 text-display-lg">
