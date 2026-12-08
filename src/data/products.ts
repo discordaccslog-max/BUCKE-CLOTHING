@@ -7,13 +7,13 @@ import type { Product } from "../types/product";
 
 export const products: Product[] = [
   {
-    "id": "valley-zip-hoodie",
-    "slug": "valley-zip-hoodie",
-    "name": "Valley Zip Hoodie",
+    "id": "pink-pullover",
+    "slug": "pink-pullover",
+    "name": "Pink Pullover",
     "category": "hoodies",
-    "price": 2899,
+    "price": 3299,
     "currency": "USD",
-    "description": "Full-zip hoodie in an all-over vintage print with \"Valley\" lettering, finished with raw-edge pink fringe panels. Patch pockets and a lined hood complete the build. Boxy, cropped fit that sits right over wide-leg denim.",
+    "description": "Heavyweight pink pullover hoodie, oversized regular fit with a deep double-lined hood and heavy distressing pulled through the chest and sleeves. Kangaroo pocket, ribbed cuffs.",
     "details": [],
     "sizes": [
       "XXS",
@@ -27,31 +27,43 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Washed Pink",
+        "slug": "washed-pink",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/valley-zip-hoodie/front.webp",
-            "alt": "Valley Zip Hoodie",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/HOODIE_PINK_F.png",
+            "alt": "Pink Pullover, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/HOODIE_PINK_B.png",
+            "alt": "Pink Pullover, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/IMG_9407.png",
+            "alt": "Pink Pullover, on body",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-10-30",
     "featuredRank": 1
   },
   {
-    "id": "cross-long-sleeve-tee",
-    "slug": "cross-long-sleeve-tee",
-    "name": "Cross Long Sleeve Tee",
+    "id": "unit-thermal",
+    "slug": "unit-thermal",
+    "name": "Unit Thermal",
     "category": "longsleeves",
-    "price": 2799,
+    "price": 2999,
     "currency": "USD",
-    "description": "Off-white heavyweight long sleeve tee with ornate black gothic crosses running down both sleeves. The front is left clean so the sleeve artwork does the talking. Relaxed drop-shoulder fit that layers easily under a zip hoodie or jacket.",
+    "description": "Heavyweight thermal waffle-knit longsleeve, true-to-size cut with a &ldquo;UNIT&rdquo; chest print. Ribbed crew collar, long straight sleeves with ribbed cuffs.",
     "details": [],
     "sizes": [
       "XXS",
@@ -70,16 +82,28 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/cross-long-sleeve-tee/front.webp",
-            "alt": "Cross Long Sleeve Tee",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/THERMAL_FRONT.png",
+            "alt": "Unit Thermal, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/THERMAL_BACK.png",
+            "alt": "Unit Thermal, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/IMG_1492.png",
+            "alt": "Unit Thermal, on body",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-25",
     "featuredRank": 2
   },
   {
@@ -119,6 +143,370 @@ export const products: Product[] = [
     "isNew": false,
     "releasedAt": "2026-11-01",
     "featuredRank": 3
+  },
+  {
+    "id": "wear-n-tear-shorts",
+    "slug": "wear-n-tear-shorts",
+    "name": "Wear N Tear Shorts",
+    "category": "pants-jeans",
+    "price": 3499,
+    "currency": "USD",
+    "description": "Oversized 3/4-length shorts in a heavyweight washed black cotton, thrashed with heavy distressing through the front panels. Drops below the knee with a boxy loose cut that sits over sneakers. 03.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Black",
+        "slug": "washed-black",
+        "swatch": "#2a2927",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/wear-n-tear-front.png",
+            "alt": "Wear N Tear Shorts, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/78C43AC5-90B4-483A-8821-BE21DF495173.png",
+            "alt": "Wear N Tear Shorts, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/6963168C-CC8C-40F4-8643-48571A48E533.png",
+            "alt": "Wear N Tear Shorts, back detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/IMG-8433.png",
+            "alt": "Wear N Tear Shorts, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-19",
+    "featuredRank": 4
+  },
+  {
+    "id": "raffle-zip-up",
+    "slug": "raffle-zip-up",
+    "name": "Raffle Zip Up",
+    "category": "hoodies",
+    "price": 3499,
+    "currency": "USD",
+    "description": "Full-zip hoodie in a red waffle-knit cotton, regular fit with a slight crop at the waist. Heavily washed and broken-in, deep double-lined hood, flat cords.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Red",
+        "slug": "washed-red",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/waffle-zip-front-fit.png",
+            "alt": "Raffle Zip Up, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/waffle-zip-back-fit.png",
+            "alt": "Raffle Zip Up, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/IMG_0300.png",
+            "alt": "Raffle Zip Up, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-22",
+    "featuredRank": 5
+  },
+  {
+    "id": "cross-long-sleeve-tee",
+    "slug": "cross-long-sleeve-tee",
+    "name": "Cross Long Sleeve Tee",
+    "category": "longsleeves",
+    "price": 2799,
+    "currency": "USD",
+    "description": "Off-white heavyweight long sleeve tee with ornate black gothic crosses running down both sleeves. The front is left clean so the sleeve artwork does the talking. Relaxed drop-shoulder fit that layers easily under a zip hoodie or jacket.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/cross-long-sleeve-tee/front.webp",
+            "alt": "Cross Long Sleeve Tee",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-10-31",
+    "featuredRank": 6
+  },
+  {
+    "id": "bankroll-grill-tee",
+    "slug": "bankroll-grill-tee",
+    "name": "Bankroll Grill Tee",
+    "category": "shirts",
+    "price": 2799,
+    "currency": "USD",
+    "description": "White tee with glossy red lips and an iced-out BANKROLL grill printed large across the chest. A loud, playful graphic built to be the centerpiece of the fit — keep the rest simple with black or washed denim.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/bankroll-grill-tee/front.webp",
+            "alt": "Bankroll Grill Tee",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 7
+  },
+  {
+    "id": "unit-shorts",
+    "slug": "unit-shorts",
+    "name": "Unit Shorts",
+    "category": "pants-jeans",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Loose 3/4-length shorts cut long in a washed red cotton with heavy all-over distressing. Drops past the knee for a wide, grounded silhouette over sneakers or boots.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Red",
+        "slug": "washed-red",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/unit-shorts-front.png",
+            "alt": "Unit Shorts, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/C698383C-4CCF-4919-8D84-7F7942CC3C53.png",
+            "alt": "Unit Shorts, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/4C45C8CC-63B9-4333-8B27-BDA2CCD0907F.png",
+            "alt": "Unit Shorts, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/IMG-8431.png",
+            "alt": "Unit Shorts, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-19",
+    "featuredRank": 8
+  },
+  {
+    "id": "blue-pullover",
+    "slug": "blue-pullover",
+    "name": "Blue Pullover",
+    "category": "hoodies",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Heavyweight blue pullover hoodie, oversized regular fit with a deep double-lined hood and heavy distressing through the body. Kangaroo pocket, ribbed cuffs.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Blue",
+        "slug": "washed-blue",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/BLUES_F.png",
+            "alt": "Blue Pullover, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/BACK_B.png",
+            "alt": "Blue Pullover, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0952/8662/4585/files/IMG_0284.png",
+            "alt": "Blue Pullover, on body",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-14",
+    "featuredRank": 9
+  },
+  {
+    "id": "bankroll-club-long-sleeve",
+    "slug": "bankroll-club-long-sleeve",
+    "name": "Bankroll Club Long Sleeve",
+    "category": "longsleeves",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Bone long sleeve with distressed pink BANKROLL CLUB lettering framing a grunge lips portrait. Ribbed cuffs and a relaxed fit. A bold graphic piece that stands on its own or layers under an open zip hoodie.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/bankroll-club-long-sleeve/front.webp",
+            "alt": "Bankroll Club Long Sleeve",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 10
+  },
+  {
+    "id": "american-psycho-tee",
+    "slug": "american-psycho-tee",
+    "name": "American Psycho Tee",
+    "category": "shirts",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Washed black heavyweight tee with an oversized halftone screaming-face print across the front. Boxy fit with dropped shoulders. The washed finish gives the print a faded, vintage look.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/american-psycho-tee/front.webp",
+            "alt": "American Psycho Tee",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 11
   },
   {
     "id": "bunny-alex-crystal-wash-jeans",
@@ -169,16 +557,16 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 4
+    "featuredRank": 12
   },
   {
-    "id": "bandana-patchwork-zip-hoodie",
-    "slug": "bandana-patchwork-zip-hoodie",
-    "name": "Bandana Patchwork Zip Hoodie - Sage Multi",
+    "id": "valley-zip-hoodie",
+    "slug": "valley-zip-hoodie",
+    "name": "Valley Zip Hoodie",
     "category": "hoodies",
-    "price": 2099,
+    "price": 2899,
     "currency": "USD",
-    "description": "Full-zip hoodie built from diagonal patchwork panels of distressed paisley bandana jacquard in washed sage, olive and bone. Raw-edge seams, a front kangaroo pocket and a contrast-lined hood. Faded ribbed cuffs and hem finish the worn-in look.",
+    "description": "Full-zip hoodie in an all-over vintage print with \"Valley\" lettering, finished with raw-edge pink fringe panels. Patch pockets and a lined hood complete the build. Boxy, cropped fit that sits right over wide-leg denim.",
     "details": [],
     "sizes": [
       "XXS",
@@ -197,8 +585,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/bandana-patchwork-zip-hoodie/front.webp",
-            "alt": "Bandana Patchwork Zip Hoodie",
+            "src": "/products/valley-zip-hoodie/front.webp",
+            "alt": "Valley Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -207,159 +595,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 5
-  },
-  {
-    "id": "bankroll-club-long-sleeve",
-    "slug": "bankroll-club-long-sleeve",
-    "name": "Bankroll Club Long Sleeve",
-    "category": "longsleeves",
-    "price": 3199,
-    "currency": "USD",
-    "description": "Bone long sleeve with distressed pink BANKROLL CLUB lettering framing a grunge lips portrait. Ribbed cuffs and a relaxed fit. A bold graphic piece that stands on its own or layers under an open zip hoodie.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/bankroll-club-long-sleeve/front.webp",
-            "alt": "Bankroll Club Long Sleeve",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 6
-  },
-  {
-    "id": "bankroll-grill-tee",
-    "slug": "bankroll-grill-tee",
-    "name": "Bankroll Grill Tee",
-    "category": "shirts",
-    "price": 2799,
-    "currency": "USD",
-    "description": "White tee with glossy red lips and an iced-out BANKROLL grill printed large across the chest. A loud, playful graphic built to be the centerpiece of the fit — keep the rest simple with black or washed denim.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/bankroll-grill-tee/front.webp",
-            "alt": "Bankroll Grill Tee",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 7
-  },
-  {
-    "id": "spray-paint-jeans",
-    "slug": "spray-paint-jeans",
-    "name": "Spray Paint Jeans",
-    "category": "pants-jeans",
-    "price": 3299,
-    "currency": "USD",
-    "description": "Wide-leg jeans in a heavy grey acid wash, hit with hot-pink graffiti spray paint down both legs and white paint flecks throughout. Ripped knee and thigh distressing adds to the worn-in look. Five-pocket build with a relaxed, baggy fit.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/spray-paint-jeans/front.webp",
-            "alt": "Spray Paint Jeans",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 8
-  },
-  {
-    "id": "bandana-patchwork-zip-hoodie-olive-grey-multi",
-    "slug": "bandana-patchwork-zip-hoodie-olive-grey-multi",
-    "name": "Bandana Patchwork Zip Hoodie - Olive Grey Multi",
-    "category": "hoodies",
-    "price": 2099,
-    "currency": "USD",
-    "description": "Full-zip hoodie built from washed bandana-print patchwork panels in olive and grey tones. Raw-edge seams, a kangaroo pocket and ribbed cuffs. A more muted take on the patchwork zip that pairs easily with dark or washed denim.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Olive / Grey Multi",
-        "slug": "olive-grey-multi",
-        "swatch": "#6c6b56",
-        "images": [
-          {
-            "src": "/products/bandana-patchwork-zip-hoodie-olive-grey-multi/front.webp",
-            "alt": "Bandana Patchwork Zip Hoodie Olive Grey Multi",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 9
+    "featuredRank": 13
   },
   {
     "id": "afterlife-fc-maroon-away-jersey",
@@ -397,158 +633,6 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-31",
-    "featuredRank": 10
-  },
-  {
-    "id": "american-psycho-tee",
-    "slug": "american-psycho-tee",
-    "name": "American Psycho Tee",
-    "category": "shirts",
-    "price": 3399,
-    "currency": "USD",
-    "description": "Washed black heavyweight tee with an oversized halftone screaming-face print across the front. Boxy fit with dropped shoulders. The washed finish gives the print a faded, vintage look.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/american-psycho-tee/front.webp",
-            "alt": "American Psycho Tee",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 11
-  },
-  {
-    "id": "rhinestone-jeans",
-    "slug": "rhinestone-jeans",
-    "name": "Rhinestone Jeans",
-    "category": "pants-jeans",
-    "price": 2799,
-    "currency": "USD",
-    "description": "Dark indigo wide-leg jeans with a rhinestone-studded design on the back pocket and contrast stitching. Five-pocket build with a relaxed, baggy fit. Clean from the front, a statement from behind.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/rhinestone-jeans/front.webp",
-            "alt": "Rhinestone Jeans",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 12
-  },
-  {
-    "id": "cigarette-graphic-zip-hoodie-washed-olive",
-    "slug": "cigarette-graphic-zip-hoodie-washed-olive",
-    "name": "Cigarette Graphic Zip Hoodie",
-    "category": "hoodies",
-    "price": 2799,
-    "currency": "USD",
-    "description": "Sun-faded olive full-zip hoodie with a row of photo-real cigarette butt graphics across the chest. Kangaroo pocket, ribbed cuffs and hem. A darkly humorous graphic on a broken-in, vintage-washed base.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Washed Olive",
-        "slug": "washed-olive",
-        "swatch": "#5d5a3a",
-        "images": [
-          {
-            "src": "/products/cigarette-graphic-zip-hoodie-washed-olive/front.webp",
-            "alt": "Cigarette Graphic Zip Hoodie Washed Olive",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 13
-  },
-  {
-    "id": "camo-raglan",
-    "slug": "camo-raglan",
-    "name": "Camo Raglan",
-    "category": "longsleeves",
-    "price": 2399,
-    "currency": "USD",
-    "description": "White long sleeve raglan tee with contrast digital camo sleeves and a ringer collar. A clean, sporty base layer with a utility twist — wear it on its own or under a hoodie.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/camo-raglan/front.webp",
-            "alt": "Camo Raglan",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-06",
     "featuredRank": 14
   },
   {
@@ -590,51 +674,13 @@ export const products: Product[] = [
     "featuredRank": 15
   },
   {
-    "id": "flame-denim-pink-acid-wash",
-    "slug": "flame-denim-pink-acid-wash",
-    "name": "Flame Denim",
+    "id": "spray-paint-jeans",
+    "slug": "spray-paint-jeans",
+    "name": "Spray Paint Jeans",
     "category": "pants-jeans",
-    "price": 2999,
+    "price": 3299,
     "currency": "USD",
-    "description": "Wide-leg baggy jeans in a pink and sand acid wash, with gothic flame lettering printed down the back of both legs. A loud, washed-out pair made to be the focal point of the fit.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Pink Acid Wash",
-        "slug": "pink-acid-wash",
-        "swatch": "#d58a92",
-        "images": [
-          {
-            "src": "/products/flame-denim-pink-acid-wash/front.webp",
-            "alt": "Flame Denim Pink Acid Wash",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 16
-  },
-  {
-    "id": "notebook-zip-hoodie",
-    "slug": "notebook-zip-hoodie",
-    "name": "Notebook Zip Hoodie",
-    "category": "hoodies",
-    "price": 2199,
-    "currency": "USD",
-    "description": "Cream full-zip hoodie printed like a page of lined notebook paper, with blue rules and red margin lines running across the body and up the hood. Covered in hand-drawn graffiti scribbles in black, purple and orange, finished with a red zip and contrast stitching.",
+    "description": "Wide-leg jeans in a heavy grey acid wash, hit with hot-pink graffiti spray paint down both legs and white paint flecks throughout. Ripped knee and thigh distressing adds to the worn-in look. Five-pocket build with a relaxed, baggy fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -653,8 +699,46 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/notebook-zip-hoodie/front.webp",
-            "alt": "Notebook Zip Hoodie",
+            "src": "/products/spray-paint-jeans/front.webp",
+            "alt": "Spray Paint Jeans",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 16
+  },
+  {
+    "id": "bandana-patchwork-zip-hoodie",
+    "slug": "bandana-patchwork-zip-hoodie",
+    "name": "Bandana Patchwork Zip Hoodie - Sage Multi",
+    "category": "hoodies",
+    "price": 2099,
+    "currency": "USD",
+    "description": "Full-zip hoodie built from diagonal patchwork panels of distressed paisley bandana jacquard in washed sage, olive and bone. Raw-edge seams, a front kangaroo pocket and a contrast-lined hood. Faded ribbed cuffs and hem finish the worn-in look.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/bandana-patchwork-zip-hoodie/front.webp",
+            "alt": "Bandana Patchwork Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -666,13 +750,13 @@ export const products: Product[] = [
     "featuredRank": 17
   },
   {
-    "id": "script-longsleeve",
-    "slug": "script-longsleeve",
-    "name": "Script Long Sleeve",
+    "id": "camo-raglan",
+    "slug": "camo-raglan",
+    "name": "Camo Raglan",
     "category": "longsleeves",
-    "price": 3199,
+    "price": 2399,
     "currency": "USD",
-    "description": "Black boxy long sleeve with white gothic script embroidered down both sleeves and a clean front. Minimal up top and detailed on the arms — an everyday piece with a premium finish.",
+    "description": "White long sleeve raglan tee with contrast digital camo sleeves and a ringer collar. A clean, sporty base layer with a utility twist — wear it on its own or under a hoodie.",
     "details": [],
     "sizes": [
       "XXS",
@@ -691,8 +775,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/script-longsleeve/front.webp",
-            "alt": "Script Longsleeve",
+            "src": "/products/camo-raglan/front.webp",
+            "alt": "Camo Raglan",
             "width": 1200,
             "height": 1200
           }
@@ -742,89 +826,13 @@ export const products: Product[] = [
     "featuredRank": 19
   },
   {
-    "id": "snake-denim-teal-python",
-    "slug": "snake-denim-teal-python",
-    "name": "Snake Denim",
+    "id": "rhinestone-jeans",
+    "slug": "rhinestone-jeans",
+    "name": "Rhinestone Jeans",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 2799,
     "currency": "USD",
-    "description": "Straight-to-flare jeans in washed teal denim with an all-over faded python print. Five-pocket build. A standout alternative to classic blue denim that pairs well with black or white tops.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Teal Python",
-        "slug": "teal-python",
-        "swatch": "#2f6363",
-        "images": [
-          {
-            "src": "/products/snake-denim-teal-python/front.webp",
-            "alt": "Snake Denim Teal Python",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 20
-  },
-  {
-    "id": "star-applique-zip-hoodie-cream",
-    "slug": "star-applique-zip-hoodie-cream",
-    "name": "Star Appliqué Zip Hoodie",
-    "category": "hoodies",
-    "price": 2899,
-    "currency": "USD",
-    "description": "Washed cream full-zip hoodie with raised puff star appliqués on the chest and sleeves. Eyelet-trimmed hood and a stitched kangaroo pocket. A soft neutral with standout texture.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Cream",
-        "slug": "cream",
-        "swatch": "#e6d9bf",
-        "images": [
-          {
-            "src": "/products/star-applique-zip-hoodie-cream/front.webp",
-            "alt": "Star Applique Zip Hoodie Cream",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 21
-  },
-  {
-    "id": "flag-raglan-ls",
-    "slug": "flag-raglan-ls",
-    "name": "Flag Raglan Long Sleeve",
-    "category": "longsleeves",
-    "price": 2199,
-    "currency": "USD",
-    "description": "Off-white raglan long sleeve with camo sleeves and a distressed American flag print featuring a lion crest and star border. A vintage Americana graphic with a military edge.",
+    "description": "Dark indigo wide-leg jeans with a rhinestone-studded design on the back pocket and contrast stitching. Five-pocket build with a relaxed, baggy fit. Clean from the front, a statement from behind.",
     "details": [],
     "sizes": [
       "XXS",
@@ -843,8 +851,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/flag-raglan-ls/front.webp",
-            "alt": "Flag Raglan Ls",
+            "src": "/products/rhinestone-jeans/front.webp",
+            "alt": "Rhinestone Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -852,7 +860,83 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
+    "featuredRank": 20
+  },
+  {
+    "id": "bandana-patchwork-zip-hoodie-olive-grey-multi",
+    "slug": "bandana-patchwork-zip-hoodie-olive-grey-multi",
+    "name": "Bandana Patchwork Zip Hoodie - Olive Grey Multi",
+    "category": "hoodies",
+    "price": 2099,
+    "currency": "USD",
+    "description": "Full-zip hoodie built from washed bandana-print patchwork panels in olive and grey tones. Raw-edge seams, a kangaroo pocket and ribbed cuffs. A more muted take on the patchwork zip that pairs easily with dark or washed denim.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Olive / Grey Multi",
+        "slug": "olive-grey-multi",
+        "swatch": "#6c6b56",
+        "images": [
+          {
+            "src": "/products/bandana-patchwork-zip-hoodie-olive-grey-multi/front.webp",
+            "alt": "Bandana Patchwork Zip Hoodie Olive Grey Multi",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 21
+  },
+  {
+    "id": "script-longsleeve",
+    "slug": "script-longsleeve",
+    "name": "Script Long Sleeve",
+    "category": "longsleeves",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Black boxy long sleeve with white gothic script embroidered down both sleeves and a clean front. Minimal up top and detailed on the arms — an everyday piece with a premium finish.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/script-longsleeve/front.webp",
+            "alt": "Script Longsleeve",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-06",
     "featuredRank": 22
   },
   {
@@ -894,89 +978,13 @@ export const products: Product[] = [
     "featuredRank": 23
   },
   {
-    "id": "saint-studded-denim-washed-tan",
-    "slug": "saint-studded-denim-washed-tan",
-    "name": "Saint Studded Denim",
+    "id": "starburst-rhinestone-denim-shorts",
+    "slug": "starburst-rhinestone-denim-shorts",
+    "name": "Starburst Rhinestone Denim Shorts",
     "category": "pants-jeans",
-    "price": 3499,
+    "price": 3000,
     "currency": "USD",
-    "description": "Wide-leg jeans in a heavily washed tan and black marble finish, with spray-painted SAINT lettering and an S emblem. Raw rips and silver studs are scattered down both legs. A heavy-hitting statement pair.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Washed Tan",
-        "slug": "washed-tan",
-        "swatch": "#8a6f4a",
-        "images": [
-          {
-            "src": "/products/saint-studded-denim-washed-tan/front.webp",
-            "alt": "Saint Studded Denim Washed Tan",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 24
-  },
-  {
-    "id": "painted-faces-hoodie-washed-black",
-    "slug": "painted-faces-hoodie-washed-black",
-    "name": "Painted Faces Hoodie",
-    "category": "hoodies",
-    "price": 3099,
-    "currency": "USD",
-    "description": "Washed black heavyweight hoodie covered in hand-painted splatter, chalk scribbles and graffiti strokes in pink, yellow and blue, with dripping green painted faces across the chest. Kangaroo pocket and ribbed cuffs.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Washed Black",
-        "slug": "washed-black",
-        "swatch": "#2a2927",
-        "images": [
-          {
-            "src": "/products/painted-faces-hoodie-washed-black/front.webp",
-            "alt": "Painted Faces Hoodie Washed Black",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 25
-  },
-  {
-    "id": "sketch-collage-ls",
-    "slug": "sketch-collage-ls",
-    "name": "Sketch Collage Long Sleeve",
-    "category": "longsleeves",
-    "price": 2699,
-    "currency": "USD",
-    "description": "Cream long sleeve covered in a hand-drawn collage of handwritten text blocks, a sketched portrait, a photo patch and paint splatter. An art-journal look with new details every time you look.",
+    "description": "Vintage mid-wash denim shorts with hand-set rhinestone starbursts spraying down both front panels. Relaxed, baggy fit with a five-pocket build.",
     "details": [],
     "sizes": [
       "XXS",
@@ -995,8 +1003,46 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/sketch-collage-ls/front.webp",
-            "alt": "Sketch Collage Ls",
+            "src": "https://cdn.shopify.com/s/files/1/0773/2369/8223/files/noirix-starburst-rhinestone-shorts.jpg",
+            "alt": "Starburst Rhinestone Denim Shorts",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 24
+  },
+  {
+    "id": "cigarette-graphic-zip-hoodie-washed-olive",
+    "slug": "cigarette-graphic-zip-hoodie-washed-olive",
+    "name": "Cigarette Graphic Zip Hoodie",
+    "category": "hoodies",
+    "price": 2799,
+    "currency": "USD",
+    "description": "Sun-faded olive full-zip hoodie with a row of photo-real cigarette butt graphics across the chest. Kangaroo pocket, ribbed cuffs and hem. A darkly humorous graphic on a broken-in, vintage-washed base.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Olive",
+        "slug": "washed-olive",
+        "swatch": "#5d5a3a",
+        "images": [
+          {
+            "src": "/products/cigarette-graphic-zip-hoodie-washed-olive/front.webp",
+            "alt": "Cigarette Graphic Zip Hoodie Washed Olive",
             "width": 1200,
             "height": 1200
           }
@@ -1004,7 +1050,45 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-11-01",
+    "featuredRank": 25
+  },
+  {
+    "id": "flag-raglan-ls",
+    "slug": "flag-raglan-ls",
+    "name": "Flag Raglan Long Sleeve",
+    "category": "longsleeves",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Off-white raglan long sleeve with camo sleeves and a distressed American flag print featuring a lion crest and star border. A vintage Americana graphic with a military edge.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/flag-raglan-ls/front.webp",
+            "alt": "Flag Raglan Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
     "featuredRank": 26
   },
   {
@@ -1046,13 +1130,13 @@ export const products: Product[] = [
     "featuredRank": 27
   },
   {
-    "id": "saint-faded-jeans",
-    "slug": "saint-faded-jeans",
-    "name": "Saint Faded Jeans",
+    "id": "flame-denim-pink-acid-wash",
+    "slug": "flame-denim-pink-acid-wash",
+    "name": "Flame Denim",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 2999,
     "currency": "USD",
-    "description": "Heavily acid-washed wide-leg jeans with raised script embroidery, a \"23\" varsity patch, distressed patchwork and stitched text down the leg. Relaxed baggy fit, loaded with detail from waist to hem.",
+    "description": "Wide-leg baggy jeans in a pink and sand acid wash, with gothic flame lettering printed down the back of both legs. A loud, washed-out pair made to be the focal point of the fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1066,13 +1150,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Pink Acid Wash",
+        "slug": "pink-acid-wash",
+        "swatch": "#d58a92",
         "images": [
           {
-            "src": "/products/saint-faded-jeans/front.webp",
-            "alt": "Saint Faded Jeans",
+            "src": "/products/flame-denim-pink-acid-wash/front.webp",
+            "alt": "Flame Denim Pink Acid Wash",
             "width": 1200,
             "height": 1200
           }
@@ -1080,17 +1164,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 28
   },
   {
-    "id": "camo-graffiti-zip-hoodie",
-    "slug": "camo-graffiti-zip-hoodie",
-    "name": "Graffiti Camo Zip Hoodie",
+    "id": "notebook-zip-hoodie",
+    "slug": "notebook-zip-hoodie",
+    "name": "Notebook Zip Hoodie",
     "category": "hoodies",
-    "price": 2099,
+    "price": 2199,
     "currency": "USD",
-    "description": "Woodland camo full-zip hoodie covered in hand-scrawled graffiti, with pink and purple frayed trim around the hood, pockets and cuffs. Mesh-lined hood and pin-badge details on the chest. Camo with a chaotic twist.",
+    "description": "Cream full-zip hoodie printed like a page of lined notebook paper, with blue rules and red margin lines running across the body and up the hood. Covered in hand-drawn graffiti scribbles in black, purple and orange, finished with a red zip and contrast stitching.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1109,8 +1193,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-graffiti-zip-hoodie/front.webp",
-            "alt": "Camo Graffiti Zip Hoodie",
+            "src": "/products/notebook-zip-hoodie/front.webp",
+            "alt": "Notebook Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -1122,13 +1206,13 @@ export const products: Product[] = [
     "featuredRank": 29
   },
   {
-    "id": "camo-text-ls",
-    "slug": "camo-text-ls",
-    "name": "Camo Text Long Sleeve",
+    "id": "sketch-collage-ls",
+    "slug": "sketch-collage-ls",
+    "name": "Sketch Collage Long Sleeve",
     "category": "longsleeves",
-    "price": 2399,
+    "price": 2699,
     "currency": "USD",
-    "description": "Woodland camo long sleeve with a yellow stacked text print on the chest and yellow script embroidery down both sleeves. The bright accents pop against the camo for a bold, layered look.",
+    "description": "Cream long sleeve covered in a hand-drawn collage of handwritten text blocks, a sketched portrait, a photo patch and paint splatter. An art-journal look with new details every time you look.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1147,8 +1231,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-text-ls/front.webp",
-            "alt": "Camo Text Ls",
+            "src": "/products/sketch-collage-ls/front.webp",
+            "alt": "Sketch Collage Ls",
             "width": 1200,
             "height": 1200
           }
@@ -1156,7 +1240,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 30
   },
   {
@@ -1194,17 +1278,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 31
   },
   {
-    "id": "ggg-patch-denim-jeans",
-    "slug": "ggg-patch-denim-jeans",
-    "name": "GGG Patch Denim Jeans",
+    "id": "snake-denim-teal-python",
+    "slug": "snake-denim-teal-python",
+    "name": "Snake Denim",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 3299,
     "currency": "USD",
-    "description": "Light-wash wide-leg jeans with stacked multicolor chenille \"G\" patches down one leg and frayed, distressed hems. A playful, textured detail on an easy everyday wash.",
+    "description": "Straight-to-flare jeans in washed teal denim with an all-over faded python print. Five-pocket build. A standout alternative to classic blue denim that pairs well with black or white tops.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1218,13 +1302,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Teal Python",
+        "slug": "teal-python",
+        "swatch": "#2f6363",
         "images": [
           {
-            "src": "/products/ggg-patch-denim-jeans/front.webp",
-            "alt": "Ggg Patch Denim Jeans",
+            "src": "/products/snake-denim-teal-python/front.webp",
+            "alt": "Snake Denim Teal Python",
             "width": 1200,
             "height": 1200
           }
@@ -1232,17 +1316,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 32
   },
   {
-    "id": "camo-14-zip-hoodie",
-    "slug": "camo-14-zip-hoodie",
-    "name": "Camo 14 Zip Hoodie",
+    "id": "star-applique-zip-hoodie-cream",
+    "slug": "star-applique-zip-hoodie-cream",
+    "name": "Star Appliqué Zip Hoodie",
     "category": "hoodies",
-    "price": 2599,
+    "price": 2899,
     "currency": "USD",
-    "description": "Faded desert-camo full-zip hoodie with a gold \"14\" varsity appliqué and a leopard-print kangaroo pocket. Relaxed oversized fit.",
+    "description": "Washed cream full-zip hoodie with raised puff star appliqués on the chest and sleeves. Eyelet-trimmed hood and a stitched kangaroo pocket. A soft neutral with standout texture.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1256,13 +1340,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Cream",
+        "slug": "cream",
+        "swatch": "#e6d9bf",
         "images": [
           {
-            "src": "/products/camo-14-zip-hoodie/front.webp",
-            "alt": "Camo 14 Zip Hoodie",
+            "src": "/products/star-applique-zip-hoodie-cream/front.webp",
+            "alt": "Star Applique Zip Hoodie Cream",
             "width": 1200,
             "height": 1200
           }
@@ -1270,17 +1354,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 33
   },
   {
-    "id": "union-distressed-ls",
-    "slug": "union-distressed-ls",
-    "name": "Union Distressed Long Sleeve",
+    "id": "camo-text-ls",
+    "slug": "camo-text-ls",
+    "name": "Camo Text Long Sleeve",
     "category": "longsleeves",
-    "price": 2099,
+    "price": 2399,
     "currency": "USD",
-    "description": "Cream long sleeve with a distressed black Union Jack print rendered in mixed leopard and marble textures, with small text underneath. A British flag graphic with a gritty, textured twist.",
+    "description": "Woodland camo long sleeve with a yellow stacked text print on the chest and yellow script embroidery down both sleeves. The bright accents pop against the camo for a bold, layered look.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1299,8 +1383,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/union-distressed-ls/front.webp",
-            "alt": "Union Distressed Ls",
+            "src": "/products/camo-text-ls/front.webp",
+            "alt": "Camo Text Ls",
             "width": 1200,
             "height": 1200
           }
@@ -1308,7 +1392,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 34
   },
   {
@@ -1346,17 +1430,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 35
   },
   {
-    "id": "embellished-cargo-denim",
-    "slug": "embellished-cargo-denim",
-    "name": "Embellished Cargo Denim",
+    "id": "saint-studded-denim-washed-tan",
+    "slug": "saint-studded-denim-washed-tan",
+    "name": "Saint Studded Denim",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 3499,
     "currency": "USD",
-    "description": "Wide-leg cargo jeans in a muddy vintage wash with pearl-studded swirl and starburst embellishments. Raw rips and oversized flap cargo pockets on both legs. Utility meets embellishment in one heavily detailed pair.",
+    "description": "Wide-leg jeans in a heavily washed tan and black marble finish, with spray-painted SAINT lettering and an S emblem. Raw rips and silver studs are scattered down both legs. A heavy-hitting statement pair.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1370,13 +1454,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Washed Tan",
+        "slug": "washed-tan",
+        "swatch": "#8a6f4a",
         "images": [
           {
-            "src": "/products/embellished-cargo-denim/front.webp",
-            "alt": "Embellished Cargo Denim",
+            "src": "/products/saint-studded-denim-washed-tan/front.webp",
+            "alt": "Saint Studded Denim Washed Tan",
             "width": 1200,
             "height": 1200
           }
@@ -1388,13 +1472,13 @@ export const products: Product[] = [
     "featuredRank": 36
   },
   {
-    "id": "sketch-graphic-hoodie",
-    "slug": "sketch-graphic-hoodie",
-    "name": "Sketch Graphic Hoodie",
+    "id": "painted-faces-hoodie-washed-black",
+    "slug": "painted-faces-hoodie-washed-black",
+    "name": "Painted Faces Hoodie",
     "category": "hoodies",
-    "price": 3399,
+    "price": 3099,
     "currency": "USD",
-    "description": "Cream pullover hoodie with an all-over hand-sketched city collage on the back and sleeves: graffiti, script and pastel color pops. Relaxed fit.",
+    "description": "Washed black heavyweight hoodie covered in hand-painted splatter, chalk scribbles and graffiti strokes in pink, yellow and blue, with dripping green painted faces across the chest. Kangaroo pocket and ribbed cuffs.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1408,13 +1492,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Washed Black",
+        "slug": "washed-black",
+        "swatch": "#2a2927",
         "images": [
           {
-            "src": "/products/sketch-graphic-hoodie/front.webp",
-            "alt": "Sketch Graphic Hoodie",
+            "src": "/products/painted-faces-hoodie-washed-black/front.webp",
+            "alt": "Painted Faces Hoodie Washed Black",
             "width": 1200,
             "height": 1200
           }
@@ -1422,17 +1506,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 37
   },
   {
-    "id": "graffiti-art-ls",
-    "slug": "graffiti-art-ls",
-    "name": "Graffiti Art Long Sleeve",
+    "id": "union-distressed-ls",
+    "slug": "union-distressed-ls",
+    "name": "Union Distressed Long Sleeve",
     "category": "longsleeves",
-    "price": 2399,
+    "price": 2099,
     "currency": "USD",
-    "description": "Cream long sleeve with airbrushed graffiti faces, hearts and stars across the front. A gold chain print runs down one sleeve and stars down the other. A colorful, hand-painted look made to stand out.",
+    "description": "Cream long sleeve with a distressed black Union Jack print rendered in mixed leopard and marble textures, with small text underneath. A British flag graphic with a gritty, textured twist.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1451,8 +1535,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/graffiti-art-ls/front.webp",
-            "alt": "Graffiti Art Ls",
+            "src": "/products/union-distressed-ls/front.webp",
+            "alt": "Union Distressed Ls",
             "width": 1200,
             "height": 1200
           }
@@ -1460,7 +1544,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 38
   },
   {
@@ -1498,17 +1582,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 39
   },
   {
-    "id": "painters-cargo-pants",
-    "slug": "painters-cargo-pants",
-    "name": "Painter's Cargo Pants",
+    "id": "saint-faded-jeans",
+    "slug": "saint-faded-jeans",
+    "name": "Saint Faded Jeans",
     "category": "pants-jeans",
-    "price": 2399,
+    "price": 3299,
     "currency": "USD",
-    "description": "Wide-leg cargo pants in a crackled, paint-splattered wash of red, yellow and blue over sand. Raw rips and oversized flap cargo pockets complete the workwear-inspired look.",
+    "description": "Heavily acid-washed wide-leg jeans with raised script embroidery, a \"23\" varsity patch, distressed patchwork and stitched text down the leg. Relaxed baggy fit, loaded with detail from waist to hem.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1527,46 +1611,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/painters-cargo-pants/front.webp",
-            "alt": "Painters Cargo Pants",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 40
-  },
-  {
-    "id": "pink-star-stud-zip-hoodie",
-    "slug": "pink-star-stud-zip-hoodie",
-    "name": "Pink Star Stud Zip Hoodie",
-    "category": "hoodies",
-    "price": 2899,
-    "currency": "USD",
-    "description": "Washed pink full-zip hoodie with studded star outlines on the hood and chest and scattered rhinestones across the front. Kangaroo pocket and a boxy fit.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/pink-star-stud-zip-hoodie/front.webp",
-            "alt": "Pink Star Stud Zip Hoodie",
+            "src": "/products/saint-faded-jeans/front.webp",
+            "alt": "Saint Faded Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -1575,16 +1621,16 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-31",
-    "featuredRank": 41
+    "featuredRank": 40
   },
   {
-    "id": "distressed-text-ls",
-    "slug": "distressed-text-ls",
-    "name": "Distressed Text Long Sleeve - Washed Grey",
-    "category": "longsleeves",
-    "price": 2899,
+    "id": "camo-graffiti-zip-hoodie",
+    "slug": "camo-graffiti-zip-hoodie",
+    "name": "Graffiti Camo Zip Hoodie",
+    "category": "hoodies",
+    "price": 2099,
     "currency": "USD",
-    "description": "Washed grey long sleeve with a typewriter-style text print and paint marks. Dirt-washed cuffs and hem plus small holes throughout give it a genuinely worn-in feel.",
+    "description": "Woodland camo full-zip hoodie covered in hand-scrawled graffiti, with pink and purple frayed trim around the hood, pockets and cuffs. Mesh-lined hood and pin-badge details on the chest. Camo with a chaotic twist.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1603,8 +1649,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/distressed-text-ls/front.webp",
-            "alt": "Distressed Text Ls",
+            "src": "/products/camo-graffiti-zip-hoodie/front.webp",
+            "alt": "Camo Graffiti Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -1612,7 +1658,45 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-11-01",
+    "featuredRank": 41
+  },
+  {
+    "id": "graffiti-art-ls",
+    "slug": "graffiti-art-ls",
+    "name": "Graffiti Art Long Sleeve",
+    "category": "longsleeves",
+    "price": 2399,
+    "currency": "USD",
+    "description": "Cream long sleeve with airbrushed graffiti faces, hearts and stars across the front. A gold chain print runs down one sleeve and stars down the other. A colorful, hand-painted look made to stand out.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/graffiti-art-ls/front.webp",
+            "alt": "Graffiti Art Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
     "featuredRank": 42
   },
   {
@@ -1650,17 +1734,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 43
   },
   {
-    "id": "saints-leopard-jeans",
-    "slug": "saints-leopard-jeans",
-    "name": "Saints Leopard Jeans",
+    "id": "ggg-patch-denim-jeans",
+    "slug": "ggg-patch-denim-jeans",
+    "name": "GGG Patch Denim Jeans",
     "category": "pants-jeans",
-    "price": 3399,
+    "price": 2199,
     "currency": "USD",
-    "description": "Straight-leg jeans in washed leopard-print denim with distressed SAINTS appliqué lettering across the front. A patched, paint-streaked knee, a printed label patch, studded seams and raw hems pile on the detail.",
+    "description": "Light-wash wide-leg jeans with stacked multicolor chenille \"G\" patches down one leg and frayed, distressed hems. A playful, textured detail on an easy everyday wash.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1679,8 +1763,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/saints-leopard-jeans/front.webp",
-            "alt": "Saints Leopard Jeans",
+            "src": "/products/ggg-patch-denim-jeans/front.webp",
+            "alt": "Ggg Patch Denim Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -1688,17 +1772,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-10-31",
     "featuredRank": 44
   },
   {
-    "id": "camo-stud-cross-zip-hoodie",
-    "slug": "camo-stud-cross-zip-hoodie",
-    "name": "Camo Stud Cross Zip Hoodie",
+    "id": "camo-14-zip-hoodie",
+    "slug": "camo-14-zip-hoodie",
+    "name": "Camo 14 Zip Hoodie",
     "category": "hoodies",
-    "price": 2199,
+    "price": 2599,
     "currency": "USD",
-    "description": "Woodland camo full-zip hoodie with a large silver-studded cross down the front and studded trails along the hood and sleeves. Oversized fit.",
+    "description": "Faded desert-camo full-zip hoodie with a gold \"14\" varsity appliqué and a leopard-print kangaroo pocket. Relaxed oversized fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1717,8 +1801,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-stud-cross-zip-hoodie/front.webp",
-            "alt": "Camo Stud Cross Zip Hoodie",
+            "src": "/products/camo-14-zip-hoodie/front.webp",
+            "alt": "Camo 14 Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -1730,13 +1814,13 @@ export const products: Product[] = [
     "featuredRank": 45
   },
   {
-    "id": "spike-orbit-ls",
-    "slug": "spike-orbit-ls",
-    "name": "Spike Orbit Long Sleeve",
+    "id": "distressed-text-ls",
+    "slug": "distressed-text-ls",
+    "name": "Distressed Text Long Sleeve - Washed Grey",
     "category": "longsleeves",
-    "price": 2999,
+    "price": 2899,
     "currency": "USD",
-    "description": "Cream long sleeve with a black spiked orb and orbit-ring illustration across the front. A sharp graphic on a clean base — easy to wear, hard to miss.",
+    "description": "Washed grey long sleeve with a typewriter-style text print and paint marks. Dirt-washed cuffs and hem plus small holes throughout give it a genuinely worn-in feel.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1755,8 +1839,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/spike-orbit-ls/front.webp",
-            "alt": "Spike Orbit Ls",
+            "src": "/products/distressed-text-ls/front.webp",
+            "alt": "Distressed Text Ls",
             "width": 1200,
             "height": 1200
           }
@@ -1764,7 +1848,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 46
   },
   {
@@ -1802,17 +1886,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 47
   },
   {
-    "id": "camo-graffiti-jeans",
-    "slug": "camo-graffiti-jeans",
-    "name": "Camo Graffiti Jeans",
+    "id": "embellished-cargo-denim",
+    "slug": "embellished-cargo-denim",
+    "name": "Embellished Cargo Denim",
     "category": "pants-jeans",
-    "price": 2299,
+    "price": 2199,
     "currency": "USD",
-    "description": "Wide-leg jeans in washed woodland camo denim with tonal script embroidery down the side seam and a red GALLERY patch. Finished with a stitched star on the leg, button fly, a ripped knee and raw frayed hems.",
+    "description": "Wide-leg cargo jeans in a muddy vintage wash with pearl-studded swirl and starburst embellishments. Raw rips and oversized flap cargo pockets on both legs. Utility meets embellishment in one heavily detailed pair.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1831,46 +1915,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-graffiti-jeans/front.webp",
-            "alt": "Camo Graffiti Jeans",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 48
-  },
-  {
-    "id": "embellished-denim-bomber",
-    "slug": "embellished-denim-bomber",
-    "name": "Embellished Denim Bomber",
-    "category": "hoodies",
-    "price": 3099,
-    "currency": "USD",
-    "description": "Cropped denim bomber in a dirty vintage teal wash with pearl-studded swirl embellishments across the chest. Stud-trimmed pockets, raw rips and distressed tan rib trim.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/embellished-denim-bomber/front.webp",
-            "alt": "Embellished Denim Bomber",
+            "src": "/products/embellished-cargo-denim/front.webp",
+            "alt": "Embellished Cargo Denim",
             "width": 1200,
             "height": 1200
           }
@@ -1879,16 +1925,16 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 49
+    "featuredRank": 48
   },
   {
-    "id": "camo-thermal-ls",
-    "slug": "camo-thermal-ls",
-    "name": "Camo Thermal Long Sleeve",
-    "category": "longsleeves",
+    "id": "sketch-graphic-hoodie",
+    "slug": "sketch-graphic-hoodie",
+    "name": "Sketch Graphic Hoodie",
+    "category": "hoodies",
     "price": 3399,
     "currency": "USD",
-    "description": "Waffle-knit thermal long sleeve in an all-over woodland camo print with ribbed cuffs. A textured layering essential that works alone or under a zip hoodie.",
+    "description": "Cream pullover hoodie with an all-over hand-sketched city collage on the back and sleeves: graffiti, script and pastel color pops. Relaxed fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1907,8 +1953,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-thermal-ls/front.webp",
-            "alt": "Camo Thermal Ls",
+            "src": "/products/sketch-graphic-hoodie/front.webp",
+            "alt": "Sketch Graphic Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -1916,7 +1962,45 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-10-31",
+    "featuredRank": 49
+  },
+  {
+    "id": "spike-orbit-ls",
+    "slug": "spike-orbit-ls",
+    "name": "Spike Orbit Long Sleeve",
+    "category": "longsleeves",
+    "price": 2999,
+    "currency": "USD",
+    "description": "Cream long sleeve with a black spiked orb and orbit-ring illustration across the front. A sharp graphic on a clean base — easy to wear, hard to miss.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/spike-orbit-ls/front.webp",
+            "alt": "Spike Orbit Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
     "featuredRank": 50
   },
   {
@@ -1954,17 +2038,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 51
   },
   {
-    "id": "text-graphic-jeans",
-    "slug": "text-graphic-jeans",
-    "name": "Text Graphic Jeans",
+    "id": "painters-cargo-pants",
+    "slug": "painters-cargo-pants",
+    "name": "Painter's Cargo Pants",
     "category": "pants-jeans",
-    "price": 3399,
+    "price": 2399,
     "currency": "USD",
-    "description": "Black wide-leg jeans covered in multicolor printed text in pink, yellow, green and blue across the back and down the legs. Relaxed, baggy fit. Pair with a simple black tee and let the denim do the talking.",
+    "description": "Wide-leg cargo pants in a crackled, paint-splattered wash of red, yellow and blue over sand. Raw rips and oversized flap cargo pockets complete the workwear-inspired look.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1983,46 +2067,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/text-graphic-jeans/front.webp",
-            "alt": "Text Graphic Jeans",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 52
-  },
-  {
-    "id": "saint-los-santos-zip-hoodie-washed-navy",
-    "slug": "saint-los-santos-zip-hoodie-washed-navy",
-    "name": "Saint Los Santos Zip Hoodie",
-    "category": "hoodies",
-    "price": 2499,
-    "currency": "USD",
-    "description": "Washed navy zip hoodie with studded SAINT varsity lettering, a laurel crown crest and a LOS SANTOS coordinates print. Scattered rhinestones run down the sleeves, with distressed rips throughout.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Washed Navy",
-        "slug": "washed-navy",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/saint-los-santos-zip-hoodie-washed-navy/front.webp",
-            "alt": "Saint Los Santos Zip Hoodie Washed Navy",
+            "src": "/products/painters-cargo-pants/front.webp",
+            "alt": "Painters Cargo Pants",
             "width": 1200,
             "height": 1200
           }
@@ -2031,16 +2077,16 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-01",
-    "featuredRank": 53
+    "featuredRank": 52
   },
   {
-    "id": "military-raglan-ls",
-    "slug": "military-raglan-ls",
-    "name": "Military Raglan Long Sleeve",
-    "category": "longsleeves",
-    "price": 3299,
+    "id": "pink-star-stud-zip-hoodie",
+    "slug": "pink-star-stud-zip-hoodie",
+    "name": "Pink Star Stud Zip Hoodie",
+    "category": "hoodies",
+    "price": 2899,
     "currency": "USD",
-    "description": "Heather grey raglan long sleeve with camo sleeves and a distressed number 7 graphic surrounded by stencil text blocks. A military-meets-varsity look.",
+    "description": "Washed pink full-zip hoodie with studded star outlines on the hood and chest and scattered rhinestones across the front. Kangaroo pocket and a boxy fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2059,8 +2105,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/military-raglan-ls/front.webp",
-            "alt": "Military Raglan Ls",
+            "src": "/products/pink-star-stud-zip-hoodie/front.webp",
+            "alt": "Pink Star Stud Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -2068,7 +2114,45 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-10-31",
+    "featuredRank": 53
+  },
+  {
+    "id": "camo-thermal-ls",
+    "slug": "camo-thermal-ls",
+    "name": "Camo Thermal Long Sleeve",
+    "category": "longsleeves",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Waffle-knit thermal long sleeve in an all-over woodland camo print with ribbed cuffs. A textured layering essential that works alone or under a zip hoodie.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/camo-thermal-ls/front.webp",
+            "alt": "Camo Thermal Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
     "featuredRank": 54
   },
   {
@@ -2106,17 +2190,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 55
   },
   {
-    "id": "patchwork-jeans",
-    "slug": "patchwork-jeans",
-    "name": "Patchwork Jeans - Vintage Wash",
+    "id": "saints-leopard-jeans",
+    "slug": "saints-leopard-jeans",
+    "name": "Saints Leopard Jeans",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 3399,
     "currency": "USD",
-    "description": "Vintage-wash wide-leg jeans with a studded script appliqué across the front and a drawstring waist. Racing-style patches run down both legs: stars, a 14, USA plates and more.",
+    "description": "Straight-leg jeans in washed leopard-print denim with distressed SAINTS appliqué lettering across the front. A patched, paint-streaked knee, a printed label patch, studded seams and raw hems pile on the detail.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2135,8 +2219,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/patchwork-jeans/front.webp",
-            "alt": "Patchwork Jeans",
+            "src": "/products/saints-leopard-jeans/front.webp",
+            "alt": "Saints Leopard Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -2144,55 +2228,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 56
   },
   {
-    "id": "beaded-workwear-zip-hoodie-washed-brown",
-    "slug": "beaded-workwear-zip-hoodie-washed-brown",
-    "name": "Beaded Workwear Zip Hoodie",
+    "id": "camo-stud-cross-zip-hoodie",
+    "slug": "camo-stud-cross-zip-hoodie",
+    "name": "Camo Stud Cross Zip Hoodie",
     "category": "hoodies",
-    "price": 2799,
+    "price": 2199,
     "currency": "USD",
-    "description": "Sun-faded brown workwear zip hoodie with hand-beaded starburst embroidery across the shoulders and pockets. A studded hood rim and light distressing throughout.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Washed Brown",
-        "slug": "washed-brown",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/beaded-workwear-zip-hoodie-washed-brown/front.webp",
-            "alt": "Beaded Workwear Zip Hoodie Washed Brown",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-01",
-    "featuredRank": 57
-  },
-  {
-    "id": "cross-henley-ls",
-    "slug": "cross-henley-ls",
-    "name": "Cross Henley Long Sleeve",
-    "category": "longsleeves",
-    "price": 2499,
-    "currency": "USD",
-    "description": "Washed black henley long sleeve with a button placket and a distressed gothic cross patch on the chest. A darker take on the classic henley.",
+    "description": "Woodland camo full-zip hoodie with a large silver-studded cross down the front and studded trails along the hood and sleeves. Oversized fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2211,8 +2257,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/cross-henley-ls/front.webp",
-            "alt": "Cross Henley Ls",
+            "src": "/products/camo-stud-cross-zip-hoodie/front.webp",
+            "alt": "Camo Stud Cross Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -2220,7 +2266,45 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-10-31",
+    "featuredRank": 57
+  },
+  {
+    "id": "military-raglan-ls",
+    "slug": "military-raglan-ls",
+    "name": "Military Raglan Long Sleeve",
+    "category": "longsleeves",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Heather grey raglan long sleeve with camo sleeves and a distressed number 7 graphic surrounded by stencil text blocks. A military-meets-varsity look.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/military-raglan-ls/front.webp",
+            "alt": "Military Raglan Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
     "featuredRank": 58
   },
   {
@@ -2258,17 +2342,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 59
   },
   {
-    "id": "distressed-baggy-jeans",
-    "slug": "distressed-baggy-jeans",
-    "name": "Distressed Baggy Jeans",
+    "id": "camo-graffiti-jeans",
+    "slug": "camo-graffiti-jeans",
+    "name": "Camo Graffiti Jeans",
     "category": "pants-jeans",
-    "price": 2099,
+    "price": 2299,
     "currency": "USD",
-    "description": "Light-wash baggy jeans with intentional rips and distressing throughout for a raw streetwear look. An easy go-to pair that works with any graphic tee or hoodie.",
+    "description": "Wide-leg jeans in washed woodland camo denim with tonal script embroidery down the side seam and a red GALLERY patch. Finished with a stitched star on the leg, button fly, a ripped knee and raw frayed hems.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2287,8 +2371,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/distressed-baggy-jeans/front.webp",
-            "alt": "Distressed Baggy Jeans",
+            "src": "/products/camo-graffiti-jeans/front.webp",
+            "alt": "Camo Graffiti Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -2296,17 +2380,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 60
   },
   {
-    "id": "orbit-patchwork-zip-hoodie-washed-red",
-    "slug": "orbit-patchwork-zip-hoodie-washed-red",
-    "name": "Orbit Patchwork Zip Hoodie",
+    "id": "embellished-denim-bomber",
+    "slug": "embellished-denim-bomber",
+    "name": "Embellished Denim Bomber",
     "category": "hoodies",
-    "price": 2199,
+    "price": 3099,
     "currency": "USD",
-    "description": "Washed red zip hoodie with raw-edge suede-look appliqués: an orbit swirl, flame sleeve, star, 08 and globe patches. Patchwork sleeve panels and distressed rips finish the look.",
+    "description": "Cropped denim bomber in a dirty vintage teal wash with pearl-studded swirl embellishments across the chest. Stud-trimmed pockets, raw rips and distressed tan rib trim.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2320,13 +2404,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Red",
-        "slug": "washed-red",
+        "name": "As pictured",
+        "slug": "as-pictured",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/orbit-patchwork-zip-hoodie-washed-red/front.webp",
-            "alt": "Orbit Patchwork Zip Hoodie Washed Red",
+            "src": "/products/embellished-denim-bomber/front.webp",
+            "alt": "Embellished Denim Bomber",
             "width": 1200,
             "height": 1200
           }
@@ -2338,13 +2422,13 @@ export const products: Product[] = [
     "featuredRank": 61
   },
   {
-    "id": "star-camo-ls",
-    "slug": "star-camo-ls",
-    "name": "Star Camo Long Sleeve",
+    "id": "cross-henley-ls",
+    "slug": "cross-henley-ls",
+    "name": "Cross Henley Long Sleeve",
     "category": "longsleeves",
-    "price": 2699,
+    "price": 2499,
     "currency": "USD",
-    "description": "Camo long sleeve with a mirrored pink graffiti graphic and scattered star prints across the chest. Pink flame graphics run down each sleeve for a bold, high-contrast finish.",
+    "description": "Washed black henley long sleeve with a button placket and a distressed gothic cross patch on the chest. A darker take on the classic henley.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2363,8 +2447,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/star-camo-ls/front.webp",
-            "alt": "Star Camo Ls",
+            "src": "/products/cross-henley-ls/front.webp",
+            "alt": "Cross Henley Ls",
             "width": 1200,
             "height": 1200
           }
@@ -2372,7 +2456,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 62
   },
   {
@@ -2410,17 +2494,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 63
   },
   {
-    "id": "patchwork-jeans-light-blue",
-    "slug": "patchwork-jeans-light-blue",
-    "name": "Patchwork Jeans - Light Blue",
+    "id": "text-graphic-jeans",
+    "slug": "text-graphic-jeans",
+    "name": "Text Graphic Jeans",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 3399,
     "currency": "USD",
-    "description": "Light blue baggy jeans with patchwork detailing and a badge graphic on the back pocket. A relaxed everyday pair with just enough detail.",
+    "description": "Black wide-leg jeans covered in multicolor printed text in pink, yellow, green and blue across the back and down the legs. Relaxed, baggy fit. Pair with a simple black tee and let the denim do the talking.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2439,8 +2523,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/patchwork-jeans-light-blue/front.webp",
-            "alt": "Patchwork Jeans Light Blue",
+            "src": "/products/text-graphic-jeans/front.webp",
+            "alt": "Text Graphic Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -2448,17 +2532,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 64
   },
   {
-    "id": "salvage-patch-zip-hoodie-washed-olive",
-    "slug": "salvage-patch-zip-hoodie-washed-olive",
-    "name": "Salvage Patch Zip Hoodie",
+    "id": "saint-los-santos-zip-hoodie-washed-navy",
+    "slug": "saint-los-santos-zip-hoodie-washed-navy",
+    "name": "Saint Los Santos Zip Hoodie",
     "category": "hoodies",
-    "price": 3299,
+    "price": 2499,
     "currency": "USD",
-    "description": "Washed olive zip hoodie built from salvaged patchwork: camo, denim and red panels, a 13 varsity patch and tribal flame stitching. Eyelet details and heavy raw-edge distressing throughout.",
+    "description": "Washed navy zip hoodie with studded SAINT varsity lettering, a laurel crown crest and a LOS SANTOS coordinates print. Scattered rhinestones run down the sleeves, with distressed rips throughout.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2472,13 +2556,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Olive",
-        "slug": "washed-olive",
-        "swatch": "#5d5a3a",
+        "name": "Washed Navy",
+        "slug": "washed-navy",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/salvage-patch-zip-hoodie-washed-olive/front.webp",
-            "alt": "Salvage Patch Zip Hoodie Washed Olive",
+            "src": "/products/saint-los-santos-zip-hoodie-washed-navy/front.webp",
+            "alt": "Saint Los Santos Zip Hoodie Washed Navy",
             "width": 1200,
             "height": 1200
           }
@@ -2490,13 +2574,13 @@ export const products: Product[] = [
     "featuredRank": 65
   },
   {
-    "id": "flag-camo-thermal",
-    "slug": "flag-camo-thermal",
-    "name": "Flag Camo Thermal",
+    "id": "star-camo-ls",
+    "slug": "star-camo-ls",
+    "name": "Star Camo Long Sleeve",
     "category": "longsleeves",
-    "price": 3199,
+    "price": 2699,
     "currency": "USD",
-    "description": "White thermal raglan with an American flag panel on one sleeve and grey camo with a cross floral print on the other. Mismatched sleeves make this an easy statement piece.",
+    "description": "Camo long sleeve with a mirrored pink graffiti graphic and scattered star prints across the chest. Pink flame graphics run down each sleeve for a bold, high-contrast finish.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2515,8 +2599,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/flag-camo-thermal/front.webp",
-            "alt": "Flag Camo Thermal",
+            "src": "/products/star-camo-ls/front.webp",
+            "alt": "Star Camo Ls",
             "width": 1200,
             "height": 1200
           }
@@ -2524,7 +2608,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 66
   },
   {
@@ -2562,17 +2646,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 67
   },
   {
-    "id": "floral-pocket-jeans",
-    "slug": "floral-pocket-jeans",
-    "name": "Floral Pocket Jeans",
+    "id": "patchwork-jeans",
+    "slug": "patchwork-jeans",
+    "name": "Patchwork Jeans - Vintage Wash",
     "category": "pants-jeans",
     "price": 3299,
     "currency": "USD",
-    "description": "Dark navy baggy jeans with an oversized cherry blossom embroidery panel running down one leg. An eye-catching detail on a classic dark wash.",
+    "description": "Vintage-wash wide-leg jeans with a studded script appliqué across the front and a drawstring waist. Racing-style patches run down both legs: stars, a 14, USA plates and more.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2591,8 +2675,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/floral-pocket-jeans/front.webp",
-            "alt": "Floral Pocket Jeans",
+            "src": "/products/patchwork-jeans/front.webp",
+            "alt": "Patchwork Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -2600,17 +2684,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 68
   },
   {
-    "id": "fade-core-zip-hoodie-washed-burgundy",
-    "slug": "fade-core-zip-hoodie-washed-burgundy",
-    "name": "Fade Core Zip Hoodie",
+    "id": "beaded-workwear-zip-hoodie-washed-brown",
+    "slug": "beaded-workwear-zip-hoodie-washed-brown",
+    "name": "Beaded Workwear Zip Hoodie",
     "category": "hoodies",
-    "price": 3399,
+    "price": 2799,
     "currency": "USD",
-    "description": "Burgundy waffle-knit zip hoodie with a sun-faded spray wash and a small tonal embroidered logo on the chest. Kangaroo pocket, ribbed cuffs and a boxy fit.",
+    "description": "Sun-faded brown workwear zip hoodie with hand-beaded starburst embroidery across the shoulders and pockets. A studded hood rim and light distressing throughout.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2624,13 +2708,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Burgundy",
-        "slug": "washed-burgundy",
+        "name": "Washed Brown",
+        "slug": "washed-brown",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/fade-core-zip-hoodie-washed-burgundy/front.webp",
-            "alt": "Fade Core Zip Hoodie Washed Burgundy",
+            "src": "/products/beaded-workwear-zip-hoodie-washed-brown/front.webp",
+            "alt": "Beaded Workwear Zip Hoodie Washed Brown",
             "width": 1200,
             "height": 1200
           }
@@ -2642,13 +2726,13 @@ export const products: Product[] = [
     "featuredRank": 69
   },
   {
-    "id": "camo-script-raglan",
-    "slug": "camo-script-raglan",
-    "name": "Camo Script Raglan",
+    "id": "flag-camo-thermal",
+    "slug": "flag-camo-thermal",
+    "name": "Flag Camo Thermal",
     "category": "longsleeves",
-    "price": 2899,
+    "price": 3199,
     "currency": "USD",
-    "description": "Oatmeal raglan long sleeve with camo sleeves featuring red script lettering running vertically down each arm. A sporty raglan with a bold sleeve detail.",
+    "description": "White thermal raglan with an American flag panel on one sleeve and grey camo with a cross floral print on the other. Mismatched sleeves make this an easy statement piece.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2667,8 +2751,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-script-raglan/front.webp",
-            "alt": "Camo Script Raglan",
+            "src": "/products/flag-camo-thermal/front.webp",
+            "alt": "Flag Camo Thermal",
             "width": 1200,
             "height": 1200
           }
@@ -2676,7 +2760,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 70
   },
   {
@@ -2714,17 +2798,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 71
   },
   {
-    "id": "faded-baggy-jeans",
-    "slug": "faded-baggy-jeans",
-    "name": "Faded Baggy Jeans",
+    "id": "distressed-baggy-jeans",
+    "slug": "distressed-baggy-jeans",
+    "name": "Distressed Baggy Jeans",
     "category": "pants-jeans",
-    "price": 2999,
+    "price": 2099,
     "currency": "USD",
-    "description": "Black baggy jeans with a washed-out, faded finish and a relaxed fit throughout. An easy everyday base for louder graphic tops.",
+    "description": "Light-wash baggy jeans with intentional rips and distressing throughout for a raw streetwear look. An easy go-to pair that works with any graphic tee or hoodie.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2743,8 +2827,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/faded-baggy-jeans/front.webp",
-            "alt": "Faded Baggy Jeans",
+            "src": "/products/distressed-baggy-jeans/front.webp",
+            "alt": "Distressed Baggy Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -2752,17 +2836,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 72
   },
   {
-    "id": "drift-panel-zip-hoodie-washed-charcoal",
-    "slug": "drift-panel-zip-hoodie-washed-charcoal",
-    "name": "Drift Panel Zip Hoodie",
+    "id": "orbit-patchwork-zip-hoodie-washed-red",
+    "slug": "orbit-patchwork-zip-hoodie-washed-red",
+    "name": "Orbit Patchwork Zip Hoodie",
     "category": "hoodies",
-    "price": 2499,
+    "price": 2199,
     "currency": "USD",
-    "description": "Washed charcoal waffle-knit zip hoodie with sweeping contrast swoosh panels across the body and sleeves. Tonal chest logo, kangaroo pocket and a boxy fit.",
+    "description": "Washed red zip hoodie with raw-edge suede-look appliqués: an orbit swirl, flame sleeve, star, 08 and globe patches. Patchwork sleeve panels and distressed rips finish the look.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2776,13 +2860,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Charcoal",
-        "slug": "washed-charcoal",
+        "name": "Washed Red",
+        "slug": "washed-red",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/drift-panel-zip-hoodie-washed-charcoal/front.webp",
-            "alt": "Drift Panel Zip Hoodie Washed Charcoal",
+            "src": "/products/orbit-patchwork-zip-hoodie-washed-red/front.webp",
+            "alt": "Orbit Patchwork Zip Hoodie Washed Red",
             "width": 1200,
             "height": 1200
           }
@@ -2794,13 +2878,13 @@ export const products: Product[] = [
     "featuredRank": 73
   },
   {
-    "id": "script-oversized-ls",
-    "slug": "script-oversized-ls",
-    "name": "Script Oversized Long Sleeve",
+    "id": "camo-script-raglan",
+    "slug": "camo-script-raglan",
+    "name": "Camo Script Raglan",
     "category": "longsleeves",
-    "price": 2399,
+    "price": 2899,
     "currency": "USD",
-    "description": "Washed burgundy oversized long sleeve with a large, flowing black script graphic across the chest. A rich color paired with a clean, bold graphic.",
+    "description": "Oatmeal raglan long sleeve with camo sleeves featuring red script lettering running vertically down each arm. A sporty raglan with a bold sleeve detail.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2819,8 +2903,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/script-oversized-ls/front.webp",
-            "alt": "Script Oversized Ls",
+            "src": "/products/camo-script-raglan/front.webp",
+            "alt": "Camo Script Raglan",
             "width": 1200,
             "height": 1200
           }
@@ -2828,7 +2912,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 74
   },
   {
@@ -2866,17 +2950,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 75
   },
   {
-    "id": "cargo-baggy-jeans",
-    "slug": "cargo-baggy-jeans",
-    "name": "Cargo Baggy Jeans",
+    "id": "patchwork-jeans-light-blue",
+    "slug": "patchwork-jeans-light-blue",
+    "name": "Patchwork Jeans - Light Blue",
     "category": "pants-jeans",
     "price": 2199,
     "currency": "USD",
-    "description": "Dark olive baggy cargo jeans with utility pockets and a relaxed wide-leg fit. A practical everyday cargo with plenty of room.",
+    "description": "Light blue baggy jeans with patchwork detailing and a badge graphic on the back pocket. A relaxed everyday pair with just enough detail.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2895,8 +2979,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/cargo-baggy-jeans/front.webp",
-            "alt": "Cargo Baggy Jeans",
+            "src": "/products/patchwork-jeans-light-blue/front.webp",
+            "alt": "Patchwork Jeans Light Blue",
             "width": 1200,
             "height": 1200
           }
@@ -2904,17 +2988,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 76
   },
   {
-    "id": "akira-winners-club-hoodie",
-    "slug": "akira-winners-club-hoodie",
-    "name": "Akira Winners Club Hoodie",
+    "id": "salvage-patch-zip-hoodie-washed-olive",
+    "slug": "salvage-patch-zip-hoodie-washed-olive",
+    "name": "Salvage Patch Zip Hoodie",
     "category": "hoodies",
-    "price": 2099,
+    "price": 3299,
     "currency": "USD",
-    "description": "Washed olive zip hoodie with a stitched arch-letter appliqué across the chest, rhinestone studs all over and printed detailing on the hood.",
+    "description": "Washed olive zip hoodie built from salvaged patchwork: camo, denim and red panels, a 13 varsity patch and tribal flame stitching. Eyelet details and heavy raw-edge distressing throughout.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2928,13 +3012,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Washed Olive",
+        "slug": "washed-olive",
+        "swatch": "#5d5a3a",
         "images": [
           {
-            "src": "/products/akira-winners-club-hoodie/front.webp",
-            "alt": "Akira Winners Club Hoodie",
+            "src": "/products/salvage-patch-zip-hoodie-washed-olive/front.webp",
+            "alt": "Salvage Patch Zip Hoodie Washed Olive",
             "width": 1200,
             "height": 1200
           }
@@ -2942,17 +3026,17 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-06",
+    "releasedAt": "2026-11-01",
     "featuredRank": 77
   },
   {
-    "id": "pink-camo-thermal-ls",
-    "slug": "pink-camo-thermal-ls",
-    "name": "Pink Camo Thermal Long Sleeve",
+    "id": "script-oversized-ls",
+    "slug": "script-oversized-ls",
+    "name": "Script Oversized Long Sleeve",
     "category": "longsleeves",
-    "price": 2599,
+    "price": 2399,
     "currency": "USD",
-    "description": "All-over camo thermal long sleeve with pink script lettering running vertically along each side seam. A textured layering piece with a softer color twist.",
+    "description": "Washed burgundy oversized long sleeve with a large, flowing black script graphic across the chest. A rich color paired with a clean, bold graphic.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2971,8 +3055,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/pink-camo-thermal-ls/front.webp",
-            "alt": "Pink Camo Thermal Ls",
+            "src": "/products/script-oversized-ls/front.webp",
+            "alt": "Script Oversized Ls",
             "width": 1200,
             "height": 1200
           }
@@ -2980,7 +3064,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 78
   },
   {
@@ -3018,8 +3102,350 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
+    "releasedAt": "2026-12-08",
     "featuredRank": 79
+  },
+  {
+    "id": "floral-pocket-jeans",
+    "slug": "floral-pocket-jeans",
+    "name": "Floral Pocket Jeans",
+    "category": "pants-jeans",
+    "price": 3299,
+    "currency": "USD",
+    "description": "Dark navy baggy jeans with an oversized cherry blossom embroidery panel running down one leg. An eye-catching detail on a classic dark wash.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/floral-pocket-jeans/front.webp",
+            "alt": "Floral Pocket Jeans",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 80
+  },
+  {
+    "id": "fade-core-zip-hoodie-washed-burgundy",
+    "slug": "fade-core-zip-hoodie-washed-burgundy",
+    "name": "Fade Core Zip Hoodie",
+    "category": "hoodies",
+    "price": 3399,
+    "currency": "USD",
+    "description": "Burgundy waffle-knit zip hoodie with a sun-faded spray wash and a small tonal embroidered logo on the chest. Kangaroo pocket, ribbed cuffs and a boxy fit.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Burgundy",
+        "slug": "washed-burgundy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/fade-core-zip-hoodie-washed-burgundy/front.webp",
+            "alt": "Fade Core Zip Hoodie Washed Burgundy",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 81
+  },
+  {
+    "id": "pink-camo-thermal-ls",
+    "slug": "pink-camo-thermal-ls",
+    "name": "Pink Camo Thermal Long Sleeve",
+    "category": "longsleeves",
+    "price": 2599,
+    "currency": "USD",
+    "description": "All-over camo thermal long sleeve with pink script lettering running vertically along each side seam. A textured layering piece with a softer color twist.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/pink-camo-thermal-ls/front.webp",
+            "alt": "Pink Camo Thermal Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 82
+  },
+  {
+    "id": "faded-baggy-jeans",
+    "slug": "faded-baggy-jeans",
+    "name": "Faded Baggy Jeans",
+    "category": "pants-jeans",
+    "price": 2999,
+    "currency": "USD",
+    "description": "Black baggy jeans with a washed-out, faded finish and a relaxed fit throughout. An easy everyday base for louder graphic tops.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/faded-baggy-jeans/front.webp",
+            "alt": "Faded Baggy Jeans",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 83
+  },
+  {
+    "id": "drift-panel-zip-hoodie-washed-charcoal",
+    "slug": "drift-panel-zip-hoodie-washed-charcoal",
+    "name": "Drift Panel Zip Hoodie",
+    "category": "hoodies",
+    "price": 2499,
+    "currency": "USD",
+    "description": "Washed charcoal waffle-knit zip hoodie with sweeping contrast swoosh panels across the body and sleeves. Tonal chest logo, kangaroo pocket and a boxy fit.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Washed Charcoal",
+        "slug": "washed-charcoal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/drift-panel-zip-hoodie-washed-charcoal/front.webp",
+            "alt": "Drift Panel Zip Hoodie Washed Charcoal",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-01",
+    "featuredRank": 84
+  },
+  {
+    "id": "text-oversized-ls",
+    "slug": "text-oversized-ls",
+    "name": "Text Oversized Long Sleeve",
+    "category": "longsleeves",
+    "price": 3299,
+    "currency": "USD",
+    "description": "White oversized long sleeve with a bold, distressed editorial text graphic on the chest. Minimal, typographic and easy to layer.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/text-oversized-ls/front.webp",
+            "alt": "Text Oversized Ls",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 85
+  },
+  {
+    "id": "cargo-baggy-jeans",
+    "slug": "cargo-baggy-jeans",
+    "name": "Cargo Baggy Jeans",
+    "category": "pants-jeans",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Dark olive baggy cargo jeans with utility pockets and a relaxed wide-leg fit. A practical everyday cargo with plenty of room.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/cargo-baggy-jeans/front.webp",
+            "alt": "Cargo Baggy Jeans",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 86
+  },
+  {
+    "id": "akira-winners-club-hoodie",
+    "slug": "akira-winners-club-hoodie",
+    "name": "Akira Winners Club Hoodie",
+    "category": "hoodies",
+    "price": 2099,
+    "currency": "USD",
+    "description": "Washed olive zip hoodie with a stitched arch-letter appliqué across the chest, rhinestone studs all over and printed detailing on the hood.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/akira-winners-club-hoodie/front.webp",
+            "alt": "Akira Winners Club Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-06",
+    "featuredRank": 87
+  },
+  {
+    "id": "distressed-text-ls-white",
+    "slug": "distressed-text-ls-white",
+    "name": "Distressed Text Long Sleeve - White",
+    "category": "longsleeves",
+    "price": 3399,
+    "currency": "USD",
+    "description": "White oversized long sleeve with a layered, distressed typography graphic on the chest. A clean base with a gritty, editorial finish.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "/products/distressed-text-ls-white/front.webp",
+            "alt": "Distressed Text Ls White",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-08",
+    "featuredRank": 88
   },
   {
     "id": "tiger-embroidery-jeans",
@@ -3056,8 +3482,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 80
+    "releasedAt": "2026-12-08",
+    "featuredRank": 89
   },
   {
     "id": "chaotic-athletics-hoodie",
@@ -3095,16 +3521,16 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 81
+    "featuredRank": 90
   },
   {
-    "id": "text-oversized-ls",
-    "slug": "text-oversized-ls",
-    "name": "Text Oversized Long Sleeve",
+    "id": "distressed-collage-ls",
+    "slug": "distressed-collage-ls",
+    "name": "Distressed Collage Long Sleeve",
     "category": "longsleeves",
-    "price": 3299,
+    "price": 2499,
     "currency": "USD",
-    "description": "White oversized long sleeve with a bold, distressed editorial text graphic on the chest. Minimal, typographic and easy to layer.",
+    "description": "Washed black distressed long sleeve with a layered collage graphic and red number details across the chest and sleeves.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3123,8 +3549,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/text-oversized-ls/front.webp",
-            "alt": "Text Oversized Ls",
+            "src": "/products/distressed-collage-ls/front.webp",
+            "alt": "Distressed Collage Ls",
             "width": 1200,
             "height": 1200
           }
@@ -3132,8 +3558,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 82
+    "releasedAt": "2026-12-08",
+    "featuredRank": 91
   },
   {
     "id": "rhinestone-wash-jeans",
@@ -3170,8 +3596,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 83
+    "releasedAt": "2026-12-08",
+    "featuredRank": 92
   },
   {
     "id": "camo-zip-hoodie-pink-hood",
@@ -3209,45 +3635,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 84
-  },
-  {
-    "id": "distressed-text-ls-white",
-    "slug": "distressed-text-ls-white",
-    "name": "Distressed Text Long Sleeve - White",
-    "category": "longsleeves",
-    "price": 3399,
-    "currency": "USD",
-    "description": "White oversized long sleeve with a layered, distressed typography graphic on the chest. A clean base with a gritty, editorial finish.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/distressed-text-ls-white/front.webp",
-            "alt": "Distressed Text Ls White",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 85
+    "featuredRank": 93
   },
   {
     "id": "camo-baggy-jeans",
@@ -3284,8 +3672,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 86
+    "releasedAt": "2026-12-08",
+    "featuredRank": 94
   },
   {
     "id": "cloud-camo-zip-hoodie",
@@ -3427,45 +3815,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-06",
-    "featuredRank": 87
-  },
-  {
-    "id": "distressed-collage-ls",
-    "slug": "distressed-collage-ls",
-    "name": "Distressed Collage Long Sleeve",
-    "category": "longsleeves",
-    "price": 2499,
-    "currency": "USD",
-    "description": "Washed black distressed long sleeve with a layered collage graphic and red number details across the chest and sleeves.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "/products/distressed-collage-ls/front.webp",
-            "alt": "Distressed Collage Ls",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 88
+    "featuredRank": 95
   },
   {
     "id": "slub-repaired-denim-dirty-wash",
@@ -3516,7 +3866,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-23",
-    "featuredRank": 89
+    "featuredRank": 96
   },
   {
     "id": "blank-zipup-camo",
@@ -3566,8 +3916,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 90
+    "releasedAt": "2026-12-08",
+    "featuredRank": 97
   },
   {
     "id": "zc27209-repaired-claw-mark-denim",
@@ -3618,7 +3968,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-20",
-    "featuredRank": 91
+    "featuredRank": 98
   },
   {
     "id": "slub-pullover-noir",
@@ -3668,8 +4018,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 92
+    "releasedAt": "2026-12-08",
+    "featuredRank": 99
   },
   {
     "id": "clawmark-denim-dark-wash",
@@ -3720,7 +4070,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-06-22",
-    "featuredRank": 93
+    "featuredRank": 100
   },
   {
     "id": "knight-zipup-coal",
@@ -3770,8 +4120,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 94
+    "releasedAt": "2026-12-08",
+    "featuredRank": 101
   },
   {
     "id": "clawmark-denim-repaired-light-wash",
@@ -3822,7 +4172,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-06-22",
-    "featuredRank": 95
+    "featuredRank": 102
   },
   {
     "id": "fang-pullover-coal",
@@ -3872,8 +4222,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 96
+    "releasedAt": "2026-12-08",
+    "featuredRank": 103
   },
   {
     "id": "handmedown-denim-coal",
@@ -3924,7 +4274,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-20",
-    "featuredRank": 97
+    "featuredRank": 104
   },
   {
     "id": "rivet-pullover-coal",
@@ -3974,8 +4324,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 98
+    "releasedAt": "2026-12-08",
+    "featuredRank": 105
   },
   {
     "id": "zc28687-seamed-denim-dirty-blue",
@@ -4026,7 +4376,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-20",
-    "featuredRank": 99
+    "featuredRank": 106
   },
   {
     "id": "ruin-zipup-coal",
@@ -4076,8 +4426,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 100
+    "releasedAt": "2026-12-08",
+    "featuredRank": 107
   },
   {
     "id": "zc27481-handmedown-denim-dark-blue",
@@ -4128,7 +4478,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-20",
-    "featuredRank": 101
+    "featuredRank": 108
   },
   {
     "id": "lthdi-a",
@@ -4178,8 +4528,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 102
+    "releasedAt": "2026-12-08",
+    "featuredRank": 109
   },
   {
     "id": "handmedown-denim-dirty-wash-copy",
@@ -4230,7 +4580,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-10-21",
-    "featuredRank": 103
+    "featuredRank": 110
   },
   {
     "id": "athletic-zipup-coal",
@@ -4280,8 +4630,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 104
+    "releasedAt": "2026-12-08",
+    "featuredRank": 111
   },
   {
     "id": "handmedown-denim-dirty-wash",
@@ -4332,7 +4682,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-06-22",
-    "featuredRank": 105
+    "featuredRank": 112
   },
   {
     "id": "slub-zipup-bone",
@@ -4382,8 +4732,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 106
+    "releasedAt": "2026-12-08",
+    "featuredRank": 113
   },
   {
     "id": "japanese-selvedge-slub-denim-coal",
@@ -4422,7 +4772,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 107
+    "featuredRank": 114
   },
   {
     "id": "slub-zipup-noir",
@@ -4472,8 +4822,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 108
+    "releasedAt": "2026-12-08",
+    "featuredRank": 115
   },
   {
     "id": "clawmark-denim-coal",
@@ -4524,7 +4874,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-06-22",
-    "featuredRank": 109
+    "featuredRank": 116
   },
   {
     "id": "blank-pullover-camo",
@@ -4573,8 +4923,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 110
+    "releasedAt": "2026-12-08",
+    "featuredRank": 117
   },
   {
     "id": "slub-repaired-denim-light-wash",
@@ -4625,7 +4975,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-23",
-    "featuredRank": 111
+    "featuredRank": 118
   },
   {
     "id": "grave-digging-knit-hoodie-noir",
@@ -4675,8 +5025,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 112
+    "releasedAt": "2026-12-08",
+    "featuredRank": 119
   },
   {
     "id": "japanese-selvedge-slub-denim-jet-black",
@@ -4727,7 +5077,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 113
+    "featuredRank": 120
   },
   {
     "id": "blank-zipup-flint",
@@ -4777,8 +5127,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 114
+    "releasedAt": "2026-12-08",
+    "featuredRank": 121
   },
   {
     "id": "japanese-selvedge-slub-denim-indigo",
@@ -4829,7 +5179,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 115
+    "featuredRank": 122
   },
   {
     "id": "blank-zipup-heather",
@@ -4879,8 +5229,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 116
+    "releasedAt": "2026-12-08",
+    "featuredRank": 123
   },
   {
     "id": "j-shaped-selvedge-denim-zc27210",
@@ -4931,7 +5281,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-19",
-    "featuredRank": 117
+    "featuredRank": 124
   },
   {
     "id": "blank-zipup-matcha",
@@ -4981,8 +5331,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 118
+    "releasedAt": "2026-12-08",
+    "featuredRank": 125
   },
   {
     "id": "flared-bootcut-coated-denim-waxed-noir",
@@ -5033,7 +5383,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 119
+    "featuredRank": 126
   },
   {
     "id": "ruin-zipup-ash",
@@ -5083,8 +5433,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 120
+    "releasedAt": "2026-12-08",
+    "featuredRank": 127
   },
   {
     "id": "repaired-denim-dark-wash",
@@ -5135,7 +5485,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-23",
-    "featuredRank": 121
+    "featuredRank": 128
   },
   {
     "id": "ruin-zipup-dusk",
@@ -5185,8 +5535,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 122
+    "releasedAt": "2026-12-08",
+    "featuredRank": 129
   },
   {
     "id": "flared-bootcut-coated-denim-waxed-blue",
@@ -5237,7 +5587,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 123
+    "featuredRank": 130
   },
   {
     "id": "slub-pullover-bone",
@@ -5287,8 +5637,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 124
+    "releasedAt": "2026-12-08",
+    "featuredRank": 131
   },
   {
     "id": "japanese-selvedge-slub-double-knees-jet-black",
@@ -5339,7 +5689,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 125
+    "featuredRank": 132
   },
   {
     "id": "blank-zipup-bone",
@@ -5389,8 +5739,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 126
+    "releasedAt": "2026-12-08",
+    "featuredRank": 133
   },
   {
     "id": "japanese-selvedge-slub-double-knees-indigo",
@@ -5441,7 +5791,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-05-06",
-    "featuredRank": 127
+    "featuredRank": 134
   },
   {
     "id": "sport-track-hoodie-blk-blk",
@@ -5491,8 +5841,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 128
+    "releasedAt": "2026-12-08",
+    "featuredRank": 135
   },
   {
     "id": "slim-bootcut-coated-denim-waxed-noir",
@@ -5543,7 +5893,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 129
+    "featuredRank": 136
   },
   {
     "id": "poem-pullover-coal",
@@ -5593,8 +5943,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 130
+    "releasedAt": "2026-12-08",
+    "featuredRank": 137
   },
   {
     "id": "japanese-selvedge-slim-bootcut-denim-noir",
@@ -5645,7 +5995,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 131
+    "featuredRank": 138
   },
   {
     "id": "poem-zipup-coal",
@@ -5695,8 +6045,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 132
+    "releasedAt": "2026-12-08",
+    "featuredRank": 139
   },
   {
     "id": "japanese-selvedge-slub-double-knees-coal",
@@ -5747,7 +6097,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-03-31",
-    "featuredRank": 133
+    "featuredRank": 140
   },
   {
     "id": "bunny-zipup-coal",
@@ -5797,8 +6147,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 134
+    "releasedAt": "2026-12-08",
+    "featuredRank": 141
   },
   {
     "id": "slim-bootcut-coated-denim-waxed-blue",
@@ -5849,7 +6199,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-09-07",
-    "featuredRank": 135
+    "featuredRank": 142
   },
   {
     "id": "bunny-pullover-coal",
@@ -5899,8 +6249,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 136
+    "releasedAt": "2026-12-08",
+    "featuredRank": 143
   },
   {
     "id": "straight-legged-dark-blue-denim-zc26939",
@@ -5951,7 +6301,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-21",
-    "featuredRank": 137
+    "featuredRank": 144
   },
   {
     "id": "knight-pullover-coal",
@@ -6001,8 +6351,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 138
+    "releasedAt": "2026-12-08",
+    "featuredRank": 145
   },
   {
     "id": "straight-legged-light-blue-denim-zc27899",
@@ -6053,7 +6403,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-19",
-    "featuredRank": 139
+    "featuredRank": 146
   },
   {
     "id": "athletic-zipup-coal-ash",
@@ -6103,8 +6453,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 140
+    "releasedAt": "2026-12-08",
+    "featuredRank": 147
   },
   {
     "id": "ditch-cargos-navy",
@@ -6142,8 +6492,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 141
+    "releasedAt": "2026-12-08",
+    "featuredRank": 148
   },
   {
     "id": "fossil-pullover-coal",
@@ -6192,8 +6542,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 142
+    "releasedAt": "2026-12-08",
+    "featuredRank": 149
   },
   {
     "id": "ditch-cargos-coal",
@@ -6237,8 +6587,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 143
+    "releasedAt": "2026-12-08",
+    "featuredRank": 150
   },
   {
     "id": "athletic-zipup-crimson-1",
@@ -6288,8 +6638,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 144
+    "releasedAt": "2026-12-08",
+    "featuredRank": 151
   },
   {
     "id": "basic-denim-blue",
@@ -6333,8 +6683,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 145
+    "releasedAt": "2026-12-08",
+    "featuredRank": 152
   },
   {
     "id": "racehorse-zipup-coal-1",
@@ -6383,8 +6733,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 146
+    "releasedAt": "2026-12-08",
+    "featuredRank": 153
   },
   {
     "id": "basic-denim-noir",
@@ -6428,8 +6778,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 147
+    "releasedAt": "2026-12-08",
+    "featuredRank": 154
   },
   {
     "id": "athletic-zipup-ash",
@@ -6473,8 +6823,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 148
+    "releasedAt": "2026-12-08",
+    "featuredRank": 155
   },
   {
     "id": "barbed-wire-denim-coal-1",
@@ -6518,8 +6868,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 149
+    "releasedAt": "2026-12-08",
+    "featuredRank": 156
   },
   {
     "id": "athletic-zipup-flint",
@@ -6569,8 +6919,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 150
+    "releasedAt": "2026-12-08",
+    "featuredRank": 157
   },
   {
     "id": "basic-denim-stone",
@@ -6614,8 +6964,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 151
+    "releasedAt": "2026-12-08",
+    "featuredRank": 158
   },
   {
     "id": "athletic-zipup-navy",
@@ -6659,8 +7009,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 152
+    "releasedAt": "2026-12-08",
+    "featuredRank": 159
   },
   {
     "id": "basic-denim-coffee",
@@ -6704,8 +7054,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 153
+    "releasedAt": "2026-12-08",
+    "featuredRank": 160
   },
   {
     "id": "athletic-barbed-zipup-ash",
@@ -6755,8 +7105,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 154
+    "releasedAt": "2026-12-08",
+    "featuredRank": 161
   },
   {
     "id": "basic-denim-pine",
@@ -6800,8 +7150,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 155
+    "releasedAt": "2026-12-08",
+    "featuredRank": 162
   },
   {
     "id": "athletic-barbed-zipup-coal",
@@ -6851,8 +7201,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 156
+    "releasedAt": "2026-12-08",
+    "featuredRank": 163
   },
   {
     "id": "basic-denim-mustard",
@@ -6896,8 +7246,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 157
+    "releasedAt": "2026-12-08",
+    "featuredRank": 164
   },
   {
     "id": "athletic-barbed-zipup-crimson",
@@ -6947,8 +7297,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 158
+    "releasedAt": "2026-12-08",
+    "featuredRank": 165
   },
   {
     "id": "baggy-denim-blue",
@@ -6997,8 +7347,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 159
+    "releasedAt": "2026-12-08",
+    "featuredRank": 166
   },
   {
     "id": "athletic-barbed-zipup-heather",
@@ -7048,8 +7398,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 160
+    "releasedAt": "2026-12-08",
+    "featuredRank": 167
   },
   {
     "id": "baggy-denim-noir",
@@ -7098,8 +7448,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 161
+    "releasedAt": "2026-12-08",
+    "featuredRank": 168
   },
   {
     "id": "athletic-barbed-zipup-pine",
@@ -7149,8 +7499,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 162
+    "releasedAt": "2026-12-08",
+    "featuredRank": 169
   },
   {
     "id": "cheetah-torn-denim-coal",
@@ -7200,8 +7550,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 163
+    "releasedAt": "2026-12-08",
+    "featuredRank": 170
   },
   {
     "id": "fossil-zipup-coal",
@@ -7250,8 +7600,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 164
+    "releasedAt": "2026-12-08",
+    "featuredRank": 171
   },
   {
     "id": "baggy-denim-muddy",
@@ -7301,7 +7651,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2024-11-22",
-    "featuredRank": 165
+    "featuredRank": 172
   },
   {
     "id": "athletic-zipup-sand-1",
@@ -7351,8 +7701,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 166
+    "releasedAt": "2026-12-08",
+    "featuredRank": 173
   },
   {
     "id": "daily-denim-noir",
@@ -7402,7 +7752,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-11-09",
-    "featuredRank": 167
+    "featuredRank": 174
   },
   {
     "id": "racehorse-pullover-coal",
@@ -7452,8 +7802,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 168
+    "releasedAt": "2026-12-08",
+    "featuredRank": 175
   },
   {
     "id": "clawmark-denim-bone",
@@ -7504,7 +7854,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-13",
-    "featuredRank": 169
+    "featuredRank": 176
   },
   {
     "id": "pony-pullover-coal",
@@ -7554,8 +7904,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 170
+    "releasedAt": "2026-12-08",
+    "featuredRank": 177
   },
   {
     "id": "clawmark-denim-light-wash",
@@ -7606,7 +7956,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-13",
-    "featuredRank": 171
+    "featuredRank": 178
   },
   {
     "id": "athletic-barbed-pullover-coal",
@@ -7656,8 +8006,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 172
+    "releasedAt": "2026-12-08",
+    "featuredRank": 179
   },
   {
     "id": "handmedown-denim-patched-dirty-wash",
@@ -7708,7 +8058,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-13",
-    "featuredRank": 173
+    "featuredRank": 180
   },
   {
     "id": "pony-zipup-coal",
@@ -7758,8 +8108,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 174
+    "releasedAt": "2026-12-08",
+    "featuredRank": 181
   },
   {
     "id": "horseshoe-zipup-coal",
@@ -7808,8 +8158,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 175
+    "releasedAt": "2026-12-08",
+    "featuredRank": 182
   },
   {
     "id": "athletic-barbed-pullover-ash",
@@ -7859,8 +8209,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 176
+    "releasedAt": "2026-12-08",
+    "featuredRank": 183
   },
   {
     "id": "athletic-barbed-pullover-heather-grey",
@@ -7910,8 +8260,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 177
+    "releasedAt": "2026-12-08",
+    "featuredRank": 184
   },
   {
     "id": "athletic-barbed-pullover-crimson",
@@ -7961,8 +8311,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 178
+    "releasedAt": "2026-12-08",
+    "featuredRank": 185
   },
   {
     "id": "athletic-zipup-thermal",
@@ -8012,8 +8362,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 179
+    "releasedAt": "2026-12-08",
+    "featuredRank": 186
   },
   {
     "id": "pumpkin-patch-pullover-coal-orange",
@@ -8062,8 +8412,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 180
+    "releasedAt": "2026-12-08",
+    "featuredRank": 187
   },
   {
     "id": "blank-zipup-coal",
@@ -8113,8 +8463,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 181
+    "releasedAt": "2026-12-08",
+    "featuredRank": 188
   },
   {
     "id": "cheetah-zipup-safari",
@@ -8164,8 +8514,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 182
+    "releasedAt": "2026-12-08",
+    "featuredRank": 189
   },
   {
     "id": "cheetah-zipup-coal",
@@ -8215,8 +8565,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 183
+    "releasedAt": "2026-12-08",
+    "featuredRank": 190
   },
   {
     "id": "blank-zipup-sand",
@@ -8266,8 +8616,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 184
+    "releasedAt": "2026-12-08",
+    "featuredRank": 191
   },
   {
     "id": "blank-zipup-baby-pink",
@@ -8317,8 +8667,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 185
+    "releasedAt": "2026-12-08",
+    "featuredRank": 192
   },
   {
     "id": "blank-zipup-navy",
@@ -8368,8 +8718,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 186
+    "releasedAt": "2026-12-08",
+    "featuredRank": 193
   },
   {
     "id": "blank-zipup-mocha",
@@ -8419,8 +8769,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 187
+    "releasedAt": "2026-12-08",
+    "featuredRank": 194
   },
   {
     "id": "blank-zipup-crimson",
@@ -8470,8 +8820,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 188
+    "releasedAt": "2026-12-08",
+    "featuredRank": 195
   },
   {
     "id": "blank-zipup-ash",
@@ -8521,8 +8871,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 189
+    "releasedAt": "2026-12-08",
+    "featuredRank": 196
   },
   {
     "id": "ribbed-knit-pullover-coal",
@@ -8565,8 +8915,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 190
+    "releasedAt": "2026-12-08",
+    "featuredRank": 197
   },
   {
     "id": "leftbehind-college-pullover-ash",
@@ -8610,8 +8960,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 191
+    "releasedAt": "2026-12-08",
+    "featuredRank": 198
   },
   {
     "id": "leftbehind-college-pullover-navy",
@@ -8661,8 +9011,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 192
+    "releasedAt": "2026-12-08",
+    "featuredRank": 199
   },
   {
     "id": "leftbehind-college-pullover-coal",
@@ -8706,8 +9056,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 193
+    "releasedAt": "2026-12-08",
+    "featuredRank": 200
   },
   {
     "id": "pumpkin-patch-pullover-orange-white",
@@ -8756,8 +9106,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 194
+    "releasedAt": "2026-12-08",
+    "featuredRank": 201
   },
   {
     "id": "pumpkin-patch-pullover-coal-coal",
@@ -8806,8 +9156,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 195
+    "releasedAt": "2026-12-08",
+    "featuredRank": 202
   },
   {
     "id": "missing-bat-pullover-ash",
@@ -8851,8 +9201,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 196
+    "releasedAt": "2026-12-08",
+    "featuredRank": 203
   },
   {
     "id": "missing-bat-pullover-coal",
@@ -8896,8 +9246,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 197
+    "releasedAt": "2026-12-08",
+    "featuredRank": 204
   },
   {
     "id": "missing-bat-pullover-crimson",
@@ -8941,8 +9291,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 198
+    "releasedAt": "2026-12-08",
+    "featuredRank": 205
   },
   {
     "id": "track-hoodie-crimson",
@@ -8991,8 +9341,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 199
+    "releasedAt": "2026-12-08",
+    "featuredRank": 206
   },
   {
     "id": "track-hoodie-mocha",
@@ -9041,8 +9391,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 200
+    "releasedAt": "2026-12-08",
+    "featuredRank": 207
   },
   {
     "id": "track-hoodie-sand",
@@ -9091,8 +9441,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 201
+    "releasedAt": "2026-12-08",
+    "featuredRank": 208
   },
   {
     "id": "track-hoodie-grape",
@@ -9141,8 +9491,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 202
+    "releasedAt": "2026-12-08",
+    "featuredRank": 209
   },
   {
     "id": "track-hoodie-coal",
@@ -9191,8 +9541,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 203
+    "releasedAt": "2026-12-08",
+    "featuredRank": 210
   },
   {
     "id": "embroidered-vine-pullover-coal",
@@ -9236,8 +9586,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 204
+    "releasedAt": "2026-12-08",
+    "featuredRank": 211
   },
   {
     "id": "embroidered-vine-zipup-coal",
@@ -9280,8 +9630,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 205
+    "releasedAt": "2026-12-08",
+    "featuredRank": 212
   },
   {
     "id": "blank-pullover-pink-1",
@@ -9324,8 +9674,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 206
+    "releasedAt": "2026-12-08",
+    "featuredRank": 213
   },
   {
     "id": "blank-pullover-pink",
@@ -9368,8 +9718,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 207
+    "releasedAt": "2026-12-08",
+    "featuredRank": 214
   },
   {
     "id": "copy-of-blank-pullover-mocha",
@@ -9412,8 +9762,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 208
+    "releasedAt": "2026-12-08",
+    "featuredRank": 215
   },
   {
     "id": "blank-pullover-purple",
@@ -9462,8 +9812,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 209
+    "releasedAt": "2026-12-08",
+    "featuredRank": 216
   },
   {
     "id": "blank-pullover-ash",
@@ -9512,8 +9862,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 210
+    "releasedAt": "2026-12-08",
+    "featuredRank": 217
   },
   {
     "id": "blank-pullover-coal-1",
@@ -9556,8 +9906,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 211
+    "releasedAt": "2026-12-08",
+    "featuredRank": 218
   },
   {
     "id": "blank-pullover-coal",
@@ -9600,8 +9950,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 212
+    "releasedAt": "2026-12-08",
+    "featuredRank": 219
   },
   {
     "id": "blank-pullover-sand",
@@ -9644,8 +9994,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 213
+    "releasedAt": "2026-12-08",
+    "featuredRank": 220
   },
   {
     "id": "missing-patch-pullover-flint",
@@ -9695,8 +10045,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 214
+    "releasedAt": "2026-12-08",
+    "featuredRank": 221
   },
   {
     "id": "missing-patch-pullover-ash",
@@ -9746,8 +10096,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 215
+    "releasedAt": "2026-12-08",
+    "featuredRank": 222
   },
   {
     "id": "missing-patch-pullover-purple",
@@ -9797,8 +10147,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 216
+    "releasedAt": "2026-12-08",
+    "featuredRank": 223
   },
   {
     "id": "missing-patch-pullover-crimson",
@@ -9848,8 +10198,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 217
+    "releasedAt": "2026-12-08",
+    "featuredRank": 224
   },
   {
     "id": "missing-patch-pullover-coal",
@@ -9899,8 +10249,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 218
+    "releasedAt": "2026-12-08",
+    "featuredRank": 225
   },
   {
     "id": "masked-hoodie-baby-pink",
@@ -9950,8 +10300,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 219
+    "releasedAt": "2026-12-08",
+    "featuredRank": 226
   },
   {
     "id": "knitted-pullover-coal",
@@ -10001,8 +10351,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 220
+    "releasedAt": "2026-12-08",
+    "featuredRank": 227
   },
   {
     "id": "masked-hoodie-navy",
@@ -10052,8 +10402,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 221
+    "releasedAt": "2026-12-08",
+    "featuredRank": 228
   },
   {
     "id": "masked-hoodie-crimson-1",
@@ -10103,8 +10453,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 222
+    "releasedAt": "2026-12-08",
+    "featuredRank": 229
   },
   {
     "id": "masked-hoodie-mocha",
@@ -10154,8 +10504,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 223
+    "releasedAt": "2026-12-08",
+    "featuredRank": 230
   },
   {
     "id": "masked-hoodie-ash-1",
@@ -10205,8 +10555,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 224
+    "releasedAt": "2026-12-08",
+    "featuredRank": 231
   },
   {
     "id": "masked-hoodie-coal",
@@ -10256,8 +10606,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 225
+    "releasedAt": "2026-12-08",
+    "featuredRank": 232
   },
   {
     "id": "masked-hoodie-creme",
@@ -10301,8 +10651,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 226
+    "releasedAt": "2026-12-08",
+    "featuredRank": 233
   },
   {
     "id": "masked-hoodie-pine-1",
@@ -10352,8 +10702,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 227
+    "releasedAt": "2026-12-08",
+    "featuredRank": 234
   },
   {
     "id": "masked-hoodie-sand",
@@ -10403,8 +10753,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 228
+    "releasedAt": "2026-12-08",
+    "featuredRank": 235
   },
   {
     "id": "womens-cropped-zip-coal",
@@ -10454,8 +10804,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 229
+    "releasedAt": "2026-12-08",
+    "featuredRank": 236
   },
   {
     "id": "womens-cropped-zip-baby-pink",
@@ -10505,8 +10855,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 230
+    "releasedAt": "2026-12-08",
+    "featuredRank": 237
   },
   {
     "id": "womens-cropped-zip-ash",
@@ -10550,8 +10900,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 231
+    "releasedAt": "2026-12-08",
+    "featuredRank": 238
   },
   {
     "id": "womens-cropped-zip-crimson",
@@ -10595,8 +10945,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 232
+    "releasedAt": "2026-12-08",
+    "featuredRank": 239
   },
   {
     "id": "womens-cropped-zip-flint",
@@ -10646,8 +10996,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 233
+    "releasedAt": "2026-12-08",
+    "featuredRank": 240
   },
   {
     "id": "womens-cropped-zip-heather",
@@ -10697,8 +11047,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 234
+    "releasedAt": "2026-12-08",
+    "featuredRank": 241
   },
   {
     "id": "womens-cropped-zip-navy",
@@ -10748,8 +11098,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 235
+    "releasedAt": "2026-12-08",
+    "featuredRank": 242
   },
   {
     "id": "athletic-barbed-pullover-pine",
@@ -10793,8 +11143,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 236
+    "releasedAt": "2026-12-08",
+    "featuredRank": 243
   },
   {
     "id": "biker-hoodie-ash",
@@ -10843,8 +11193,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 237
+    "releasedAt": "2026-12-08",
+    "featuredRank": 244
   },
   {
     "id": "biker-hoodie-coal",
@@ -10893,8 +11243,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 238
+    "releasedAt": "2026-12-08",
+    "featuredRank": 245
   },
   {
     "id": "biker-hoodie-crimson",
@@ -10943,8 +11293,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 239
+    "releasedAt": "2026-12-08",
+    "featuredRank": 246
   },
   {
     "id": "biker-hoodie-flint",
@@ -10993,8 +11343,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 240
+    "releasedAt": "2026-12-08",
+    "featuredRank": 247
   },
   {
     "id": "biker-hoodie-heather-grey",
@@ -11043,8 +11393,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 241
+    "releasedAt": "2026-12-08",
+    "featuredRank": 248
   },
   {
     "id": "biker-hoodie-mocha",
@@ -11093,8 +11443,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 242
+    "releasedAt": "2026-12-08",
+    "featuredRank": 249
   },
   {
     "id": "biker-hoodie-sand",
@@ -11143,8 +11493,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 243
+    "releasedAt": "2026-12-08",
+    "featuredRank": 250
   },
   {
     "id": "summit-zipup-coal",
@@ -11193,8 +11543,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 244
+    "releasedAt": "2026-12-08",
+    "featuredRank": 251
   },
   {
     "id": "summit-zipup-coal-thermal",
@@ -11243,8 +11593,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 245
+    "releasedAt": "2026-12-08",
+    "featuredRank": 252
   },
   {
     "id": "summit-zipup-ash",
@@ -11294,8 +11644,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 246
+    "releasedAt": "2026-12-08",
+    "featuredRank": 253
   },
   {
     "id": "summit-zipup-bleu",
@@ -11345,8 +11695,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 247
+    "releasedAt": "2026-12-08",
+    "featuredRank": 254
   },
   {
     "id": "summit-zipup-crimson",
@@ -11396,8 +11746,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 248
+    "releasedAt": "2026-12-08",
+    "featuredRank": 255
   },
   {
     "id": "summit-zipup-flint",
@@ -11446,8 +11796,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 249
+    "releasedAt": "2026-12-08",
+    "featuredRank": 256
   },
   {
     "id": "summit-zipup-heather-grey",
@@ -11496,8 +11846,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 250
+    "releasedAt": "2026-12-08",
+    "featuredRank": 257
   },
   {
     "id": "summit-zipup-pine",
@@ -11547,8 +11897,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 251
+    "releasedAt": "2026-12-08",
+    "featuredRank": 258
   },
   {
     "id": "summit-zipup-white",
@@ -11597,8 +11947,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 252
+    "releasedAt": "2026-12-08",
+    "featuredRank": 259
   },
   {
     "id": "summit-masked-hoodie-ash",
@@ -11647,8 +11997,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 253
+    "releasedAt": "2026-12-08",
+    "featuredRank": 260
   },
   {
     "id": "summit-masked-hoodie-bleu",
@@ -11697,8 +12047,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 254
+    "releasedAt": "2026-12-08",
+    "featuredRank": 261
   },
   {
     "id": "summit-masked-hoodie-coal",
@@ -11747,8 +12097,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 255
+    "releasedAt": "2026-12-08",
+    "featuredRank": 262
   },
   {
     "id": "summit-masked-hoodie-coal-thermal",
@@ -11797,8 +12147,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 256
+    "releasedAt": "2026-12-08",
+    "featuredRank": 263
   },
   {
     "id": "summit-masked-hoodie-crimson",
@@ -11847,8 +12197,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 257
+    "releasedAt": "2026-12-08",
+    "featuredRank": 264
   },
   {
     "id": "summit-masked-hoodie-flint",
@@ -11897,8 +12247,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 258
+    "releasedAt": "2026-12-08",
+    "featuredRank": 265
   },
   {
     "id": "summit-masked-hoodie-heather-grey",
@@ -11947,8 +12297,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 259
+    "releasedAt": "2026-12-08",
+    "featuredRank": 266
   },
   {
     "id": "summit-masked-hoodie-pine",
@@ -11997,8 +12347,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 260
+    "releasedAt": "2026-12-08",
+    "featuredRank": 267
   },
   {
     "id": "summit-masked-hoodie-white",
@@ -12047,8 +12397,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 261
+    "releasedAt": "2026-12-08",
+    "featuredRank": 268
   },
   {
     "id": "mended-zipup-coal",
@@ -12097,8 +12447,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 262
+    "releasedAt": "2026-12-08",
+    "featuredRank": 269
   },
   {
     "id": "untitled-aug9_16-38",
@@ -12147,8 +12497,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 263
+    "releasedAt": "2026-12-08",
+    "featuredRank": 270
   },
   {
     "id": "masked-hoodie-noir",
@@ -12198,8 +12548,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 264
+    "releasedAt": "2026-12-08",
+    "featuredRank": 271
   },
   {
     "id": "nightmare-pullover-coal",
@@ -12248,8 +12598,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 265
+    "releasedAt": "2026-12-08",
+    "featuredRank": 272
   },
   {
     "id": "faces-pullover-coal",
@@ -12298,8 +12648,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 266
+    "releasedAt": "2026-12-08",
+    "featuredRank": 273
   },
   {
     "id": "resort-zipup-navy",
@@ -12349,8 +12699,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 267
+    "releasedAt": "2026-12-08",
+    "featuredRank": 274
   },
   {
     "id": "resort-zipup-heather",
@@ -12400,8 +12750,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 268
+    "releasedAt": "2026-12-08",
+    "featuredRank": 275
   },
   {
     "id": "double-layered-blank-zipup-camo",
@@ -12451,8 +12801,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 269
+    "releasedAt": "2026-12-08",
+    "featuredRank": 276
   },
   {
     "id": "snow-tribal-zipup-white",
@@ -12501,8 +12851,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 270
+    "releasedAt": "2026-12-08",
+    "featuredRank": 277
   },
   {
     "id": "sport-track-hoodie-blk-ash",
@@ -12552,8 +12902,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 271
+    "releasedAt": "2026-12-08",
+    "featuredRank": 278
   },
   {
     "id": "sport-track-hoodie-wht-flint",
@@ -12603,8 +12953,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 272
+    "releasedAt": "2026-12-08",
+    "featuredRank": 279
   },
   {
     "id": "masked-hoodie-matcha",
@@ -12654,8 +13004,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 273
+    "releasedAt": "2026-12-08",
+    "featuredRank": 280
   },
   {
     "id": "masked-hoodie-pine",
@@ -12705,8 +13055,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 274
+    "releasedAt": "2026-12-08",
+    "featuredRank": 281
   },
   {
     "id": "ruin-zipup-blue",
@@ -12756,8 +13106,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 275
+    "releasedAt": "2026-12-08",
+    "featuredRank": 282
   },
   {
     "id": "ruin-zipup-sand",
@@ -12807,8 +13157,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 276
+    "releasedAt": "2026-12-08",
+    "featuredRank": 283
   },
   {
     "id": "ruin-zipup-dawn",
@@ -12858,8 +13208,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 277
+    "releasedAt": "2026-12-08",
+    "featuredRank": 284
   },
   {
     "id": "ruin-zipup-cement",
@@ -12909,8 +13259,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 278
+    "releasedAt": "2026-12-08",
+    "featuredRank": 285
   },
   {
     "id": "ruin-pullover-ash",
@@ -12960,8 +13310,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 279
+    "releasedAt": "2026-12-08",
+    "featuredRank": 286
   },
   {
     "id": "masked-hoodie-heather",
@@ -13011,8 +13361,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 280
+    "releasedAt": "2026-12-08",
+    "featuredRank": 287
   },
   {
     "id": "double-layered-canvas-hoodie-noir",
@@ -13062,8 +13412,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 281
+    "releasedAt": "2026-12-08",
+    "featuredRank": 288
   },
   {
     "id": "ruin-masked-hoodie-coal",
@@ -13113,8 +13463,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 282
+    "releasedAt": "2026-12-08",
+    "featuredRank": 289
   },
   {
     "id": "ruin-masked-hoodie-heather",
@@ -13164,8 +13514,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 283
+    "releasedAt": "2026-12-08",
+    "featuredRank": 290
   },
   {
     "id": "masked-hoodie-camo",
@@ -13215,8 +13565,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 284
+    "releasedAt": "2026-12-08",
+    "featuredRank": 291
   },
   {
     "id": "coated-zipup-waxed-noir",
@@ -13266,8 +13616,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 285
+    "releasedAt": "2026-12-08",
+    "featuredRank": 292
   },
   {
     "id": "reverse-coated-zipup-waxed-noir",
@@ -13317,8 +13667,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 286
+    "releasedAt": "2026-12-08",
+    "featuredRank": 293
   },
   {
     "id": "cross-zipup-coal",
@@ -13368,8 +13718,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 287
+    "releasedAt": "2026-12-08",
+    "featuredRank": 294
   },
   {
     "id": "warden-pullover-cement",
@@ -13418,8 +13768,8 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 288
+    "releasedAt": "2026-12-08",
+    "featuredRank": 295
   },
   {
     "id": "warden-pullover-coal",
@@ -13468,7 +13818,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-30",
-    "featuredRank": 289
+    "releasedAt": "2026-12-08",
+    "featuredRank": 296
   }
 ];

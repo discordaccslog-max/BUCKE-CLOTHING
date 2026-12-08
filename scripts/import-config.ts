@@ -20,11 +20,14 @@ export const TYPE_TO_CATEGORY: Record<string, CategorySlug> = {
   Sweatshirt: "hoodies",
   Jacket: "hoodies",
   Pants: "pants-jeans",
+  Shorts: "pants-jeans",
 };
 
 /** Types intentionally left out of the store (decided 2026-11-02). */
 export const EXCLUDED_TYPES: Record<string, string> = {
-  Shorts: "Shorts are not stocked on the Bucke site",
+  // Shorts were excluded until 2026-12-07; the Stocka Unit import added long
+  // 3/4-length shorts, which are mapped to pants-jeans in TYPE_TO_CATEGORY
+  // (Bucke still has no dedicated shorts category).
   Set: "Multi-piece sets are not stocked on the Bucke site",
 };
 
@@ -202,7 +205,7 @@ export const IMAGE_OVERRIDES: Record<string, { src: string; alt?: string }[]> = 
  * Words removed from titles, descriptions and URL slugs (whole words, any
  * case). Products whose photos show these words are excluded above.
  */
-export const BRAND_WORDS_TO_STRIP = ["noirix"];
+export const BRAND_WORDS_TO_STRIP = ["noirix", "stocka"];
 
 /**
  * Sizes offered on every product, replacing whatever the CSV lists

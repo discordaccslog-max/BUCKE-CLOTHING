@@ -28,6 +28,13 @@ const nextConfig: NextConfig = {
         hostname: "cdn.shopify.com",
         pathname: "/s/files/1/0604/4536/0290/files/**",
       },
+      // Stocka Unit (stockaunit.com CDN), for the 6 products imported from
+      // data/0-stocka.csv.
+      {
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        pathname: "/s/files/1/0952/8662/4585/files/**",
+      },
     ],
   },
   turbopack: {
