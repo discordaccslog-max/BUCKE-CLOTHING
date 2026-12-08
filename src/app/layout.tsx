@@ -29,7 +29,7 @@ const geist = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name}: Premium Streetwear`,
+    default: `${site.name}: Affordable Streetwear, Designed with Precision`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
