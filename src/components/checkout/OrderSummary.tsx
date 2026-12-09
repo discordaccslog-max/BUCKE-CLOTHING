@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useCart } from "@/components/cart/CartProvider";
 import { BoxIcon, LockIcon, ReturnIcon } from "@/components/ui/icons";
 import { checkoutReassurance } from "@/data/storefront";
-import { cn, formatPrice, isShopifyCdn} from "@/lib/format";
+import { cn, formatPrice, servesUnoptimized} from "@/lib/format";
 import { UNNAMED_COLOR } from "@/types/product";
 import { TextField } from "./fields";
 
@@ -32,7 +32,7 @@ export function OrderSummary({ shipping }: { shipping: number }) {
               <div className="relative shrink-0">
                 <div className="relative size-16 overflow-hidden rounded-md border border-grey-200 bg-white">
                   <Image src={line.image.src}
- unoptimized={isShopifyCdn(line.image.src)} alt="" fill sizes="64px" className="object-contain p-1" />
+ unoptimized={servesUnoptimized(line.image.src)} alt="" fill sizes="64px" className="object-contain p-1" />
                 </div>
                 <span
                   className="absolute -top-2 -right-2 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-grey-700 px-1.5 text-xs font-semibold text-white tabular-nums"

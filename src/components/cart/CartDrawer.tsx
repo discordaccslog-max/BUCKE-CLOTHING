@@ -12,7 +12,7 @@ import { QuantityStepper } from "@/components/ui/QuantityStepper";
 import { Sheet } from "@/components/ui/Sheet";
 import { checkoutExtras } from "@/data/storefront";
 import { CHECKOUT_ENABLED } from "@/lib/checkout";
-import { cn, formatPrice, isShopifyCdn} from "@/lib/format";
+import { cn, formatPrice, servesUnoptimized} from "@/lib/format";
 import { UNNAMED_COLOR } from "@/types/product";
 import { MAX_QUANTITY } from "./cart-store";
 import { CartTrustBanner } from "./CartTrustBanner";
@@ -136,7 +136,7 @@ export function CartDrawer() {
                     aria-hidden="true"
                   >
                     <Image src={line.image.src}
- unoptimized={isShopifyCdn(line.image.src)} alt="" fill sizes="96px" className="object-contain" />
+ unoptimized={servesUnoptimized(line.image.src)} alt="" fill sizes="96px" className="object-contain" />
                   </Link>
                   <div className="flex min-w-0 flex-1 flex-col gap-1.5">
                     <div className="flex items-start justify-between gap-3">

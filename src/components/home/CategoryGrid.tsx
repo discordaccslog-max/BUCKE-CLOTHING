@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/Reveal";
-import { isShopifyCdn } from "@/lib/format";
+import { servesUnoptimized } from "@/lib/format";
 import type { Category } from "@/types/product";
 
 export const CATEGORIES_ID = "categories";
@@ -39,7 +39,7 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
               <div className="relative aspect-[4/5] overflow-hidden bg-white">
                 <Image
                   src={category.image.src}
-                  unoptimized={isShopifyCdn(category.image.src)}
+                  unoptimized={servesUnoptimized(category.image.src)}
                   alt={category.image.alt}
                   fill
                   sizes="(min-width: 1280px) 25vw, (min-width: 768px) 50vw, 100vw"

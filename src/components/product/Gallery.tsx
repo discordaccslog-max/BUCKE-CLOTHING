@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
-import { cn, isShopifyCdn} from "@/lib/format";
+import { cn, servesUnoptimized} from "@/lib/format";
 import type { ProductImage } from "@/types/product";
 
 interface GalleryProps {
@@ -75,7 +75,7 @@ export function Gallery({ images, productName, focusSrc }: GalleryProps) {
             >
               <Image
                 src={img.src}
-                unoptimized={isShopifyCdn(img.src)}
+                unoptimized={servesUnoptimized(img.src)}
                 alt={img.alt}
                 fill
                 sizes={MAIN_SIZES}
@@ -128,7 +128,7 @@ export function Gallery({ images, productName, focusSrc }: GalleryProps) {
                 )}
               >
                 <Image src={img.src}
- unoptimized={isShopifyCdn(img.src)} alt="" fill sizes="96px" loading="lazy" className="object-contain p-1" />
+ unoptimized={servesUnoptimized(img.src)} alt="" fill sizes="96px" loading="lazy" className="object-contain p-1" />
               </button>
             </li>
           ))}

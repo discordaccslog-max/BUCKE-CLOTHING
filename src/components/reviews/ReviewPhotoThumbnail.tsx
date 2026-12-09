@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { servesUnoptimized } from "@/lib/format";
 import { useState } from "react";
 import { Sheet } from "@/components/ui/Sheet";
 import type { Review } from "@/types/review";
@@ -21,11 +22,19 @@ export function ReviewPhotoThumbnail({ photo }: { photo: NonNullable<Review["pho
         aria-label={`View full photo: ${photo.alt}`}
         className="relative block h-20 w-20 shrink-0 cursor-zoom-in overflow-hidden rounded-md bg-paper transition-opacity hover:opacity-85"
       >
-        <Image src={photo.src} alt="" fill sizes="80px" className="object-cover" />
+        <Image
+          src={photo.src}
+          unoptimized={servesUnoptimized(photo.src)}
+          alt=""
+          fill
+          sizes="80px"
+          className="object-cover"
+        />
       </button>
       <Sheet open={open} onClose={() => setOpen(false)} title={photo.alt} side="center" bare>
         <Image
           src={photo.src}
+          unoptimized={servesUnoptimized(photo.src)}
           alt={photo.alt}
           width={photo.width}
           height={photo.height}

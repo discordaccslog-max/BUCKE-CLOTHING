@@ -3,7 +3,7 @@
 import { AnimatePresence, m } from "framer-motion";
 import Image from "next/image";
 import { useEffect, useState, type RefObject } from "react";
-import { isShopifyCdn } from "@/lib/format";
+import { servesUnoptimized } from "@/lib/format";
 
 interface StickyBuyBarProps {
   /** The Add to cart button: the bar shows once it has scrolled above the screen. */
@@ -41,7 +41,7 @@ export function StickyBuyBar({ watchRef, targetRef, name, image, label }: Sticky
           <div className="container-page flex h-16 items-center gap-3">
             <span className="relative h-11 w-11 shrink-0 overflow-hidden rounded-md border border-black/10 bg-white">
               <Image src={image.src}
- unoptimized={isShopifyCdn(image.src)} alt="" fill sizes="44px" className="object-contain p-0.5" />
+ unoptimized={servesUnoptimized(image.src)} alt="" fill sizes="44px" className="object-contain p-0.5" />
             </span>
             <span className="min-w-0 flex-1 truncate text-sm font-semibold">{name}</span>
             <button

@@ -16,12 +16,22 @@ export function cn(...classes: (string | false | null | undefined)[]): string {
 }
 
 /**
- * Shopify CDN URLs are served direct to the browser rather than through the
- * Next/Vercel image optimizer: the storefront carries 250+ CDN-hosted products
- * (Ditch + Stocka imports), and routing those through the optimizer blows
- * through Vercel's free-tier quota and the image comes back as a 402. Images
- * in /public/products/ are still optimized normally.
+ * Catalogue images are served straight to the browser instead of through the
+ * Next/Vercel image optimizer. The storefront is past Vercel's free-tier image
+ * optimization quota, so any image the optimizer has not already cached comes
+ * back as 402 OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED and renders as a broken
+ * image. That covers both the CDN-hosted imports (Ditch, Stocka, Fyredwrld)
+ * and the local shots under /public/products, which are already sized to
+ * 1200x1200 WebP by scripts/enhance.cjs, plus review photos under
+ * /public/reviews.
+ *
+ * Revert to optimizing (drop the `unoptimized` props) once the quota resets or
+ * the plan is upgraded.
  */
-export function isShopifyCdn(src: string): boolean {
-  return src.startsWith("https://cdn.shopify.com/");
+export function servesUnoptimized(src: string): boolean {
+  return (
+    src.startsWith("https://cdn.shopify.com/") ||
+    src.startsWith("/products/") ||
+    src.startsWith("/reviews/")
+  );
 }
