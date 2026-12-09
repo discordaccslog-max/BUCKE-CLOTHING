@@ -2,20 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/Reveal";
-import { formatPrice, isShopifyCdn } from "@/lib/format";
-import type { Category, CategorySlug } from "@/types/product";
+import { isShopifyCdn } from "@/lib/format";
+import type { Category } from "@/types/product";
 
 export const CATEGORIES_ID = "categories";
 
 /** Editorial four-up of the categories, one row at a time as the viewport allows. */
-export function CategoryGrid({
-  categories,
-  fromPrice,
-}: {
-  categories: Category[];
-  /** Lowest price per category, in cents. */
-  fromPrice: Record<CategorySlug, number>;
-}) {
+export function CategoryGrid({ categories }: { categories: Category[] }) {
   return (
     <section
       id={CATEGORIES_ID}
@@ -56,11 +49,6 @@ export function CategoryGrid({
               <div className="mt-2 flex items-baseline gap-2">
                 <h3 className="type-display text-display-md">{category.name}</h3>
                 <ArrowRightIcon className="shrink-0 transition-transform duration-300 ease-out pointer-fine:group-hover:translate-x-1" />
-                {fromPrice[category.slug] > 0 && (
-                  <p className="ml-auto shrink-0 text-sm text-grey-600 tabular-nums">
-                    From {formatPrice(fromPrice[category.slug])}
-                  </p>
-                )}
               </div>
               <p className="mt-1 line-clamp-2 text-sm leading-snug text-grey-500">{category.description}</p>
             </Link>

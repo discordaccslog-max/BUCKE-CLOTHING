@@ -25,10 +25,3 @@ export function cn(...classes: (string | false | null | undefined)[]): string {
 export function isShopifyCdn(src: string): boolean {
   return src.startsWith("https://cdn.shopify.com/");
 }
-
-const NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
-
-/** Small counts read as words in running copy ("seven sizes"); larger ones stay as digits. */
-export function numberWord(n: number): string {
-  return NUMBER_WORDS[n] ?? String(n);
-}

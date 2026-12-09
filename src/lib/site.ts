@@ -11,7 +11,7 @@ export const site = {
   legalName: "Bucke Clothing",
   tagline: "Built heavy. Cut quiet.",
   description:
-    "Affordable streetwear, designed with precision: heavyweight graphic hoodies, longsleeves, shirts and wide-leg denim, with free shipping on every order.",
+    "Bucke is streetwear: graphic hoodies, longsleeves, shirts and wide-leg denim.",
   url: resolveSiteUrl(),
   email: "studio@buckeclothing.com",
   instagram: "https://instagram.com/buckeclothing",

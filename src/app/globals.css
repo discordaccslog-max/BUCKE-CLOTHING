@@ -62,9 +62,6 @@
   --text-display-lg--line-height: 0.9;
   --text-display-md: clamp(1.75rem, 3.2vw, 2.75rem);
   --text-display-md--line-height: 0.95;
-  /* Homepage hero: a two-line promise, each line held to the viewport. */
-  --text-display-hero: clamp(2.6rem, 6.9vw, 6.5rem);
-  --text-display-hero--line-height: 0.9;
 
   --tracking-display: -0.035em;
   --tracking-label: 0.12em;
@@ -323,26 +320,6 @@
     opacity: 0;
     transform: translateY(12px);
   }
-}
-
-/* ---------- Homepage "Bucke standard" tech-pack flat ----------
- * Dimension lines draw out from their start point, then their labels fade
- * in. Only while StandardController holds data-measure="pending"; without
- * it (server HTML, reduced motion, already on screen) all is drawn.
- */
-.spec-flat .dim-draw {
-  transform-box: fill-box;
-  transform-origin: left center;
-  transition: transform 900ms var(--ease-editorial) var(--d, 0ms);
-}
-.spec-flat .dim-label {
-  transition: opacity 400ms var(--ease-editorial) calc(var(--d, 0ms) + 650ms);
-}
-.spec-flat[data-measure="pending"] .dim-draw {
-  transform: scaleX(0);
-}
-.spec-flat[data-measure="pending"] .dim-label {
-  opacity: 0;
 }
 
 /* ---------- Reduced motion: everything settles instantly ---------- */
