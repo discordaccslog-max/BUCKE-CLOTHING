@@ -14,6 +14,7 @@ export const TYPE_TO_CATEGORY: Record<string, CategorySlug> = {
   "Zip Hoodie": "hoodies",
   "Long Sleeve": "longsleeves",
   "T-Shirt": "shirts",
+  Polo: "shirts",
   Jeans: "pants-jeans",
   // Added 2026-11-06 with the hoodies/sweatshirts/jackets export: no
   // sweatshirt or jacket category yet, so both sit with hoodies.
@@ -86,6 +87,10 @@ export const PRODUCT_OVERRIDES: Record<string, { category?: CategorySlug; descri
  * Local photos that replace a product's CSV images, keyed by handle.
  */
 export const IMAGE_OVERRIDES: Record<string, { src: string; alt?: string }[]> = {
+  "haunted-mound-polo": [
+    { src: "/products/haunted-mound-polo/red.webp", alt: "Haunted Mound Polo, red" },
+    { src: "/products/haunted-mound-polo/royal-blue.webp", alt: "Haunted Mound Polo, royal blue" },
+  ],
   "bandana-star-camo-hoodie": [{ src: "/products/bandana-star-camo-hoodie/front.webp", alt: "Bandana Star Camo Hoodie" }],
   "cross-long-sleeve-tee": [{ src: "/products/cross-long-sleeve-tee/front.webp", alt: "Cross Long Sleeve Tee" }],
   "1-800-bankroll-hotline-tee": [{ src: "/products/1-800-bankroll-hotline-tee/front.webp", alt: "1 800 Bankroll Hotline Tee" }],
@@ -236,6 +241,7 @@ export const COLOR_SWATCHES: Record<string, string> = {
   olive: "#5f6440",
   grey: "#6f6f6c",
   blue: "#3f5f8f",
+  "royal blue": "#1b56c4",
   pink: "#d991ad",
   purple: "#6e5a8c",
   red: "#a8302f",
