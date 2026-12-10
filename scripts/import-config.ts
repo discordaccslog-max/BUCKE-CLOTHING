@@ -91,6 +91,7 @@ export const EXCLUDED_HANDLES: Record<string, string> = {
   // Pulled 2026-12-09: Bucke carries no shorts.
   "wear-n-tear-shorts": "Removed from the storefront on request",
   "unit-shorts": "Removed from the storefront on request",
+  "ditch-cargos-navy": "Removed from the storefront on request",
 };
 
 /**

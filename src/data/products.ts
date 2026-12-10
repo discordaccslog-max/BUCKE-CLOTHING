@@ -4709,14 +4709,14 @@ export const products: Product[] = [
     "featuredRank": 100
   },
   {
-    "id": "ditch-cargos-navy",
-    "slug": "ditch-cargos-navy",
+    "id": "ditch-cargos-coal",
+    "slug": "ditch-cargos-coal",
     "name": "Denim Cargos",
     "category": "pants-jeans",
-    "price": 2399,
+    "price": 2599,
     "compareAtPrice": 7200,
     "currency": "USD",
-    "description": "Denim Cargos in navy. Imported from the Ditch denim collection.",
+    "description": "Denim Cargos in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4727,16 +4727,30 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Navy",
-        "slug": "navy",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7516_Concrete.jpg",
-            "alt": "Denim Cargos, Navy",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7621_Concrete.jpg",
+            "alt": "Denim Cargos, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6680_Concrete.jpg",
+            "alt": "Denim Cargos, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -4799,14 +4813,14 @@ export const products: Product[] = [
     "featuredRank": 102
   },
   {
-    "id": "ditch-cargos-coal",
-    "slug": "ditch-cargos-coal",
-    "name": "Denim Cargos",
+    "id": "basic-denim-blue",
+    "slug": "basic-denim-blue",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 2599,
-    "compareAtPrice": 7200,
+    "price": 3099,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Denim Cargos in coal. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in blue. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4828,19 +4842,19 @@ export const products: Product[] = [
     ],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7621_Concrete.jpg",
-            "alt": "Denim Cargos, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5635_concrete.jpg",
+            "alt": "Basic Denim, Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6680_Concrete.jpg",
-            "alt": "Denim Cargos, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5645_concrete.jpg",
+            "alt": "Basic Denim, Blue",
             "width": 1000,
             "height": 1000
           }
@@ -4903,14 +4917,14 @@ export const products: Product[] = [
     "featuredRank": 104
   },
   {
-    "id": "basic-denim-blue",
-    "slug": "basic-denim-blue",
+    "id": "basic-denim-noir",
+    "slug": "basic-denim-noir",
     "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 3099,
+    "price": 3499,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Basic Denim in blue. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4921,30 +4935,22 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Blue",
-        "slug": "blue",
-        "swatch": "#3f5f8f",
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5635_concrete.jpg",
-            "alt": "Basic Denim, Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5654_concrete.jpg",
+            "alt": "Basic Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5645_concrete.jpg",
-            "alt": "Basic Denim, Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5661_concrete.jpg",
+            "alt": "Basic Denim, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -5007,14 +5013,14 @@ export const products: Product[] = [
     "featuredRank": 106
   },
   {
-    "id": "basic-denim-noir",
-    "slug": "basic-denim-noir",
-    "name": "Basic Denim",
+    "id": "barbed-wire-denim-coal-1",
+    "slug": "barbed-wire-denim-coal-1",
+    "name": "Barbed Wire Denim",
     "category": "pants-jeans",
-    "price": 3499,
-    "compareAtPrice": 7400,
+    "price": 2699,
+    "compareAtPrice": 12600,
     "currency": "USD",
-    "description": "Basic Denim in noir. Imported from the Ditch denim collection.",
+    "description": "Barbed Wire Denim in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5028,19 +5034,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Noir",
-        "slug": "noir",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5654_concrete.jpg",
-            "alt": "Basic Denim, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5886_concrete.jpg",
+            "alt": "Barbed Wire Denim, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5661_concrete.jpg",
-            "alt": "Basic Denim, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5905_concrete.jpg",
+            "alt": "Barbed Wire Denim, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -5111,14 +5117,14 @@ export const products: Product[] = [
     "featuredRank": 108
   },
   {
-    "id": "barbed-wire-denim-coal-1",
-    "slug": "barbed-wire-denim-coal-1",
-    "name": "Barbed Wire Denim",
+    "id": "basic-denim-stone",
+    "slug": "basic-denim-stone",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 2699,
-    "compareAtPrice": 12600,
+    "price": 2499,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Barbed Wire Denim in coal. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in stone. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5132,19 +5138,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Stone",
+        "slug": "stone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5886_concrete.jpg",
-            "alt": "Barbed Wire Denim, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5407_concrete.jpg",
+            "alt": "Basic Denim, Stone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5905_concrete.jpg",
-            "alt": "Barbed Wire Denim, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5427_concrete.jpg",
+            "alt": "Basic Denim, Stone",
             "width": 1000,
             "height": 1000
           }
@@ -5207,14 +5213,14 @@ export const products: Product[] = [
     "featuredRank": 110
   },
   {
-    "id": "basic-denim-stone",
-    "slug": "basic-denim-stone",
+    "id": "basic-denim-coffee",
+    "slug": "basic-denim-coffee",
     "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 2499,
+    "price": 2199,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Basic Denim in stone. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in mocha. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5225,22 +5231,30 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Stone",
-        "slug": "stone",
+        "name": "Mocha",
+        "slug": "mocha",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5407_concrete.jpg",
-            "alt": "Basic Denim, Stone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5456_concrete.jpg",
+            "alt": "Basic Denim, Mocha",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5427_concrete.jpg",
-            "alt": "Basic Denim, Stone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5470_concrete.jpg",
+            "alt": "Basic Denim, Mocha",
             "width": 1000,
             "height": 1000
           }
@@ -5311,14 +5325,14 @@ export const products: Product[] = [
     "featuredRank": 112
   },
   {
-    "id": "basic-denim-coffee",
-    "slug": "basic-denim-coffee",
+    "id": "basic-denim-pine",
+    "slug": "basic-denim-pine",
     "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 3299,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Basic Denim in mocha. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in olive. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5329,30 +5343,22 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Mocha",
-        "slug": "mocha",
-        "swatch": "#bdb6ab",
+        "name": "Olive",
+        "slug": "olive",
+        "swatch": "#5f6440",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5456_concrete.jpg",
-            "alt": "Basic Denim, Mocha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5487_concrete.jpg",
+            "alt": "Basic Denim, Olive",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5470_concrete.jpg",
-            "alt": "Basic Denim, Mocha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5501_concrete.jpg",
+            "alt": "Basic Denim, Olive",
             "width": 1000,
             "height": 1000
           }
@@ -5415,14 +5421,14 @@ export const products: Product[] = [
     "featuredRank": 114
   },
   {
-    "id": "basic-denim-pine",
-    "slug": "basic-denim-pine",
+    "id": "basic-denim-mustard",
+    "slug": "basic-denim-mustard",
     "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 3399,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Basic Denim in olive. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in mustard. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5436,19 +5442,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Olive",
-        "slug": "olive",
-        "swatch": "#5f6440",
+        "name": "Mustard",
+        "slug": "mustard",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5487_concrete.jpg",
-            "alt": "Basic Denim, Olive",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5432_concrete.jpg",
+            "alt": "Basic Denim, Mustard",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5501_concrete.jpg",
-            "alt": "Basic Denim, Olive",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5446_concrete.jpg",
+            "alt": "Basic Denim, Mustard",
             "width": 1000,
             "height": 1000
           }
@@ -5519,14 +5525,13 @@ export const products: Product[] = [
     "featuredRank": 116
   },
   {
-    "id": "basic-denim-mustard",
-    "slug": "basic-denim-mustard",
-    "name": "Basic Denim",
+    "id": "baggy-denim-blue",
+    "slug": "baggy-denim-blue",
+    "name": "Baggy Denim",
     "category": "pants-jeans",
-    "price": 3399,
-    "compareAtPrice": 7400,
+    "price": 2999,
     "currency": "USD",
-    "description": "Basic Denim in mustard. Imported from the Ditch denim collection.",
+    "description": "Baggy Denim in blue. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5540,19 +5545,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Mustard",
-        "slug": "mustard",
-        "swatch": "#bdb6ab",
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5432_concrete.jpg",
-            "alt": "Basic Denim, Mustard",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4935_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5446_concrete.jpg",
-            "alt": "Basic Denim, Mustard",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4938_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4943_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
             "width": 1000,
             "height": 1000
           }
@@ -5614,13 +5625,13 @@ export const products: Product[] = [
     "featuredRank": 118
   },
   {
-    "id": "baggy-denim-blue",
-    "slug": "baggy-denim-blue",
+    "id": "baggy-denim-noir",
+    "slug": "baggy-denim-noir",
     "name": "Baggy Denim",
     "category": "pants-jeans",
-    "price": 2999,
+    "price": 2899,
     "currency": "USD",
-    "description": "Baggy Denim in blue. Imported from the Ditch denim collection.",
+    "description": "Baggy Denim in noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5634,25 +5645,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Blue",
-        "slug": "blue",
-        "swatch": "#3f5f8f",
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4935_concrete.jpg",
-            "alt": "Baggy Denim, Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4957_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4938_concrete.jpg",
-            "alt": "Baggy Denim, Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4966_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4943_concrete.jpg",
-            "alt": "Baggy Denim, Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4961_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -5715,13 +5726,14 @@ export const products: Product[] = [
     "featuredRank": 120
   },
   {
-    "id": "baggy-denim-noir",
-    "slug": "baggy-denim-noir",
-    "name": "Baggy Denim",
+    "id": "cheetah-torn-denim-coal",
+    "slug": "cheetah-torn-denim-coal",
+    "name": "Cheetah Torn Denim",
     "category": "pants-jeans",
-    "price": 2899,
+    "price": 2999,
+    "compareAtPrice": 10800,
     "currency": "USD",
-    "description": "Baggy Denim in noir. Imported from the Ditch denim collection.",
+    "description": "Cheetah Torn Denim in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5732,28 +5744,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Noir",
-        "slug": "noir",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4957_concrete.jpg",
-            "alt": "Baggy Denim, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2234_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4966_concrete.jpg",
-            "alt": "Baggy Denim, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2247_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4961_concrete.jpg",
-            "alt": "Baggy Denim, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2235_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -5816,116 +5836,6 @@ export const products: Product[] = [
     "featuredRank": 122
   },
   {
-    "id": "cheetah-torn-denim-coal",
-    "slug": "cheetah-torn-denim-coal",
-    "name": "Cheetah Torn Denim",
-    "category": "pants-jeans",
-    "price": 2999,
-    "compareAtPrice": 10800,
-    "currency": "USD",
-    "description": "Cheetah Torn Denim in coal. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2234_Concrete.jpg",
-            "alt": "Cheetah Torn Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2247_Concrete.jpg",
-            "alt": "Cheetah Torn Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2235_Concrete.jpg",
-            "alt": "Cheetah Torn Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 123
-  },
-  {
-    "id": "blank-zipup-heather",
-    "slug": "blank-zipup-heather",
-    "name": "Blank Zipup",
-    "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Blank Zipup in heather. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Heather",
-        "slug": "heather",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4986_CONCRETE.jpg",
-            "alt": "Blank Zipup, Heather",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4996_CONCRETE.jpg",
-            "alt": "Blank Zipup, Heather",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00152_copy.jpg",
-            "alt": "Blank Zipup, Heather",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 124
-  },
-  {
     "id": "baggy-denim-muddy",
     "slug": "baggy-denim-muddy",
     "name": "Baggy Denim",
@@ -5981,17 +5891,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2024-11-22",
-    "featuredRank": 125
+    "featuredRank": 123
   },
   {
-    "id": "blank-zipup-matcha",
-    "slug": "blank-zipup-matcha",
+    "id": "blank-zipup-heather",
+    "slug": "blank-zipup-heather",
     "name": "Blank Zipup",
     "category": "hoodies",
-    "price": 3099,
+    "price": 2699,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Blank Zipup in matcha. Imported from the Ditch hoodies collection.",
+    "description": "Blank Zipup in heather. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6005,25 +5915,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Matcha",
-        "slug": "matcha",
+        "name": "Heather",
+        "slug": "heather",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4914_CONCRETE_8cbfefe3-b7ca-4b16-817b-7e553bf9079d.jpg",
-            "alt": "Blank Zipup, Matcha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4986_CONCRETE.jpg",
+            "alt": "Blank Zipup, Heather",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4924_CONCRETE_15adcf7b-ca7b-40aa-b829-bfabcb6aaa5d.jpg",
-            "alt": "Blank Zipup, Matcha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4996_CONCRETE.jpg",
+            "alt": "Blank Zipup, Heather",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4923_CONCRETE_83985b6f-3b02-4d33-aa24-a1f843a348fb.jpg",
-            "alt": "Blank Zipup, Matcha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00152_copy.jpg",
+            "alt": "Blank Zipup, Heather",
             "width": 1000,
             "height": 1000
           }
@@ -6032,7 +5942,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 126
+    "featuredRank": 124
   },
   {
     "id": "daily-denim-noir",
@@ -6090,6 +6000,116 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2025-11-09",
+    "featuredRank": 125
+  },
+  {
+    "id": "blank-zipup-matcha",
+    "slug": "blank-zipup-matcha",
+    "name": "Blank Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Blank Zipup in matcha. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Matcha",
+        "slug": "matcha",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4914_CONCRETE_8cbfefe3-b7ca-4b16-817b-7e553bf9079d.jpg",
+            "alt": "Blank Zipup, Matcha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4924_CONCRETE_15adcf7b-ca7b-40aa-b829-bfabcb6aaa5d.jpg",
+            "alt": "Blank Zipup, Matcha",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4923_CONCRETE_83985b6f-3b02-4d33-aa24-a1f843a348fb.jpg",
+            "alt": "Blank Zipup, Matcha",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 126
+  },
+  {
+    "id": "clawmark-denim-bone",
+    "slug": "clawmark-denim-bone",
+    "name": "Clawmark Denim",
+    "category": "pants-jeans",
+    "price": 2199,
+    "compareAtPrice": 13800,
+    "currency": "USD",
+    "description": "Clawmark Denim in bone. Imported from the Ditch denim collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Bone",
+        "slug": "bone",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0750_e6a8e1aa-9be6-48df-98c0-77b95dd46fd8.png",
+            "alt": "Clawmark Denim, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0752.png",
+            "alt": "Clawmark Denim, Bone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02158copy.jpg",
+            "alt": "Clawmark Denim, Bone",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-11-13",
     "featuredRank": 127
   },
   {
@@ -6144,14 +6164,14 @@ export const products: Product[] = [
     "featuredRank": 128
   },
   {
-    "id": "clawmark-denim-bone",
-    "slug": "clawmark-denim-bone",
+    "id": "clawmark-denim-light-wash",
+    "slug": "clawmark-denim-light-wash",
     "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 2399,
     "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Clawmark Denim in bone. Imported from the Ditch denim collection.",
+    "description": "Clawmark Denim in light wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6162,36 +6182,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Bone",
-        "slug": "bone",
-        "swatch": "#bdb6ab",
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0750_e6a8e1aa-9be6-48df-98c0-77b95dd46fd8.png",
-            "alt": "Clawmark Denim, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0852_4a2f2c3f-4d18-4446-90fb-770b51a0ca5a.png",
+            "alt": "Clawmark Denim, Light Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0752.png",
-            "alt": "Clawmark Denim, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0853_679725fc-886d-42c6-bff6-06c8e57bbae7.png",
+            "alt": "Clawmark Denim, Light Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02158copy.jpg",
-            "alt": "Clawmark Denim, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02399copy.jpg",
+            "alt": "Clawmark Denim, Light Wash",
             "width": 1000,
             "height": 1000
           }
@@ -6262,14 +6274,14 @@ export const products: Product[] = [
     "featuredRank": 130
   },
   {
-    "id": "clawmark-denim-light-wash",
-    "slug": "clawmark-denim-light-wash",
-    "name": "Clawmark Denim",
+    "id": "handmedown-denim-patched-dirty-wash",
+    "slug": "handmedown-denim-patched-dirty-wash",
+    "name": "Handmedown Denim",
     "category": "pants-jeans",
-    "price": 2399,
-    "compareAtPrice": 13800,
+    "price": 2699,
+    "compareAtPrice": 18800,
     "currency": "USD",
-    "description": "Clawmark Denim in light wash. Imported from the Ditch denim collection.",
+    "description": "Handmedown Denim in patched dirty wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6283,25 +6295,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Light Wash",
-        "slug": "light-wash",
-        "swatch": "#b9c6d2",
+        "name": "Patched Dirty Wash",
+        "slug": "patched-dirty-wash",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0852_4a2f2c3f-4d18-4446-90fb-770b51a0ca5a.png",
-            "alt": "Clawmark Denim, Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0806.png",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0853_679725fc-886d-42c6-bff6-06c8e57bbae7.png",
-            "alt": "Clawmark Denim, Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0808.png",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02399copy.jpg",
-            "alt": "Clawmark Denim, Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02119copy.jpg",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
             "width": 1000,
             "height": 1000
           }
@@ -6364,108 +6376,6 @@ export const products: Product[] = [
     "featuredRank": 132
   },
   {
-    "id": "handmedown-denim-patched-dirty-wash",
-    "slug": "handmedown-denim-patched-dirty-wash",
-    "name": "Handmedown Denim",
-    "category": "pants-jeans",
-    "price": 2699,
-    "compareAtPrice": 18800,
-    "currency": "USD",
-    "description": "Handmedown Denim in patched dirty wash. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Patched Dirty Wash",
-        "slug": "patched-dirty-wash",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0806.png",
-            "alt": "Handmedown Denim, Patched Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0808.png",
-            "alt": "Handmedown Denim, Patched Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02119copy.jpg",
-            "alt": "Handmedown Denim, Patched Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-13",
-    "featuredRank": 133
-  },
-  {
-    "id": "blank-zipup-bone",
-    "slug": "blank-zipup-bone",
-    "name": "Blank Zipup",
-    "category": "hoodies",
-    "price": 2299,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Blank Zipup in bone. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Bone",
-        "slug": "bone",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4879_CONCRETE.jpg",
-            "alt": "Blank Zipup, Bone",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4892_CONCRETE.jpg",
-            "alt": "Blank Zipup, Bone",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00138_copy.jpg",
-            "alt": "Blank Zipup, Bone",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 134
-  },
-  {
     "id": "matcha-green-denim",
     "slug": "matcha-green-denim",
     "name": "Matcha Green Denim",
@@ -6519,17 +6429,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
-    "featuredRank": 135
+    "featuredRank": 133
   },
   {
-    "id": "sport-track-hoodie-blk-blk",
-    "slug": "sport-track-hoodie-blk-blk",
-    "name": "Sport Track Hoodie",
+    "id": "blank-zipup-bone",
+    "slug": "blank-zipup-bone",
+    "name": "Blank Zipup",
     "category": "hoodies",
-    "price": 2699,
+    "price": 2299,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Sport Track Hoodie in blk/blk. Imported from the Ditch hoodies collection.",
+    "description": "Blank Zipup in bone. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6543,25 +6453,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Blk/Blk",
-        "slug": "blk-blk",
+        "name": "Bone",
+        "slug": "bone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6616_45-2.png",
-            "alt": "Sport Track Hoodie, Blk/Blk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4879_CONCRETE.jpg",
+            "alt": "Blank Zipup, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6630_45-2.png",
-            "alt": "Sport Track Hoodie, Blk/Blk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4892_CONCRETE.jpg",
+            "alt": "Blank Zipup, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6624_45-2.png",
-            "alt": "Sport Track Hoodie, Blk/Blk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00138_copy.jpg",
+            "alt": "Blank Zipup, Bone",
             "width": 1000,
             "height": 1000
           }
@@ -6570,7 +6480,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 136
+    "featuredRank": 134
   },
   {
     "id": "vintage-distressed-jeans",
@@ -6626,17 +6536,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-17",
-    "featuredRank": 137
+    "featuredRank": 135
   },
   {
-    "id": "poem-pullover-coal",
-    "slug": "poem-pullover-coal",
-    "name": "Poem Pullover",
+    "id": "sport-track-hoodie-blk-blk",
+    "slug": "sport-track-hoodie-blk-blk",
+    "name": "Sport Track Hoodie",
     "category": "hoodies",
     "price": 2699,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Poem Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Sport Track Hoodie in blk/blk. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6650,25 +6560,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Blk/Blk",
+        "slug": "blk-blk",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9da4c934-a690-4f83-85de-aaec0597e475.png",
-            "alt": "Poem Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6616_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_401fb756-40bf-4fe7-9b2b-2518146edf03.png",
-            "alt": "Poem Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6630_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAILGRAPH.png",
-            "alt": "Poem Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6624_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
             "width": 1000,
             "height": 1000
           }
@@ -6677,7 +6587,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 138
+    "featuredRank": 136
   },
   {
     "id": "plaid-selvedge-jeans-navy",
@@ -6741,17 +6651,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-18",
-    "featuredRank": 139
+    "featuredRank": 137
   },
   {
-    "id": "poem-zipup-coal",
-    "slug": "poem-zipup-coal",
-    "name": "Poem Zipup",
+    "id": "poem-pullover-coal",
+    "slug": "poem-pullover-coal",
+    "name": "Poem Pullover",
     "category": "hoodies",
-    "price": 3299,
+    "price": 2699,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Poem Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6762,15 +6672,7 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
         "name": "Coal",
@@ -6778,20 +6680,20 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
-            "alt": "Poem Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9da4c934-a690-4f83-85de-aaec0597e475.png",
+            "alt": "Poem Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
-            "alt": "Poem Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_401fb756-40bf-4fe7-9b2b-2518146edf03.png",
+            "alt": "Poem Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
-            "alt": "Poem Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAILGRAPH.png",
+            "alt": "Poem Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6800,7 +6702,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 140
+    "featuredRank": 138
   },
   {
     "id": "black-japanese-selvedge-denim",
@@ -6864,6 +6766,122 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
+    "featuredRank": 139
+  },
+  {
+    "id": "poem-zipup-coal",
+    "slug": "poem-zipup-coal",
+    "name": "Poem Zipup",
+    "category": "hoodies",
+    "price": 3299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
+            "alt": "Poem Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
+            "alt": "Poem Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
+            "alt": "Poem Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 140
+  },
+  {
+    "id": "raw-denim-selvedge-jeans",
+    "slug": "raw-denim-selvedge-jeans",
+    "name": "Raw Denim Selvedge Jeans",
+    "category": "pants-jeans",
+    "price": 3199,
+    "compareAtPrice": 3699,
+    "currency": "USD",
+    "description": "14oz selvedge denim in 100% cotton, cut to a relaxed wide leg in a single solid indigo. No distressing, no graphics.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Raw Indigo",
+        "slug": "raw-indigo",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3527_a9f6fd1c-deab-42be-93fb-edec022d688c.webp",
+            "alt": "Raw Denim Selvedge Jeans, front",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3533_9e12cc60-8c76-451f-afa4-be2ce43ad9a5.webp",
+            "alt": "Raw Denim Selvedge Jeans, back",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3529.jpg",
+            "alt": "Raw Denim Selvedge Jeans, detail",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3536.jpg",
+            "alt": "Raw Denim Selvedge Jeans, hem",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-07-10",
     "featuredRank": 141
   },
   {
@@ -6918,14 +6936,13 @@ export const products: Product[] = [
     "featuredRank": 142
   },
   {
-    "id": "raw-denim-selvedge-jeans",
-    "slug": "raw-denim-selvedge-jeans",
-    "name": "Raw Denim Selvedge Jeans",
+    "id": "jet-black-selvedge-jeans",
+    "slug": "jet-black-selvedge-jeans",
+    "name": "Jet Black Selvedge Jeans",
     "category": "pants-jeans",
-    "price": 3199,
-    "compareAtPrice": 3699,
+    "price": 3499,
     "currency": "USD",
-    "description": "14oz selvedge denim in 100% cotton, cut to a relaxed wide leg in a single solid indigo. No distressing, no graphics.",
+    "description": "14oz selvedge denim in 100% cotton, relaxed wide-leg cut in a flat jet black. Clean lines, no fading or distressing.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6939,31 +6956,31 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Raw Indigo",
-        "slug": "raw-indigo",
+        "name": "Jet Black",
+        "slug": "jet-black",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3527_a9f6fd1c-deab-42be-93fb-edec022d688c.webp",
-            "alt": "Raw Denim Selvedge Jeans, front",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2134.webp",
+            "alt": "Jet Black Selvedge Jeans, front",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3533_9e12cc60-8c76-451f-afa4-be2ce43ad9a5.webp",
-            "alt": "Raw Denim Selvedge Jeans, back",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/63.jpg",
+            "alt": "Jet Black Selvedge Jeans, detail",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3529.jpg",
-            "alt": "Raw Denim Selvedge Jeans, detail",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/64.jpg",
+            "alt": "Jet Black Selvedge Jeans, pocket",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3536.jpg",
-            "alt": "Raw Denim Selvedge Jeans, hem",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2132.webp",
+            "alt": "Jet Black Selvedge Jeans, on body",
             "width": 1000,
             "height": 1000
           }
@@ -7026,13 +7043,13 @@ export const products: Product[] = [
     "featuredRank": 144
   },
   {
-    "id": "jet-black-selvedge-jeans",
-    "slug": "jet-black-selvedge-jeans",
-    "name": "Jet Black Selvedge Jeans",
+    "id": "cream-selvedge-jeans",
+    "slug": "cream-selvedge-jeans",
+    "name": "Cream Selvedge Jeans",
     "category": "pants-jeans",
-    "price": 3499,
+    "price": 3399,
     "currency": "USD",
-    "description": "14oz selvedge denim in 100% cotton, relaxed wide-leg cut in a flat jet black. Clean lines, no fading or distressing.",
+    "description": "14oz selvedge denim in 100% cotton, relaxed wide-leg cut in an undyed cream. Clean, minimal, nothing on the back pockets.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7046,31 +7063,31 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Jet Black",
-        "slug": "jet-black",
-        "swatch": "#bdb6ab",
+        "name": "Cream",
+        "slug": "cream",
+        "swatch": "#e6d9bf",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2134.webp",
-            "alt": "Jet Black Selvedge Jeans, front",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2148.webp",
+            "alt": "Cream Selvedge Jeans, front",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/63.jpg",
-            "alt": "Jet Black Selvedge Jeans, detail",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/ca98706a9b13b25378b55eacae818312.webp",
+            "alt": "Cream Selvedge Jeans, detail",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/64.jpg",
-            "alt": "Jet Black Selvedge Jeans, pocket",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2138.webp",
+            "alt": "Cream Selvedge Jeans, back",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2132.webp",
-            "alt": "Jet Black Selvedge Jeans, on body",
+            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3189.webp",
+            "alt": "Cream Selvedge Jeans, hem",
             "width": 1000,
             "height": 1000
           }
@@ -7133,62 +7150,6 @@ export const products: Product[] = [
     "featuredRank": 146
   },
   {
-    "id": "cream-selvedge-jeans",
-    "slug": "cream-selvedge-jeans",
-    "name": "Cream Selvedge Jeans",
-    "category": "pants-jeans",
-    "price": 3399,
-    "currency": "USD",
-    "description": "14oz selvedge denim in 100% cotton, relaxed wide-leg cut in an undyed cream. Clean, minimal, nothing on the back pockets.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Cream",
-        "slug": "cream",
-        "swatch": "#e6d9bf",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2148.webp",
-            "alt": "Cream Selvedge Jeans, front",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/ca98706a9b13b25378b55eacae818312.webp",
-            "alt": "Cream Selvedge Jeans, detail",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/HU1H2138.webp",
-            "alt": "Cream Selvedge Jeans, back",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0997/3157/0820/files/IMG_3189.webp",
-            "alt": "Cream Selvedge Jeans, hem",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-07-10",
-    "featuredRank": 147
-  },
-  {
     "id": "athletic-zipup-coal-ash",
     "slug": "athletic-zipup-coal-ash",
     "name": "Athletic Zipup",
@@ -7237,7 +7198,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 148
+    "featuredRank": 147
   },
   {
     "id": "fossil-pullover-coal",
@@ -7295,7 +7256,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 149
+    "featuredRank": 148
   },
   {
     "id": "athletic-zipup-crimson-1",
@@ -7346,7 +7307,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 150
+    "featuredRank": 149
   },
   {
     "id": "racehorse-zipup-coal-1",
@@ -7396,7 +7357,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 151
+    "featuredRank": 150
   },
   {
     "id": "athletic-zipup-ash",
@@ -7441,7 +7402,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 152
+    "featuredRank": 151
   },
   {
     "id": "athletic-zipup-flint",
@@ -7500,7 +7461,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 153
+    "featuredRank": 152
   },
   {
     "id": "athletic-zipup-navy",
@@ -7545,7 +7506,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 154
+    "featuredRank": 153
   },
   {
     "id": "athletic-barbed-zipup-ash",
@@ -7596,7 +7557,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 155
+    "featuredRank": 154
   },
   {
     "id": "athletic-barbed-zipup-coal",
@@ -7647,7 +7608,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 156
+    "featuredRank": 155
   },
   {
     "id": "athletic-barbed-zipup-crimson",
@@ -7698,7 +7659,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 157
+    "featuredRank": 156
   },
   {
     "id": "athletic-barbed-zipup-heather",
@@ -7749,7 +7710,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 158
+    "featuredRank": 157
   },
   {
     "id": "athletic-barbed-zipup-pine",
@@ -7800,7 +7761,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 159
+    "featuredRank": 158
   },
   {
     "id": "fossil-zipup-coal",
@@ -7850,7 +7811,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 160
+    "featuredRank": 159
   },
   {
     "id": "athletic-zipup-sand-1",
@@ -7901,7 +7862,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 161
+    "featuredRank": 160
   },
   {
     "id": "racehorse-pullover-coal",
@@ -7952,7 +7913,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 162
+    "featuredRank": 161
   },
   {
     "id": "pony-pullover-coal",
@@ -8003,7 +7964,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 163
+    "featuredRank": 162
   },
   {
     "id": "athletic-barbed-pullover-coal",
@@ -8062,7 +8023,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 164
+    "featuredRank": 163
   },
   {
     "id": "pony-zipup-coal",
@@ -8121,7 +8082,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 165
+    "featuredRank": 164
   },
   {
     "id": "horseshoe-zipup-coal",
@@ -8179,7 +8140,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 166
+    "featuredRank": 165
   },
   {
     "id": "athletic-barbed-pullover-ash",
@@ -8238,7 +8199,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 167
+    "featuredRank": 166
   },
   {
     "id": "athletic-barbed-pullover-heather-grey",
@@ -8289,7 +8250,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 168
+    "featuredRank": 167
   },
   {
     "id": "athletic-barbed-pullover-crimson",
@@ -8348,7 +8309,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 169
+    "featuredRank": 168
   },
   {
     "id": "athletic-zipup-thermal",
@@ -8399,7 +8360,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 170
+    "featuredRank": 169
   },
   {
     "id": "pumpkin-patch-pullover-coal-orange",
@@ -8457,7 +8418,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 171
+    "featuredRank": 170
   },
   {
     "id": "blank-zipup-coal",
@@ -8516,7 +8477,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 172
+    "featuredRank": 171
   },
   {
     "id": "cheetah-zipup-safari",
@@ -8575,7 +8536,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 173
+    "featuredRank": 172
   },
   {
     "id": "cheetah-zipup-coal",
@@ -8626,7 +8587,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 174
+    "featuredRank": 173
   },
   {
     "id": "blank-zipup-sand",
@@ -8685,7 +8646,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 175
+    "featuredRank": 174
   },
   {
     "id": "blank-zipup-baby-pink",
@@ -8744,7 +8705,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 176
+    "featuredRank": 175
   },
   {
     "id": "blank-zipup-navy",
@@ -8795,7 +8756,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 177
+    "featuredRank": 176
   },
   {
     "id": "blank-zipup-mocha",
@@ -8854,7 +8815,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 178
+    "featuredRank": 177
   },
   {
     "id": "blank-zipup-crimson",
@@ -8905,7 +8866,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 179
+    "featuredRank": 178
   },
   {
     "id": "blank-zipup-ash",
@@ -8956,7 +8917,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 180
+    "featuredRank": 179
   },
   {
     "id": "ribbed-knit-pullover-coal",
@@ -9000,7 +8961,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 181
+    "featuredRank": 180
   },
   {
     "id": "leftbehind-college-pullover-ash",
@@ -9053,7 +9014,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 182
+    "featuredRank": 181
   },
   {
     "id": "leftbehind-college-pullover-navy",
@@ -9104,7 +9065,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 183
+    "featuredRank": 182
   },
   {
     "id": "leftbehind-college-pullover-coal",
@@ -9157,7 +9118,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 184
+    "featuredRank": 183
   },
   {
     "id": "pumpkin-patch-pullover-orange-white",
@@ -9215,7 +9176,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 185
+    "featuredRank": 184
   },
   {
     "id": "pumpkin-patch-pullover-coal-coal",
@@ -9265,7 +9226,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 186
+    "featuredRank": 185
   },
   {
     "id": "missing-bat-pullover-ash",
@@ -9310,7 +9271,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 187
+    "featuredRank": 186
   },
   {
     "id": "missing-bat-pullover-coal",
@@ -9363,7 +9324,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 188
+    "featuredRank": 187
   },
   {
     "id": "missing-bat-pullover-crimson",
@@ -9416,7 +9377,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 189
+    "featuredRank": 188
   },
   {
     "id": "track-hoodie-crimson",
@@ -9466,7 +9427,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 190
+    "featuredRank": 189
   },
   {
     "id": "track-hoodie-mocha",
@@ -9524,7 +9485,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 191
+    "featuredRank": 190
   },
   {
     "id": "track-hoodie-sand",
@@ -9574,7 +9535,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 192
+    "featuredRank": 191
   },
   {
     "id": "track-hoodie-grape",
@@ -9624,7 +9585,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 193
+    "featuredRank": 192
   },
   {
     "id": "track-hoodie-coal",
@@ -9674,7 +9635,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 194
+    "featuredRank": 193
   },
   {
     "id": "embroidered-vine-pullover-coal",
@@ -9719,7 +9680,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 195
+    "featuredRank": 194
   },
   {
     "id": "embroidered-vine-zipup-coal",
@@ -9763,7 +9724,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 196
+    "featuredRank": 195
   },
   {
     "id": "blank-pullover-pink-1",
@@ -9815,7 +9776,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 197
+    "featuredRank": 196
   },
   {
     "id": "blank-pullover-pink",
@@ -9867,7 +9828,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 198
+    "featuredRank": 197
   },
   {
     "id": "copy-of-blank-pullover-mocha",
@@ -9919,7 +9880,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 199
+    "featuredRank": 198
   },
   {
     "id": "blank-pullover-purple",
@@ -9969,7 +9930,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 200
+    "featuredRank": 199
   },
   {
     "id": "blank-pullover-ash",
@@ -10019,7 +9980,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 201
+    "featuredRank": 200
   },
   {
     "id": "blank-pullover-coal-1",
@@ -10063,7 +10024,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 202
+    "featuredRank": 201
   },
   {
     "id": "blank-pullover-coal",
@@ -10115,7 +10076,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 203
+    "featuredRank": 202
   },
   {
     "id": "blank-pullover-sand",
@@ -10159,7 +10120,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 204
+    "featuredRank": 203
   },
   {
     "id": "missing-patch-pullover-flint",
@@ -10210,7 +10171,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 205
+    "featuredRank": 204
   },
   {
     "id": "missing-patch-pullover-ash",
@@ -10261,7 +10222,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 206
+    "featuredRank": 205
   },
   {
     "id": "missing-patch-pullover-purple",
@@ -10312,7 +10273,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 207
+    "featuredRank": 206
   },
   {
     "id": "missing-patch-pullover-crimson",
@@ -10371,7 +10332,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 208
+    "featuredRank": 207
   },
   {
     "id": "missing-patch-pullover-coal",
@@ -10422,7 +10383,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 209
+    "featuredRank": 208
   },
   {
     "id": "masked-hoodie-baby-pink",
@@ -10473,7 +10434,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 210
+    "featuredRank": 209
   },
   {
     "id": "knitted-pullover-coal",
@@ -10532,7 +10493,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 211
+    "featuredRank": 210
   },
   {
     "id": "masked-hoodie-navy",
@@ -10583,7 +10544,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 212
+    "featuredRank": 211
   },
   {
     "id": "masked-hoodie-crimson-1",
@@ -10634,7 +10595,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 213
+    "featuredRank": 212
   },
   {
     "id": "masked-hoodie-mocha",
@@ -10685,7 +10646,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 214
+    "featuredRank": 213
   },
   {
     "id": "masked-hoodie-ash-1",
@@ -10744,7 +10705,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 215
+    "featuredRank": 214
   },
   {
     "id": "masked-hoodie-coal",
@@ -10803,7 +10764,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 216
+    "featuredRank": 215
   },
   {
     "id": "masked-hoodie-creme",
@@ -10848,7 +10809,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 217
+    "featuredRank": 216
   },
   {
     "id": "masked-hoodie-pine-1",
@@ -10899,7 +10860,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 218
+    "featuredRank": 217
   },
   {
     "id": "masked-hoodie-sand",
@@ -10950,7 +10911,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 219
+    "featuredRank": 218
   },
   {
     "id": "womens-cropped-zip-coal",
@@ -11001,7 +10962,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 220
+    "featuredRank": 219
   },
   {
     "id": "womens-cropped-zip-baby-pink",
@@ -11052,7 +11013,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 221
+    "featuredRank": 220
   },
   {
     "id": "womens-cropped-zip-ash",
@@ -11097,7 +11058,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 222
+    "featuredRank": 221
   },
   {
     "id": "womens-cropped-zip-crimson",
@@ -11150,7 +11111,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 223
+    "featuredRank": 222
   },
   {
     "id": "womens-cropped-zip-flint",
@@ -11201,7 +11162,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 224
+    "featuredRank": 223
   },
   {
     "id": "womens-cropped-zip-heather",
@@ -11252,7 +11213,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 225
+    "featuredRank": 224
   },
   {
     "id": "womens-cropped-zip-navy",
@@ -11303,7 +11264,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 226
+    "featuredRank": 225
   },
   {
     "id": "athletic-barbed-pullover-pine",
@@ -11348,7 +11309,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 227
+    "featuredRank": 226
   },
   {
     "id": "biker-hoodie-ash",
@@ -11406,7 +11367,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 228
+    "featuredRank": 227
   },
   {
     "id": "biker-hoodie-coal",
@@ -11456,7 +11417,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 229
+    "featuredRank": 228
   },
   {
     "id": "biker-hoodie-crimson",
@@ -11506,7 +11467,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 230
+    "featuredRank": 229
   },
   {
     "id": "biker-hoodie-flint",
@@ -11564,7 +11525,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 231
+    "featuredRank": 230
   },
   {
     "id": "biker-hoodie-heather-grey",
@@ -11614,7 +11575,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 232
+    "featuredRank": 231
   },
   {
     "id": "biker-hoodie-mocha",
@@ -11664,7 +11625,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 233
+    "featuredRank": 232
   },
   {
     "id": "biker-hoodie-sand",
@@ -11714,7 +11675,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 234
+    "featuredRank": 233
   },
   {
     "id": "summit-zipup-coal",
@@ -11764,7 +11725,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 235
+    "featuredRank": 234
   },
   {
     "id": "summit-zipup-coal-thermal",
@@ -11814,7 +11775,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 236
+    "featuredRank": 235
   },
   {
     "id": "summit-zipup-ash",
@@ -11865,7 +11826,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 237
+    "featuredRank": 236
   },
   {
     "id": "summit-zipup-bleu",
@@ -11916,7 +11877,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 238
+    "featuredRank": 237
   },
   {
     "id": "summit-zipup-crimson",
@@ -11975,7 +11936,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 239
+    "featuredRank": 238
   },
   {
     "id": "summit-zipup-flint",
@@ -12025,7 +11986,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 240
+    "featuredRank": 239
   },
   {
     "id": "summit-zipup-heather-grey",
@@ -12075,7 +12036,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 241
+    "featuredRank": 240
   },
   {
     "id": "summit-zipup-pine",
@@ -12126,7 +12087,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 242
+    "featuredRank": 241
   },
   {
     "id": "summit-zipup-white",
@@ -12176,7 +12137,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 243
+    "featuredRank": 242
   },
   {
     "id": "summit-masked-hoodie-ash",
@@ -12226,7 +12187,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 244
+    "featuredRank": 243
   },
   {
     "id": "summit-masked-hoodie-bleu",
@@ -12276,7 +12237,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 245
+    "featuredRank": 244
   },
   {
     "id": "summit-masked-hoodie-coal",
@@ -12326,7 +12287,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 246
+    "featuredRank": 245
   },
   {
     "id": "summit-masked-hoodie-coal-thermal",
@@ -12376,7 +12337,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 247
+    "featuredRank": 246
   },
   {
     "id": "summit-masked-hoodie-crimson",
@@ -12426,7 +12387,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 248
+    "featuredRank": 247
   },
   {
     "id": "summit-masked-hoodie-flint",
@@ -12476,7 +12437,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 249
+    "featuredRank": 248
   },
   {
     "id": "summit-masked-hoodie-heather-grey",
@@ -12534,7 +12495,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 250
+    "featuredRank": 249
   },
   {
     "id": "summit-masked-hoodie-pine",
@@ -12584,7 +12545,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 251
+    "featuredRank": 250
   },
   {
     "id": "summit-masked-hoodie-white",
@@ -12634,7 +12595,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 252
+    "featuredRank": 251
   },
   {
     "id": "mended-zipup-coal",
@@ -12684,7 +12645,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 253
+    "featuredRank": 252
   },
   {
     "id": "untitled-aug9_16-38",
@@ -12734,7 +12695,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 254
+    "featuredRank": 253
   },
   {
     "id": "masked-hoodie-noir",
@@ -12793,7 +12754,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 255
+    "featuredRank": 254
   },
   {
     "id": "nightmare-pullover-coal",
@@ -12851,7 +12812,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 256
+    "featuredRank": 255
   },
   {
     "id": "faces-pullover-coal",
@@ -12901,7 +12862,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 257
+    "featuredRank": 256
   },
   {
     "id": "resort-zipup-navy",
@@ -12952,7 +12913,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 258
+    "featuredRank": 257
   },
   {
     "id": "resort-zipup-heather",
@@ -13011,7 +12972,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 259
+    "featuredRank": 258
   },
   {
     "id": "double-layered-blank-zipup-camo",
@@ -13062,7 +13023,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 260
+    "featuredRank": 259
   },
   {
     "id": "snow-tribal-zipup-white",
@@ -13112,7 +13073,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 261
+    "featuredRank": 260
   },
   {
     "id": "sport-track-hoodie-blk-ash",
@@ -13163,7 +13124,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 262
+    "featuredRank": 261
   },
   {
     "id": "sport-track-hoodie-wht-flint",
@@ -13214,7 +13175,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 263
+    "featuredRank": 262
   },
   {
     "id": "masked-hoodie-matcha",
@@ -13265,7 +13226,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 264
+    "featuredRank": 263
   },
   {
     "id": "masked-hoodie-pine",
@@ -13316,7 +13277,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 265
+    "featuredRank": 264
   },
   {
     "id": "ruin-zipup-blue",
@@ -13367,7 +13328,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 266
+    "featuredRank": 265
   },
   {
     "id": "ruin-zipup-sand",
@@ -13418,7 +13379,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 267
+    "featuredRank": 266
   },
   {
     "id": "ruin-zipup-dawn",
@@ -13477,7 +13438,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 268
+    "featuredRank": 267
   },
   {
     "id": "ruin-zipup-cement",
@@ -13528,7 +13489,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 269
+    "featuredRank": 268
   },
   {
     "id": "ruin-pullover-ash",
@@ -13579,7 +13540,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 270
+    "featuredRank": 269
   },
   {
     "id": "masked-hoodie-heather",
@@ -13638,7 +13599,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 271
+    "featuredRank": 270
   },
   {
     "id": "double-layered-canvas-hoodie-noir",
@@ -13697,7 +13658,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 272
+    "featuredRank": 271
   },
   {
     "id": "ruin-masked-hoodie-coal",
@@ -13748,7 +13709,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 273
+    "featuredRank": 272
   },
   {
     "id": "ruin-masked-hoodie-heather",
@@ -13799,7 +13760,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 274
+    "featuredRank": 273
   },
   {
     "id": "masked-hoodie-camo",
@@ -13850,7 +13811,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 275
+    "featuredRank": 274
   },
   {
     "id": "coated-zipup-waxed-noir",
@@ -13909,7 +13870,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 276
+    "featuredRank": 275
   },
   {
     "id": "reverse-coated-zipup-waxed-noir",
@@ -13968,7 +13929,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 277
+    "featuredRank": 276
   },
   {
     "id": "cross-zipup-coal",
@@ -14019,7 +13980,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 278
+    "featuredRank": 277
   },
   {
     "id": "warden-pullover-cement",
@@ -14069,7 +14030,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 279
+    "featuredRank": 278
   },
   {
     "id": "warden-pullover-coal",
@@ -14119,6 +14080,6 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 280
+    "featuredRank": 279
   }
 ];

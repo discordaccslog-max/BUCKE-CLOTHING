@@ -797,7 +797,7 @@ export const reviews: Review[] = [
     body: "love how the pants fit",
     date: "2026-11-18",
     verified: true,
-    productSlug: "ditch-cargos-navy",
+    productSlug: "ditch-cargos-coal",
     purchasedAt: "2026-11-11",
     photo: null,
   },
