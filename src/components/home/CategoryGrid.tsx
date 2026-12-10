@@ -13,7 +13,7 @@ export const CATEGORIES_ID = "categories";
  * Update both halves together once this date has passed.
  */
 const RESTOCK_ISO = "2027-01-03";
-const RESTOCK_LABEL = "January 3, 2027";
+const RESTOCK_LABEL = "Jan 3, 2027";
 
 /** Editorial four-up of the categories, one row at a time as the viewport allows. */
 export function CategoryGrid({ categories }: { categories: Category[] }) {
@@ -31,16 +31,24 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
             <br /> category.
           </h2>
         </div>
-        <div className="md:col-span-4 md:col-start-9">
-          <p className="type-label text-accent">Restock</p>
-          <p className="mt-3 max-w-sm text-base text-balance text-grey-600 md:text-lg">
-            Orders are running ahead of what we can cut, so some sizes have gone. Sorry about that —
-            everything currently sold out comes back on{" "}
-            <time dateTime={RESTOCK_ISO} className="font-semibold whitespace-nowrap text-ink">
-              {RESTOCK_LABEL}
-            </time>
-            .
-          </p>
+        {/* Ink block: the notice has to hold its own beside display type this
+            heavy, so it carries weight rather than sitting in the margin. */}
+        <div className="md:col-span-5 md:col-start-8">
+          <div className="bg-ink p-6 text-bone md:p-7">
+            <p className="text-base leading-relaxed text-pretty md:text-lg">
+              Orders came in faster than we can cut them, so stock is thin and a lot of sizes have
+              gone. Sorry about that.
+            </p>
+            <div className="mt-6 border-t border-bone/20 pt-5">
+              <p className="type-label text-accent-light">Sold-out sizes return</p>
+              <time
+                dateTime={RESTOCK_ISO}
+                className="type-display mt-2 block text-display-md leading-none uppercase"
+              >
+                {RESTOCK_LABEL}
+              </time>
+            </div>
+          </div>
         </div>
       </Reveal>
 
