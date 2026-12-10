@@ -15,6 +15,21 @@ export const CATEGORIES_ID = "categories";
 const RESTOCK_ISO = "2027-01-03";
 const RESTOCK_LABEL = "January 3, 2027";
 
+/** A tile links to its category, unless the whole category is sold out. */
+function CategoryTile({ category, children }: { category: Category; children: React.ReactNode }) {
+  if (category.soldOut) {
+    return <div className="group block opacity-60">{children}</div>;
+  }
+  return (
+    <Link
+      href={`/shop/${category.slug}`}
+      className="group block transition-transform duration-300 ease-out pointer-fine:hover:-translate-y-1"
+    >
+      {children}
+    </Link>
+  );
+}
+
 /** Editorial four-up of the categories, one row at a time as the viewport allows. */
 export function CategoryGrid({ categories }: { categories: Category[] }) {
   return (
@@ -52,10 +67,7 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
       <ul className="mt-14 grid grid-cols-1 gap-x-5 gap-y-12 md:mt-20 md:grid-cols-2 md:gap-y-16 xl:grid-cols-4">
         {categories.map((category, i) => (
           <Reveal as="li" key={category.slug} delay={i * 0.08}>
-            <Link
-              href={`/shop/${category.slug}`}
-              className="group block transition-transform duration-300 ease-out pointer-fine:hover:-translate-y-1"
-            >
+            <CategoryTile category={category}>
               {/* Product photos are white-background flat lays: fit, don't crop. */}
               <div className="relative aspect-[4/5] overflow-hidden bg-white">
                 <Image
@@ -69,10 +81,14 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
               </div>
               <div className="mt-2 flex items-baseline gap-2">
                 <h3 className="type-display text-display-md">{category.name}</h3>
-                <ArrowRightIcon className="shrink-0 transition-transform duration-300 ease-out pointer-fine:group-hover:translate-x-1" />
+                {category.soldOut ? (
+                  <span className="type-label shrink-0 text-grey-500">Sold out</span>
+                ) : (
+                  <ArrowRightIcon className="shrink-0 transition-transform duration-300 ease-out pointer-fine:group-hover:translate-x-1" />
+                )}
               </div>
               <p className="mt-1 line-clamp-2 text-sm leading-snug text-grey-500">{category.description}</p>
-            </Link>
+            </CategoryTile>
           </Reveal>
         ))}
       </ul>

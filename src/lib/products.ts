@@ -31,7 +31,13 @@ function withImages(): Category[] {
       width: 1600,
       height: 2400,
     };
-    return { ...c, image };
+    // Derived, not configured: the tile stops linking as soon as the
+    // category's last buyable product goes.
+    const inCategory = products.filter((p) => p.category === c.slug);
+    const soldOut =
+      inCategory.length > 0 &&
+      inCategory.every((p) => p.sizes.length > 0 && p.soldOutSizes.length === p.sizes.length);
+    return { ...c, image, soldOut };
   });
 }
 
@@ -73,6 +79,32 @@ export async function getNewArrivals(limit = 8): Promise<Product[]> {
     (a, b) => Number(b.isNew) - Number(a.isNew) || b.releasedAt.localeCompare(a.releasedAt),
   );
   return sorted.slice(0, limit);
+}
+
+/**
+ * Best sellers: the most recently added pieces from each category given,
+ * interleaved so the rail alternates rather than running in blocks. Sold-out
+ * products are left out, since a best seller nobody can buy is a dead tile.
+ */
+export async function getBestSellers(
+  perCategory: Partial<Record<CategorySlug, number>>,
+): Promise<Product[]> {
+  "use cache";
+  const picks = Object.entries(perCategory).map(([slug, count]) =>
+    [...products]
+      .filter(
+        (p) =>
+          p.category === slug &&
+          !(p.sizes.length > 0 && p.soldOutSizes.length === p.sizes.length),
+      )
+      .sort((a, b) => b.releasedAt.localeCompare(a.releasedAt))
+      .slice(0, count ?? 0),
+  );
+  const out: Product[] = [];
+  for (let i = 0; picks.some((list) => i < list.length); i += 1) {
+    for (const list of picks) if (list[i]) out.push(list[i]);
+  }
+  return out;
 }
 
 /** Same category first, then everything else, never the product itself. */

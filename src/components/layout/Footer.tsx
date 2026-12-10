@@ -14,13 +14,19 @@ export function Footer() {
           <nav aria-label="Shop" className="md:col-span-3">
             <h2 className="type-label text-grey-400">Shop</h2>
             <ul className="mt-5 space-y-3 text-sm">
-              {mainNav.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="hover:text-accent-light">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
+              {mainNav.map((item) =>
+                item.soldOut ? (
+                  <li key={item.href} className="text-grey-500">
+                    {item.label} <span className="text-xs">(sold out)</span>
+                  </li>
+                ) : (
+                  <li key={item.href}>
+                    <Link href={item.href} className="hover:text-accent-light">
+                      {item.label}
+                    </Link>
+                  </li>
+                ),
+              )}
             </ul>
           </nav>
           <nav aria-label="Company" className="md:col-span-2">

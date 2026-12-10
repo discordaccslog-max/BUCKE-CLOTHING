@@ -88,6 +88,9 @@ export const EXCLUDED_HANDLES: Record<string, string> = {
   "cargo-baggy-jeans": "Removed from the storefront on request",
   "tiger-embroidery-jeans": "Removed from the storefront on request",
   "rhinestone-wash-jeans": "Removed from the storefront on request",
+  // Pulled 2026-12-09: Bucke carries no shorts.
+  "wear-n-tear-shorts": "Removed from the storefront on request",
+  "unit-shorts": "Removed from the storefront on request",
 };
 
 /**
@@ -251,6 +254,25 @@ export const SIZE_RUN: string[] | null = ["XXS", "XS", "S", "M", "L", "XL", "XXL
  * notice in CategoryGrid as well.
  */
 export const SOLD_OUT_SHARE = 0.3;
+
+/**
+ * Categories held entirely sold out, whatever the share above draws. The nav
+ * and the homepage tile stop linking to one of these (see mainNav in
+ * src/lib/site.ts and CategoryGrid), so the two belong together.
+ */
+export const SOLD_OUT_CATEGORIES = ["longsleeves"];
+
+/** Handles kept in stock whatever the draw says, e.g. pieces being featured. */
+export const NEVER_SOLD_OUT = [
+  "saint-los-santos-zip-hoodie-washed-navy",
+  "beaded-workwear-zip-hoodie-washed-brown",
+  "orbit-patchwork-zip-hoodie-washed-red",
+  "salvage-patch-zip-hoodie-washed-olive",
+  "fade-core-zip-hoodie-washed-burgundy",
+  "drift-panel-zip-hoodie-washed-charcoal",
+  "akira-winners-club-hoodie",
+  "chaotic-athletics-hoodie",
+];
 
 /** Stable 0-99 bucket for a handle (FNV-1a). */
 export function soldOutBucket(handle: string): number {

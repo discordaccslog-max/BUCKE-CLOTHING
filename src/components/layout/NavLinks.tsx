@@ -8,6 +8,8 @@ import { cn } from "@/lib/format";
 interface NavItem {
   href: string;
   label: string;
+  /** Whole category sold out: shown, but not a link anywhere. */
+  soldOut?: boolean;
 }
 
 interface NavLinksProps {
@@ -34,6 +36,19 @@ function Links({
     <ul className={className}>
       {items.map((item) => {
         const active = pathname ? isActive(pathname, item.href) : false;
+        if (item.soldOut) {
+          return (
+            <li key={item.href}>
+              <span
+                aria-disabled="true"
+                className={cn("inline-flex items-baseline gap-1.5 py-1 whitespace-nowrap text-grey-500", linkClassName)}
+              >
+                {item.label}
+                <span className="text-[0.625rem] tracking-[0.08em] text-grey-400">SOLD OUT</span>
+              </span>
+            </li>
+          );
+        }
         return (
           <li key={item.href}>
             <Link

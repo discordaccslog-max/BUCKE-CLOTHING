@@ -4,7 +4,7 @@ import type { Category } from "../types/product";
  * The four Bucke categories. Each tile's image is taken from the category's
  * first product by the data layer (src/lib/products.ts).
  */
-export const categories: Omit<Category, "image">[] = [
+export const categories: Omit<Category, "image" | "soldOut">[] = [
   {
     slug: "hoodies",
     name: "Hoodies",

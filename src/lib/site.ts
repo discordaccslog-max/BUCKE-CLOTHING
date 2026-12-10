@@ -17,14 +17,22 @@ export const site = {
   instagram: "https://instagram.com/buckeclothing",
 } as const;
 
-export const mainNav = [
+export interface NavItem {
+  href: string;
+  label: string;
+  /** Whole category sold out: shown everywhere, linked nowhere. */
+  soldOut?: boolean;
+}
+
+export const mainNav: readonly NavItem[] = [
   { href: "/shop", label: "Shop all" },
   { href: "/shop/hoodies", label: "Hoodies" },
-  { href: "/shop/longsleeves", label: "Longsleeves" },
+  // Whole category is sold out: shown but not linked. Keep in step with
+  // SOLD_OUT_CATEGORIES in scripts/import-config.ts.
+  { href: "/shop/longsleeves", label: "Longsleeves", soldOut: true },
   { href: "/shop/shirts", label: "Shirts" },
   { href: "/shop/pants-jeans", label: "Pants & Jeans" },
-  { href: "/lookbook", label: "Lookbook" },
-] as const;
+];
 
 export const secondaryNav = [
   { href: "/about", label: "About" },

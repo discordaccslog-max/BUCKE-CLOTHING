@@ -15,6 +15,8 @@ export interface Category {
   /** One-line editorial description used on tiles and category pages. */
   description: string;
   image: ProductImage;
+  /** Every product in the category is sold out: shown, but not linked. */
+  soldOut: boolean;
 }
 
 export interface ProductImage {
