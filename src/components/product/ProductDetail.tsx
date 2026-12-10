@@ -89,11 +89,13 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
 
       <div className="mx-auto w-full max-w-xl space-y-6 md:mx-0">
         {summary && (
-          <a href="#reviews-product" className="flex flex-wrap items-center gap-2 text-sm">
+          /* Not a link while the reviews section is hidden: #reviews-product
+             has nothing to jump to. Restore the <a> with the section. */
+          <div className="flex flex-wrap items-center gap-2 text-sm">
             <Stars rating={summary.rating} className="text-base" />
             <span className="font-semibold">{summary.rating.toFixed(1)} / 5</span>
             <PlatformLogo platform={summary.platform} />
-          </a>
+          </div>
         )}
 
         <h1 className="text-4xl leading-[1.05] font-bold tracking-tight md:text-5xl">{product.name}</h1>

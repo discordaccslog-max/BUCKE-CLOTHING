@@ -6,7 +6,7 @@ import { Hero } from "@/components/home/Hero";
 import { Newsletter } from "@/components/home/Newsletter";
 import { ProductCard } from "@/components/product/ProductCard";
 import { ProductRail, RAIL_ITEM_CLASS, RAIL_SIZES } from "@/components/product/ProductRail";
-import { ReviewsSection } from "@/components/reviews/ReviewsSection";
+// import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { getCategories, getNewArrivals, getProductsBySlugs } from "@/lib/products";
 
 /** Pieces worn in the featured look, in caption order. */
@@ -43,7 +43,8 @@ export default async function HomePage() {
           </li>
         ))}
       </ProductRail>
-      <ReviewsSection variant="home" />
+      {/* Reviews section hidden for now; uncomment to bring it back. */}
+      {/* <ReviewsSection variant="home" /> */}
       <Newsletter />
     </>
   );

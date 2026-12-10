@@ -5,7 +5,7 @@ import { ProductCard } from "@/components/product/ProductCard";
 import { ProductDetail } from "@/components/product/ProductDetail";
 import { ProductRail, RAIL_ITEM_CLASS, RAIL_SIZES } from "@/components/product/ProductRail";
 import { ProductSkeleton } from "@/components/product/ProductSkeleton";
-import { ReviewsSection } from "@/components/reviews/ReviewsSection";
+// import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { getCategory, getProduct, getProductSlugs, getRelatedProducts } from "@/lib/products";
 import { getReviewSummary } from "@/lib/reviews";
 import { site } from "@/lib/site";
@@ -78,10 +78,11 @@ async function ProductContent({ params }: Pick<PageProps<"/product/[slug]">, "pa
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\u003c") }}
       />
       <ProductDetail product={product} summary={summary} />
+      {/* Reviews section hidden for now; uncomment to bring it back.
       <div className="border-t border-black/10">
-        {/* Same reviews on every product page: no productSlug, so the order never changes. */}
         <ReviewsSection variant="product" />
       </div>
+      */}
       {related.length > 0 && (
         <div className="border-t border-black/10">
           <ProductRail eyebrow="More from Bucke" title="You may also like">
