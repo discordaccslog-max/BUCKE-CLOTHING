@@ -13,7 +13,7 @@ export const CATEGORIES_ID = "categories";
  * Update both halves together once this date has passed.
  */
 const RESTOCK_ISO = "2027-01-03";
-const RESTOCK_LABEL = "Jan 3, 2027";
+const RESTOCK_LABEL = "January 3, 2027";
 
 /** Editorial four-up of the categories, one row at a time as the viewport allows. */
 export function CategoryGrid({ categories }: { categories: Category[] }) {
@@ -31,23 +31,20 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
             <br /> category.
           </h2>
         </div>
-        {/* Ink block: the notice has to hold its own beside display type this
-            heavy, so it carries weight rather than sitting in the margin. */}
+        {/* Set as type, not a panel: the date carries the emphasis. */}
         <div className="md:col-span-5 md:col-start-8">
-          <div className="bg-ink p-6 text-bone md:p-7">
-            <p className="text-base leading-relaxed text-pretty md:text-lg">
-              Orders came in faster than we can cut them, so stock is thin and a lot of sizes have
-              gone. Sorry about that.
-            </p>
-            <div className="mt-6 border-t border-bone/20 pt-5">
-              <p className="type-label text-accent-light">Sold-out sizes return</p>
-              <time
-                dateTime={RESTOCK_ISO}
-                className="type-display mt-2 block text-display-md leading-none uppercase"
-              >
-                {RESTOCK_LABEL}
-              </time>
-            </div>
+          <p className="max-w-md text-base leading-relaxed text-pretty text-ink md:text-lg">
+            We&rsquo;re currently experiencing a high volume of orders &mdash; we apologize for stock
+            being limited.
+          </p>
+          <div className="mt-5 border-t border-ink/15 pt-5">
+            <p className="text-sm text-grey-600">Next restock on current sold-out items</p>
+            <time
+              dateTime={RESTOCK_ISO}
+              className="type-display mt-1.5 block text-2xl leading-none md:text-3xl"
+            >
+              {RESTOCK_LABEL}
+            </time>
           </div>
         </div>
       </Reveal>
