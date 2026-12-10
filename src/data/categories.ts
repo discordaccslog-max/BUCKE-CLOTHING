@@ -8,7 +8,7 @@ export const categories: Omit<Category, "image">[] = [
   {
     slug: "hoodies",
     name: "Hoodies",
-    description: "Pullovers and zip-ups: airbrush, camo, patchwork and rhinestone.",
+    description: "Pullovers and zip-ups: camo, patchwork, waffle and washed fleece.",
   },
   {
     slug: "longsleeves",
@@ -23,6 +23,6 @@ export const categories: Omit<Category, "image">[] = [
   {
     slug: "pants-jeans",
     name: "Pants & Jeans",
-    description: "Wide-leg denim in acid washes, crystals, studs and prints.",
+    description: "Selvedge, repaired and baggy denim in raw and washed indigo.",
   },
 ];

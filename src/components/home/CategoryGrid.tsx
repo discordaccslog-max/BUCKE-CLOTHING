@@ -7,6 +7,14 @@ import type { Category } from "@/types/product";
 
 export const CATEGORIES_ID = "categories";
 
+/**
+ * Announced restock date for sold-out sizes. A fixed date, not a calculation:
+ * it is a promise the shop has made, so it changes only when the shop says so.
+ * Update both halves together once this date has passed.
+ */
+const RESTOCK_ISO = "2027-01-03";
+const RESTOCK_LABEL = "January 3, 2027";
+
 /** Editorial four-up of the categories, one row at a time as the viewport allows. */
 export function CategoryGrid({ categories }: { categories: Category[] }) {
   return (
@@ -23,9 +31,17 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
             <br /> category.
           </h2>
         </div>
-        <p className="max-w-sm text-base text-grey-600 md:col-span-4 md:col-start-9 md:text-lg">
-          Hoodies, longsleeves, shirts and denim. Loud graphics, washed fabrics, wide cuts.
-        </p>
+        <div className="md:col-span-4 md:col-start-9">
+          <p className="type-label text-accent">Restock</p>
+          <p className="mt-3 max-w-sm text-base text-balance text-grey-600 md:text-lg">
+            Orders are running ahead of what we can cut, so some sizes have gone. Sorry about that —
+            everything currently sold out comes back on{" "}
+            <time dateTime={RESTOCK_ISO} className="font-semibold whitespace-nowrap text-ink">
+              {RESTOCK_LABEL}
+            </time>
+            .
+          </p>
+        </div>
       </Reveal>
 
       <ul className="mt-14 grid grid-cols-1 gap-x-5 gap-y-12 md:mt-20 md:grid-cols-2 md:gap-y-16 xl:grid-cols-4">
