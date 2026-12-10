@@ -509,13 +509,13 @@ export const products: Product[] = [
     "featuredRank": 11
   },
   {
-    "id": "bunny-alex-crystal-wash-jeans",
-    "slug": "bunny-alex-crystal-wash-jeans",
-    "name": "Bunny & Alex Crystal Wash Jeans",
+    "id": "camo-baggy-jeans",
+    "slug": "camo-baggy-jeans",
+    "name": "Camo Baggy Jeans",
     "category": "pants-jeans",
-    "price": 2299,
+    "price": 2499,
     "currency": "USD",
-    "description": "Wide-leg baggy jeans with a marbled bleach wash and crystal studs scattered from the waist down. Available in a light ice wash or a dark indigo wash. A relaxed, oversized silhouette with sparkle that catches the light as you move.",
+    "description": "All-over camo print baggy jeans with a relaxed wide-leg fit and orange hardware details.",
     "details": [],
     "sizes": [
       "XXS",
@@ -529,26 +529,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Light Wash",
-        "slug": "light-wash",
-        "swatch": "#b9c6d2",
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/bunny-alex-crystal-wash-jeans/front.webp",
-            "alt": "Bunny Alex Crystal Wash Jeans",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Dark Wash",
-        "slug": "dark-wash",
-        "swatch": "#2c3546",
-        "images": [
-          {
-            "src": "/products/bunny-alex-crystal-wash-jeans/front.webp",
-            "alt": "Bunny Alex Crystal Wash Jeans",
+            "src": "/products/camo-baggy-jeans/front.webp",
+            "alt": "Camo Baggy Jeans",
             "width": 1200,
             "height": 1200
           }
@@ -556,7 +543,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-12-10",
     "featuredRank": 12
   },
   {
@@ -674,13 +661,14 @@ export const products: Product[] = [
     "featuredRank": 15
   },
   {
-    "id": "spray-paint-jeans",
-    "slug": "spray-paint-jeans",
-    "name": "Spray Paint Jeans",
+    "id": "slub-repaired-denim-dirty-wash",
+    "slug": "slub-repaired-denim-dirty-wash",
+    "name": "Slub Repaired Denim",
     "category": "pants-jeans",
     "price": 3299,
+    "compareAtPrice": 10600,
     "currency": "USD",
-    "description": "Wide-leg jeans in a heavy grey acid wash, hit with hot-pink graffiti spray paint down both legs and white paint flecks throughout. Ripped knee and thigh distressing adds to the worn-in look. Five-pocket build with a relaxed, baggy fit.",
+    "description": "Slub Repaired Denim in dirty wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -694,21 +682,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/spray-paint-jeans/front.webp",
-            "alt": "Spray Paint Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8107.png",
+            "alt": "Slub Repaired Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8109.png",
+            "alt": "Slub Repaired Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02327_copy.jpg",
+            "alt": "Slub Repaired Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-23",
     "featuredRank": 16
   },
   {
@@ -826,13 +826,14 @@ export const products: Product[] = [
     "featuredRank": 19
   },
   {
-    "id": "rhinestone-jeans",
-    "slug": "rhinestone-jeans",
-    "name": "Rhinestone Jeans",
+    "id": "zc27209-repaired-claw-mark-denim",
+    "slug": "zc27209-repaired-claw-mark-denim",
+    "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 2799,
+    "price": 2299,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Dark indigo wide-leg jeans with a rhinestone-studded design on the back pocket and contrast stitching. Five-pocket build with a relaxed, baggy fit. Clean from the front, a statement from behind.",
+    "description": "Clawmark Denim in repaired coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -846,21 +847,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Repaired Coal",
+        "slug": "repaired-coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/rhinestone-jeans/front.webp",
-            "alt": "Rhinestone Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4627.png",
+            "alt": "Clawmark Denim, Repaired Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4628.png",
+            "alt": "Clawmark Denim, Repaired Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00888_copy_c932920e-0fef-46f4-a3df-95b4d583322f.jpg",
+            "alt": "Clawmark Denim, Repaired Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-10-20",
     "featuredRank": 20
   },
   {
@@ -978,13 +991,14 @@ export const products: Product[] = [
     "featuredRank": 23
   },
   {
-    "id": "starburst-rhinestone-denim-shorts",
-    "slug": "starburst-rhinestone-denim-shorts",
-    "name": "Starburst Rhinestone Denim Shorts",
+    "id": "clawmark-denim-dark-wash",
+    "slug": "clawmark-denim-dark-wash",
+    "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 3000,
+    "price": 2999,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Vintage mid-wash denim shorts with hand-set rhinestone starbursts spraying down both front panels. Relaxed, baggy fit with a five-pocket build.",
+    "description": "Clawmark Denim in dark wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -998,13 +1012,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Dark Wash",
+        "slug": "dark-wash",
+        "swatch": "#2c3546",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0773/2369/8223/files/noirix-starburst-rhinestone-shorts.jpg",
-            "alt": "Starburst Rhinestone Denim Shorts",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_3ca9d1e5-1fd5-4393-b502-721f340619f9.png",
+            "alt": "Clawmark Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_be750ce2-b9fc-4476-8671-cbfa7fbe0335.png",
+            "alt": "Clawmark Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_e028d223-008f-4cc0-aa67-34ad5cba7744.png",
+            "alt": "Clawmark Denim, Dark Wash",
             "width": 1000,
             "height": 1000
           }
@@ -1012,7 +1038,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-06-22",
     "featuredRank": 24
   },
   {
@@ -1130,13 +1156,14 @@ export const products: Product[] = [
     "featuredRank": 27
   },
   {
-    "id": "flame-denim-pink-acid-wash",
-    "slug": "flame-denim-pink-acid-wash",
-    "name": "Flame Denim",
+    "id": "clawmark-denim-repaired-light-wash",
+    "slug": "clawmark-denim-repaired-light-wash",
+    "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 2999,
+    "price": 2099,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Wide-leg baggy jeans in a pink and sand acid wash, with gothic flame lettering printed down the back of both legs. A loud, washed-out pair made to be the focal point of the fit.",
+    "description": "Clawmark Denim in repaired light wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1150,21 +1177,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Pink Acid Wash",
-        "slug": "pink-acid-wash",
-        "swatch": "#d58a92",
+        "name": "Repaired Light Wash",
+        "slug": "repaired-light-wash",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/flame-denim-pink-acid-wash/front.webp",
-            "alt": "Flame Denim Pink Acid Wash",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_1fb7c778-128e-493f-863d-c0a2373ac027.png",
+            "alt": "Clawmark Denim, Repaired Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e95a2c98-90bd-4a8e-8bf0-6f47ae8aeab9.png",
+            "alt": "Clawmark Denim, Repaired Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02422_copy.jpg",
+            "alt": "Clawmark Denim, Repaired Light Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-06-22",
     "featuredRank": 28
   },
   {
@@ -1282,13 +1321,14 @@ export const products: Product[] = [
     "featuredRank": 31
   },
   {
-    "id": "snake-denim-teal-python",
-    "slug": "snake-denim-teal-python",
-    "name": "Snake Denim",
+    "id": "handmedown-denim-coal",
+    "slug": "handmedown-denim-coal",
+    "name": "Handmedown Denim",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 2599,
+    "compareAtPrice": 18800,
     "currency": "USD",
-    "description": "Straight-to-flare jeans in washed teal denim with an all-over faded python print. Five-pocket build. A standout alternative to classic blue denim that pairs well with black or white tops.",
+    "description": "Handmedown Denim in distressed coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1302,21 +1342,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Teal Python",
-        "slug": "teal-python",
-        "swatch": "#2f6363",
+        "name": "Distressed Coal",
+        "slug": "distressed-coal",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/snake-denim-teal-python/front.webp",
-            "alt": "Snake Denim Teal Python",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4644.png",
+            "alt": "Handmedown Denim, Distressed Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4645.png",
+            "alt": "Handmedown Denim, Distressed Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00062_copy_81ba615c-33b8-4a06-94ce-5dc54cee86e5.jpg",
+            "alt": "Handmedown Denim, Distressed Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-10-20",
     "featuredRank": 32
   },
   {
@@ -1434,13 +1486,14 @@ export const products: Product[] = [
     "featuredRank": 35
   },
   {
-    "id": "saint-studded-denim-washed-tan",
-    "slug": "saint-studded-denim-washed-tan",
-    "name": "Saint Studded Denim",
+    "id": "zc28687-seamed-denim-dirty-blue",
+    "slug": "zc28687-seamed-denim-dirty-blue",
+    "name": "Biker Denim",
     "category": "pants-jeans",
     "price": 3499,
+    "compareAtPrice": 9800,
     "currency": "USD",
-    "description": "Wide-leg jeans in a heavily washed tan and black marble finish, with spray-painted SAINT lettering and an S emblem. Raw rips and silver studs are scattered down both legs. A heavy-hitting statement pair.",
+    "description": "Biker Denim in dirty wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1454,21 +1507,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Tan",
-        "slug": "washed-tan",
-        "swatch": "#8a6f4a",
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/saint-studded-denim-washed-tan/front.webp",
-            "alt": "Saint Studded Denim Washed Tan",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4650.png",
+            "alt": "Biker Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4653.png",
+            "alt": "Biker Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01103_copy.jpg",
+            "alt": "Biker Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-10-20",
     "featuredRank": 36
   },
   {
@@ -1586,13 +1651,14 @@ export const products: Product[] = [
     "featuredRank": 39
   },
   {
-    "id": "saint-faded-jeans",
-    "slug": "saint-faded-jeans",
-    "name": "Saint Faded Jeans",
+    "id": "zc27481-handmedown-denim-dark-blue",
+    "slug": "zc27481-handmedown-denim-dark-blue",
+    "name": "Handmedown Denim",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 2599,
+    "compareAtPrice": 18800,
     "currency": "USD",
-    "description": "Heavily acid-washed wide-leg jeans with raised script embroidery, a \"23\" varsity patch, distressed patchwork and stitched text down the leg. Relaxed baggy fit, loaded with detail from waist to hem.",
+    "description": "Handmedown Denim in distressed dark wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1606,21 +1672,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Distressed Dark Wash",
+        "slug": "distressed-dark-wash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/saint-faded-jeans/front.webp",
-            "alt": "Saint Faded Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4740.png",
+            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4742.png",
+            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02447_copy.jpg",
+            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-10-20",
     "featuredRank": 40
   },
   {
@@ -1738,13 +1816,14 @@ export const products: Product[] = [
     "featuredRank": 43
   },
   {
-    "id": "ggg-patch-denim-jeans",
-    "slug": "ggg-patch-denim-jeans",
-    "name": "GGG Patch Denim Jeans",
+    "id": "handmedown-denim-dirty-wash-copy",
+    "slug": "handmedown-denim-dirty-wash-copy",
+    "name": "Handmedown Denim",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 2499,
+    "compareAtPrice": 18800,
     "currency": "USD",
-    "description": "Light-wash wide-leg jeans with stacked multicolor chenille \"G\" patches down one leg and frayed, distressed hems. A playful, textured detail on an easy everyday wash.",
+    "description": "Handmedown Denim in dirty wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1758,21 +1837,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Dirty Wash",
+        "slug": "dirty-wash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/ggg-patch-denim-jeans/front.webp",
-            "alt": "Ggg Patch Denim Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/30569E11-F501-4AD8-A113-914327D9BFDE.png",
+            "alt": "Handmedown Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1F2B39EB-00EA-4A4C-A467-D216761A4F8C.png",
+            "alt": "Handmedown Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00991_copy_3576cf56-b599-447b-8c5d-3a3e0eb0e11c.jpg",
+            "alt": "Handmedown Denim, Dirty Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-10-21",
     "featuredRank": 44
   },
   {
@@ -1890,13 +1981,14 @@ export const products: Product[] = [
     "featuredRank": 47
   },
   {
-    "id": "embellished-cargo-denim",
-    "slug": "embellished-cargo-denim",
-    "name": "Embellished Cargo Denim",
+    "id": "handmedown-denim-dirty-wash",
+    "slug": "handmedown-denim-dirty-wash",
+    "name": "Handmedown Denim",
     "category": "pants-jeans",
     "price": 2199,
+    "compareAtPrice": 18800,
     "currency": "USD",
-    "description": "Wide-leg cargo jeans in a muddy vintage wash with pearl-studded swirl and starburst embellishments. Raw rips and oversized flap cargo pockets on both legs. Utility meets embellishment in one heavily detailed pair.",
+    "description": "Handmedown Denim in distressed dirty wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1910,21 +2002,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Distressed Dirty Wash",
+        "slug": "distressed-dirty-wash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/embellished-cargo-denim/front.webp",
-            "alt": "Embellished Cargo Denim",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_3efe4d7f-56be-470c-b791-350040fe3237.png",
+            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_4f134a70-53fe-4390-ba9e-7e8961f763a4.png",
+            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_8f1ef3e4-09f1-423a-806a-7d1045d8212c.png",
+            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-06-22",
     "featuredRank": 48
   },
   {
@@ -2042,13 +2146,14 @@ export const products: Product[] = [
     "featuredRank": 51
   },
   {
-    "id": "painters-cargo-pants",
-    "slug": "painters-cargo-pants",
-    "name": "Painter's Cargo Pants",
+    "id": "japanese-selvedge-slub-denim-coal",
+    "slug": "japanese-selvedge-slub-denim-coal",
+    "name": "Japanese Selvedge Slub Denim",
     "category": "pants-jeans",
-    "price": 2399,
+    "price": 3199,
+    "compareAtPrice": 17600,
     "currency": "USD",
-    "description": "Wide-leg cargo pants in a crackled, paint-splattered wash of red, yellow and blue over sand. Raw rips and oversized flap cargo pockets complete the workwear-inspired look.",
+    "description": "Japanese Selvedge Slub Denim in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2062,21 +2167,21 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/painters-cargo-pants/front.webp",
-            "alt": "Painters Cargo Pants",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02648_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2025-05-06",
     "featuredRank": 52
   },
   {
@@ -2194,13 +2299,14 @@ export const products: Product[] = [
     "featuredRank": 55
   },
   {
-    "id": "saints-leopard-jeans",
-    "slug": "saints-leopard-jeans",
-    "name": "Saints Leopard Jeans",
+    "id": "clawmark-denim-coal",
+    "slug": "clawmark-denim-coal",
+    "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 3399,
+    "price": 3099,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Straight-leg jeans in washed leopard-print denim with distressed SAINTS appliqué lettering across the front. A patched, paint-streaked knee, a printed label patch, studded seams and raw hems pile on the detail.",
+    "description": "Clawmark Denim in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2214,21 +2320,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/saints-leopard-jeans/front.webp",
-            "alt": "Saints Leopard Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_92bc5763-e18e-414c-9d75-ee75dd7c2c6f.png",
+            "alt": "Clawmark Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_5397b413-3ad2-4849-8278-9a604a10b2f9.png",
+            "alt": "Clawmark Denim, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02475_copy.jpg",
+            "alt": "Clawmark Denim, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-06-22",
     "featuredRank": 56
   },
   {
@@ -2346,13 +2464,14 @@ export const products: Product[] = [
     "featuredRank": 59
   },
   {
-    "id": "camo-graffiti-jeans",
-    "slug": "camo-graffiti-jeans",
-    "name": "Camo Graffiti Jeans",
+    "id": "slub-repaired-denim-light-wash",
+    "slug": "slub-repaired-denim-light-wash",
+    "name": "Slub Repaired Denim",
     "category": "pants-jeans",
-    "price": 2299,
+    "price": 3399,
+    "compareAtPrice": 10600,
     "currency": "USD",
-    "description": "Wide-leg jeans in washed woodland camo denim with tonal script embroidery down the side seam and a red GALLERY patch. Finished with a stitched star on the leg, button fly, a ripped knee and raw frayed hems.",
+    "description": "Slub Repaired Denim in light wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2366,21 +2485,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
         "images": [
           {
-            "src": "/products/camo-graffiti-jeans/front.webp",
-            "alt": "Camo Graffiti Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/20260821144805_28_16.png",
+            "alt": "Slub Repaired Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8187.png",
+            "alt": "Slub Repaired Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02290_copy.jpg",
+            "alt": "Slub Repaired Denim, Light Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-23",
     "featuredRank": 60
   },
   {
@@ -2498,13 +2629,14 @@ export const products: Product[] = [
     "featuredRank": 63
   },
   {
-    "id": "text-graphic-jeans",
-    "slug": "text-graphic-jeans",
-    "name": "Text Graphic Jeans",
+    "id": "japanese-selvedge-slub-denim-jet-black",
+    "slug": "japanese-selvedge-slub-denim-jet-black",
+    "name": "Japanese Selvedge Slub Denim",
     "category": "pants-jeans",
-    "price": 3399,
+    "price": 3199,
+    "compareAtPrice": 17600,
     "currency": "USD",
-    "description": "Black wide-leg jeans covered in multicolor printed text in pink, yellow, green and blue across the back and down the legs. Relaxed, baggy fit. Pair with a simple black tee and let the denim do the talking.",
+    "description": "Japanese Selvedge Slub Denim in jet black. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2518,21 +2650,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Jet Black",
+        "slug": "jet-black",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/text-graphic-jeans/front.webp",
-            "alt": "Text Graphic Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02677_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02682_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02679_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2025-05-06",
     "featuredRank": 64
   },
   {
@@ -2650,13 +2794,14 @@ export const products: Product[] = [
     "featuredRank": 67
   },
   {
-    "id": "patchwork-jeans",
-    "slug": "patchwork-jeans",
-    "name": "Patchwork Jeans - Vintage Wash",
+    "id": "japanese-selvedge-slub-denim-indigo",
+    "slug": "japanese-selvedge-slub-denim-indigo",
+    "name": "Japanese Selvedge Slub Denim",
     "category": "pants-jeans",
-    "price": 3299,
+    "price": 3099,
+    "compareAtPrice": 17600,
     "currency": "USD",
-    "description": "Vintage-wash wide-leg jeans with a studded script appliqué across the front and a drawstring waist. Racing-style patches run down both legs: stars, a 14, USA plates and more.",
+    "description": "Japanese Selvedge Slub Denim in indigo. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2670,21 +2815,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Indigo",
+        "slug": "indigo",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/patchwork-jeans/front.webp",
-            "alt": "Patchwork Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02665_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02670_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04660_copy_c0e9dd81-8d98-444b-abd8-807fcfe2e3a4.jpg",
+            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2025-05-06",
     "featuredRank": 68
   },
   {
@@ -2802,13 +2959,14 @@ export const products: Product[] = [
     "featuredRank": 71
   },
   {
-    "id": "distressed-baggy-jeans",
-    "slug": "distressed-baggy-jeans",
-    "name": "Distressed Baggy Jeans",
+    "id": "j-shaped-selvedge-denim-zc27210",
+    "slug": "j-shaped-selvedge-denim-zc27210",
+    "name": "Japanese Selvedge Clawmark Denim",
     "category": "pants-jeans",
-    "price": 2099,
+    "price": 3399,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Light-wash baggy jeans with intentional rips and distressing throughout for a raw streetwear look. An easy go-to pair that works with any graphic tee or hoodie.",
+    "description": "Japanese Selvedge Clawmark Denim in jet black. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2822,21 +2980,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Jet Black",
+        "slug": "jet-black",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/distressed-baggy-jeans/front.webp",
-            "alt": "Distressed Baggy Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_a0222c06-29c3-4c1c-a200-38b6e8781271.png",
+            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2.png",
+            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/3.png",
+            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-08-19",
     "featuredRank": 72
   },
   {
@@ -2954,13 +3124,14 @@ export const products: Product[] = [
     "featuredRank": 75
   },
   {
-    "id": "patchwork-jeans-light-blue",
-    "slug": "patchwork-jeans-light-blue",
-    "name": "Patchwork Jeans - Light Blue",
+    "id": "flared-bootcut-coated-denim-waxed-noir",
+    "slug": "flared-bootcut-coated-denim-waxed-noir",
+    "name": "Flared Bootcut Coated Denim",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 3099,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Light blue baggy jeans with patchwork detailing and a badge graphic on the back pocket. A relaxed everyday pair with just enough detail.",
+    "description": "Flared Bootcut Coated Denim in waxed noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2974,21 +3145,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Waxed Noir",
+        "slug": "waxed-noir",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/patchwork-jeans-light-blue/front.webp",
-            "alt": "Patchwork Jeans Light Blue",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_bff8468e-b73a-42c8-82db-7f5a1bbda513.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_1496a1f6-887c-4c5c-8b38-2a36e304878a.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04764_copy_02d04e2e-af65-43e3-83e9-8792a99bd440.jpg",
+            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-07",
     "featuredRank": 76
   },
   {
@@ -3106,13 +3289,14 @@ export const products: Product[] = [
     "featuredRank": 79
   },
   {
-    "id": "floral-pocket-jeans",
-    "slug": "floral-pocket-jeans",
-    "name": "Floral Pocket Jeans",
+    "id": "repaired-denim-dark-wash",
+    "slug": "repaired-denim-dark-wash",
+    "name": "Repaired Denim",
     "category": "pants-jeans",
     "price": 3299,
+    "compareAtPrice": 10600,
     "currency": "USD",
-    "description": "Dark navy baggy jeans with an oversized cherry blossom embroidery panel running down one leg. An eye-catching detail on a classic dark wash.",
+    "description": "Repaired Denim in dark wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3126,21 +3310,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Dark Wash",
+        "slug": "dark-wash",
+        "swatch": "#2c3546",
         "images": [
           {
-            "src": "/products/floral-pocket-jeans/front.webp",
-            "alt": "Floral Pocket Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8194.png",
+            "alt": "Repaired Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8198.png",
+            "alt": "Repaired Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02365_copy.jpg",
+            "alt": "Repaired Denim, Dark Wash",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-23",
     "featuredRank": 80
   },
   {
@@ -3320,13 +3516,14 @@ export const products: Product[] = [
     "featuredRank": 83
   },
   {
-    "id": "faded-baggy-jeans",
-    "slug": "faded-baggy-jeans",
-    "name": "Faded Baggy Jeans",
+    "id": "flared-bootcut-coated-denim-waxed-blue",
+    "slug": "flared-bootcut-coated-denim-waxed-blue",
+    "name": "Flared Bootcut Coated Denim",
     "category": "pants-jeans",
-    "price": 2999,
+    "price": 3099,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Black baggy jeans with a washed-out, faded finish and a relaxed fit throughout. An easy everyday base for louder graphic tops.",
+    "description": "Flared Bootcut Coated Denim in waxed blue. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3340,21 +3537,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Waxed Blue",
+        "slug": "waxed-blue",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/faded-baggy-jeans/front.webp",
-            "alt": "Faded Baggy Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_e9279d3c-5d32-470d-91f9-939e87ab54e8.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_69a589d1-1d4e-4a95-80ea-99ee1d642299.png",
+            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04746_copy_2d5aa0ed-8b90-459b-8c03-25087541aa1e.jpg",
+            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-07",
     "featuredRank": 84
   },
   {
@@ -3434,13 +3643,14 @@ export const products: Product[] = [
     "featuredRank": 86
   },
   {
-    "id": "cargo-baggy-jeans",
-    "slug": "cargo-baggy-jeans",
-    "name": "Cargo Baggy Jeans",
+    "id": "japanese-selvedge-slub-double-knees-jet-black",
+    "slug": "japanese-selvedge-slub-double-knees-jet-black",
+    "name": "Japanese Selvedge Slub Double Knees",
     "category": "pants-jeans",
-    "price": 2199,
+    "price": 2499,
+    "compareAtPrice": 18200,
     "currency": "USD",
-    "description": "Dark olive baggy cargo jeans with utility pockets and a relaxed wide-leg fit. A practical everyday cargo with plenty of room.",
+    "description": "Japanese Selvedge Slub Double Knees in jet black. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3454,21 +3664,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Jet Black",
+        "slug": "jet-black",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/cargo-baggy-jeans/front.webp",
-            "alt": "Cargo Baggy Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02526_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02532_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02527_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2025-05-06",
     "featuredRank": 87
   },
   {
@@ -3548,13 +3770,14 @@ export const products: Product[] = [
     "featuredRank": 89
   },
   {
-    "id": "tiger-embroidery-jeans",
-    "slug": "tiger-embroidery-jeans",
-    "name": "Tiger Embroidery Jeans",
+    "id": "japanese-selvedge-slub-double-knees-indigo",
+    "slug": "japanese-selvedge-slub-double-knees-indigo",
+    "name": "Japanese Selvedge Slub Double Knees",
     "category": "pants-jeans",
-    "price": 2899,
+    "price": 3499,
+    "compareAtPrice": 18200,
     "currency": "USD",
-    "description": "Dark indigo wide-leg jeans with a large embroidered tiger leaping through clouds on one leg and gold bamboo stalks climbing the other. Red brocade pocket facings and an embroidered patch at the waist finish the look.",
+    "description": "Japanese Selvedge Slub Double Knees in indigo. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3568,21 +3791,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Indigo",
+        "slug": "indigo",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/tiger-embroidery-jeans/front.webp",
-            "alt": "Tiger Embroidery Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02517_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02523_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02518_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2025-05-06",
     "featuredRank": 90
   },
   {
@@ -3662,13 +3897,14 @@ export const products: Product[] = [
     "featuredRank": 92
   },
   {
-    "id": "rhinestone-wash-jeans",
-    "slug": "rhinestone-wash-jeans",
-    "name": "Rhinestone Wash Jeans",
+    "id": "slim-bootcut-coated-denim-waxed-noir",
+    "slug": "slim-bootcut-coated-denim-waxed-noir",
+    "name": "Slim Bootcut Coated Denim",
     "category": "pants-jeans",
-    "price": 2799,
+    "price": 2099,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Grey acid-washed baggy jeans with rhinestone and crystal detailing throughout. A relaxed fit with plenty of sparkle.",
+    "description": "Slim Bootcut Coated Denim in waxed noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3682,21 +3918,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Waxed Noir",
+        "slug": "waxed-noir",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/rhinestone-wash-jeans/front.webp",
-            "alt": "Rhinestone Wash Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_feb28baa-1bc8-46eb-95e1-24d5b23841de.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_d30d445e-f323-4eec-b806-62c5c30f36f6.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04764_copy_e79569fc-8134-473f-8f2d-5e53bf299aa2.jpg",
+            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-07",
     "featuredRank": 93
   },
   {
@@ -3738,13 +3986,14 @@ export const products: Product[] = [
     "featuredRank": 94
   },
   {
-    "id": "camo-baggy-jeans",
-    "slug": "camo-baggy-jeans",
-    "name": "Camo Baggy Jeans",
+    "id": "japanese-selvedge-slim-bootcut-denim-noir",
+    "slug": "japanese-selvedge-slim-bootcut-denim-noir",
+    "name": "Japanese Selvedge Slim Bootcut Denim",
     "category": "pants-jeans",
-    "price": 2499,
+    "price": 2399,
+    "compareAtPrice": 12800,
     "currency": "USD",
-    "description": "All-over camo print baggy jeans with a relaxed wide-leg fit and orange hardware details.",
+    "description": "Japanese Selvedge Slim Bootcut Denim in jet black. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3758,21 +4007,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Jet Black",
+        "slug": "jet-black",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-baggy-jeans/front.webp",
-            "alt": "Camo Baggy Jeans",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_42768a22-9489-4627-8ccc-1a3be05838dd.png",
+            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_2481767b-d393-4a15-b146-55be044185a4.png",
+            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04649_copy_3f4f4b08-eda5-45da-8b92-b88549167c26.jpg",
+            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-10",
+    "releasedAt": "2026-09-07",
     "featuredRank": 95
   },
   {
@@ -3918,14 +4179,14 @@ export const products: Product[] = [
     "featuredRank": 96
   },
   {
-    "id": "slub-repaired-denim-dirty-wash",
-    "slug": "slub-repaired-denim-dirty-wash",
-    "name": "Slub Repaired Denim",
+    "id": "japanese-selvedge-slub-double-knees-coal",
+    "slug": "japanese-selvedge-slub-double-knees-coal",
+    "name": "Japanese Selvedge Slub Double Knees",
     "category": "pants-jeans",
-    "price": 3299,
-    "compareAtPrice": 10600,
+    "price": 2199,
+    "compareAtPrice": 18200,
     "currency": "USD",
-    "description": "Slub Repaired Denim in dirty wash. Imported from the Ditch denim collection.",
+    "description": "Japanese Selvedge Slub Double Knees in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3939,25 +4200,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Dirty Wash",
-        "slug": "dirty-wash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8107.png",
-            "alt": "Slub Repaired Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/COAL_SELVEDGE_SLUB.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8109.png",
-            "alt": "Slub Repaired Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02498_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02327_copy.jpg",
-            "alt": "Slub Repaired Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02494_CONCRETE.jpg",
+            "alt": "Japanese Selvedge Slub Double Knees, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -3965,7 +4226,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-09-23",
+    "releasedAt": "2026-03-31",
     "featuredRank": 97
   },
   {
@@ -4020,14 +4281,14 @@ export const products: Product[] = [
     "featuredRank": 98
   },
   {
-    "id": "zc27209-repaired-claw-mark-denim",
-    "slug": "zc27209-repaired-claw-mark-denim",
-    "name": "Clawmark Denim",
+    "id": "slim-bootcut-coated-denim-waxed-blue",
+    "slug": "slim-bootcut-coated-denim-waxed-blue",
+    "name": "Slim Bootcut Coated Denim",
     "category": "pants-jeans",
-    "price": 2299,
+    "price": 3499,
     "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Clawmark Denim in repaired coal. Imported from the Ditch denim collection.",
+    "description": "Slim Bootcut Coated Denim in waxed blue. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4041,25 +4302,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Repaired Coal",
-        "slug": "repaired-coal",
+        "name": "Waxed Blue",
+        "slug": "waxed-blue",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4627.png",
-            "alt": "Clawmark Denim, Repaired Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_dbe356bb-ac20-4b52-9b58-c6b252a1dccc.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4628.png",
-            "alt": "Clawmark Denim, Repaired Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_3ee68e60-c794-4fcb-8872-85bbe2cf06d3.png",
+            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00888_copy_c932920e-0fef-46f4-a3df-95b4d583322f.jpg",
-            "alt": "Clawmark Denim, Repaired Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04757_copy_4ecbaf77-8909-436a-a51c-ef004cff6245.jpg",
+            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
             "width": 1000,
             "height": 1000
           }
@@ -4067,7 +4328,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-20",
+    "releasedAt": "2026-09-07",
     "featuredRank": 99
   },
   {
@@ -4122,14 +4383,14 @@ export const products: Product[] = [
     "featuredRank": 100
   },
   {
-    "id": "clawmark-denim-dark-wash",
-    "slug": "clawmark-denim-dark-wash",
-    "name": "Clawmark Denim",
+    "id": "straight-legged-dark-blue-denim-zc26939",
+    "slug": "straight-legged-dark-blue-denim-zc26939",
+    "name": "Core Denim",
     "category": "pants-jeans",
-    "price": 2999,
-    "compareAtPrice": 13800,
+    "price": 3099,
+    "compareAtPrice": 8400,
     "currency": "USD",
-    "description": "Clawmark Denim in dark wash. Imported from the Ditch denim collection.",
+    "description": "Core Denim in dark wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4148,20 +4409,20 @@ export const products: Product[] = [
         "swatch": "#2c3546",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_3ca9d1e5-1fd5-4393-b502-721f340619f9.png",
-            "alt": "Clawmark Denim, Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_de5962f6-30c0-400e-be72-27f8bf4c2ad0.png",
+            "alt": "Core Denim, Dark Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_be750ce2-b9fc-4476-8671-cbfa7fbe0335.png",
-            "alt": "Clawmark Denim, Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_126e36c9-02f9-4cf6-b2c3-8dc22fe60b98.png",
+            "alt": "Core Denim, Dark Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_e028d223-008f-4cc0-aa67-34ad5cba7744.png",
-            "alt": "Clawmark Denim, Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02237_copy.jpg",
+            "alt": "Core Denim, Dark Wash",
             "width": 1000,
             "height": 1000
           }
@@ -4169,7 +4430,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-06-22",
+    "releasedAt": "2026-08-21",
     "featuredRank": 101
   },
   {
@@ -4224,14 +4485,14 @@ export const products: Product[] = [
     "featuredRank": 102
   },
   {
-    "id": "clawmark-denim-repaired-light-wash",
-    "slug": "clawmark-denim-repaired-light-wash",
-    "name": "Clawmark Denim",
+    "id": "straight-legged-light-blue-denim-zc27899",
+    "slug": "straight-legged-light-blue-denim-zc27899",
+    "name": "Core Denim",
     "category": "pants-jeans",
-    "price": 2099,
-    "compareAtPrice": 13800,
+    "price": 3399,
+    "compareAtPrice": 8400,
     "currency": "USD",
-    "description": "Clawmark Denim in repaired light wash. Imported from the Ditch denim collection.",
+    "description": "Core Denim in light wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4245,25 +4506,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Repaired Light Wash",
-        "slug": "repaired-light-wash",
-        "swatch": "#bdb6ab",
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_1fb7c778-128e-493f-863d-c0a2373ac027.png",
-            "alt": "Clawmark Denim, Repaired Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_41fc58ff-a4b2-47bc-a934-0d8cdc331562.png",
+            "alt": "Core Denim, Light Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e95a2c98-90bd-4a8e-8bf0-6f47ae8aeab9.png",
-            "alt": "Clawmark Denim, Repaired Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_03ec7c60-7232-4be6-926d-8f5e989982b7.png",
+            "alt": "Core Denim, Light Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02422_copy.jpg",
-            "alt": "Clawmark Denim, Repaired Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02369_copy.jpg",
+            "alt": "Core Denim, Light Wash",
             "width": 1000,
             "height": 1000
           }
@@ -4271,7 +4532,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-06-22",
+    "releasedAt": "2026-08-19",
     "featuredRank": 103
   },
   {
@@ -4326,14 +4587,14 @@ export const products: Product[] = [
     "featuredRank": 104
   },
   {
-    "id": "handmedown-denim-coal",
-    "slug": "handmedown-denim-coal",
-    "name": "Handmedown Denim",
+    "id": "ditch-cargos-navy",
+    "slug": "ditch-cargos-navy",
+    "name": "Denim Cargos",
     "category": "pants-jeans",
-    "price": 2599,
-    "compareAtPrice": 18800,
+    "price": 2399,
+    "compareAtPrice": 7200,
     "currency": "USD",
-    "description": "Handmedown Denim in distressed coal. Imported from the Ditch denim collection.",
+    "description": "Denim Cargos in navy. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4347,25 +4608,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Distressed Coal",
-        "slug": "distressed-coal",
+        "name": "Navy",
+        "slug": "navy",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4644.png",
-            "alt": "Handmedown Denim, Distressed Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4645.png",
-            "alt": "Handmedown Denim, Distressed Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00062_copy_81ba615c-33b8-4a06-94ce-5dc54cee86e5.jpg",
-            "alt": "Handmedown Denim, Distressed Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7516_Concrete.jpg",
+            "alt": "Denim Cargos, Navy",
             "width": 1000,
             "height": 1000
           }
@@ -4373,7 +4622,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-20",
+    "releasedAt": "2026-12-10",
     "featuredRank": 105
   },
   {
@@ -4428,14 +4677,14 @@ export const products: Product[] = [
     "featuredRank": 106
   },
   {
-    "id": "zc28687-seamed-denim-dirty-blue",
-    "slug": "zc28687-seamed-denim-dirty-blue",
-    "name": "Biker Denim",
+    "id": "ditch-cargos-coal",
+    "slug": "ditch-cargos-coal",
+    "name": "Denim Cargos",
     "category": "pants-jeans",
-    "price": 3499,
-    "compareAtPrice": 9800,
+    "price": 2599,
+    "compareAtPrice": 7200,
     "currency": "USD",
-    "description": "Biker Denim in dirty wash. Imported from the Ditch denim collection.",
+    "description": "Denim Cargos in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4449,25 +4698,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Dirty Wash",
-        "slug": "dirty-wash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4650.png",
-            "alt": "Biker Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7621_Concrete.jpg",
+            "alt": "Denim Cargos, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4653.png",
-            "alt": "Biker Denim, Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01103_copy.jpg",
-            "alt": "Biker Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6680_Concrete.jpg",
+            "alt": "Denim Cargos, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -4475,7 +4718,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-20",
+    "releasedAt": "2026-12-10",
     "featuredRank": 107
   },
   {
@@ -4530,14 +4773,14 @@ export const products: Product[] = [
     "featuredRank": 108
   },
   {
-    "id": "zc27481-handmedown-denim-dark-blue",
-    "slug": "zc27481-handmedown-denim-dark-blue",
-    "name": "Handmedown Denim",
+    "id": "basic-denim-blue",
+    "slug": "basic-denim-blue",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 2599,
-    "compareAtPrice": 18800,
+    "price": 3099,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Handmedown Denim in distressed dark wash. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in blue. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4551,25 +4794,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Distressed Dark Wash",
-        "slug": "distressed-dark-wash",
-        "swatch": "#bdb6ab",
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4740.png",
-            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5635_concrete.jpg",
+            "alt": "Basic Denim, Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4742.png",
-            "alt": "Handmedown Denim, Distressed Dark Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02447_copy.jpg",
-            "alt": "Handmedown Denim, Distressed Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5645_concrete.jpg",
+            "alt": "Basic Denim, Blue",
             "width": 1000,
             "height": 1000
           }
@@ -4577,7 +4814,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-20",
+    "releasedAt": "2026-12-10",
     "featuredRank": 109
   },
   {
@@ -4632,14 +4869,14 @@ export const products: Product[] = [
     "featuredRank": 110
   },
   {
-    "id": "handmedown-denim-dirty-wash-copy",
-    "slug": "handmedown-denim-dirty-wash-copy",
-    "name": "Handmedown Denim",
+    "id": "basic-denim-noir",
+    "slug": "basic-denim-noir",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 2499,
-    "compareAtPrice": 18800,
+    "price": 3499,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Handmedown Denim in dirty wash. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4653,25 +4890,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Dirty Wash",
-        "slug": "dirty-wash",
+        "name": "Noir",
+        "slug": "noir",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/30569E11-F501-4AD8-A113-914327D9BFDE.png",
-            "alt": "Handmedown Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5654_concrete.jpg",
+            "alt": "Basic Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1F2B39EB-00EA-4A4C-A467-D216761A4F8C.png",
-            "alt": "Handmedown Denim, Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00991_copy_3576cf56-b599-447b-8c5d-3a3e0eb0e11c.jpg",
-            "alt": "Handmedown Denim, Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5661_concrete.jpg",
+            "alt": "Basic Denim, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -4679,7 +4910,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-21",
+    "releasedAt": "2026-12-10",
     "featuredRank": 111
   },
   {
@@ -4734,14 +4965,14 @@ export const products: Product[] = [
     "featuredRank": 112
   },
   {
-    "id": "handmedown-denim-dirty-wash",
-    "slug": "handmedown-denim-dirty-wash",
-    "name": "Handmedown Denim",
+    "id": "barbed-wire-denim-coal-1",
+    "slug": "barbed-wire-denim-coal-1",
+    "name": "Barbed Wire Denim",
     "category": "pants-jeans",
-    "price": 2199,
-    "compareAtPrice": 18800,
+    "price": 2699,
+    "compareAtPrice": 12600,
     "currency": "USD",
-    "description": "Handmedown Denim in distressed dirty wash. Imported from the Ditch denim collection.",
+    "description": "Barbed Wire Denim in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4755,25 +4986,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Distressed Dirty Wash",
-        "slug": "distressed-dirty-wash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_3efe4d7f-56be-470c-b791-350040fe3237.png",
-            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5886_concrete.jpg",
+            "alt": "Barbed Wire Denim, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_4f134a70-53fe-4390-ba9e-7e8961f763a4.png",
-            "alt": "Handmedown Denim, Distressed Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_8f1ef3e4-09f1-423a-806a-7d1045d8212c.png",
-            "alt": "Handmedown Denim, Distressed Dirty Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5905_concrete.jpg",
+            "alt": "Barbed Wire Denim, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -4781,7 +5006,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-06-22",
+    "releasedAt": "2026-12-10",
     "featuredRank": 113
   },
   {
@@ -4836,14 +5061,14 @@ export const products: Product[] = [
     "featuredRank": 114
   },
   {
-    "id": "japanese-selvedge-slub-denim-coal",
-    "slug": "japanese-selvedge-slub-denim-coal",
-    "name": "Japanese Selvedge Slub Denim",
+    "id": "basic-denim-stone",
+    "slug": "basic-denim-stone",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 3199,
-    "compareAtPrice": 17600,
+    "price": 2499,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Japanese Selvedge Slub Denim in coal. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in stone. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4857,13 +5082,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Stone",
+        "slug": "stone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02648_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5407_concrete.jpg",
+            "alt": "Basic Denim, Stone",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5427_concrete.jpg",
+            "alt": "Basic Denim, Stone",
             "width": 1000,
             "height": 1000
           }
@@ -4871,7 +5102,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2025-05-06",
+    "releasedAt": "2026-12-10",
     "featuredRank": 115
   },
   {
@@ -4926,14 +5157,14 @@ export const products: Product[] = [
     "featuredRank": 116
   },
   {
-    "id": "clawmark-denim-coal",
-    "slug": "clawmark-denim-coal",
-    "name": "Clawmark Denim",
+    "id": "basic-denim-coffee",
+    "slug": "basic-denim-coffee",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 3099,
-    "compareAtPrice": 13800,
+    "price": 2199,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Clawmark Denim in coal. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in mocha. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4947,25 +5178,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Mocha",
+        "slug": "mocha",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_92bc5763-e18e-414c-9d75-ee75dd7c2c6f.png",
-            "alt": "Clawmark Denim, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5456_concrete.jpg",
+            "alt": "Basic Denim, Mocha",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_5397b413-3ad2-4849-8278-9a604a10b2f9.png",
-            "alt": "Clawmark Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02475_copy.jpg",
-            "alt": "Clawmark Denim, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5470_concrete.jpg",
+            "alt": "Basic Denim, Mocha",
             "width": 1000,
             "height": 1000
           }
@@ -4973,7 +5198,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-06-22",
+    "releasedAt": "2026-12-10",
     "featuredRank": 117
   },
   {
@@ -5027,14 +5252,14 @@ export const products: Product[] = [
     "featuredRank": 118
   },
   {
-    "id": "slub-repaired-denim-light-wash",
-    "slug": "slub-repaired-denim-light-wash",
-    "name": "Slub Repaired Denim",
+    "id": "basic-denim-pine",
+    "slug": "basic-denim-pine",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 3399,
-    "compareAtPrice": 10600,
+    "price": 3299,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Slub Repaired Denim in light wash. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in olive. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5048,25 +5273,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Light Wash",
-        "slug": "light-wash",
-        "swatch": "#b9c6d2",
+        "name": "Olive",
+        "slug": "olive",
+        "swatch": "#5f6440",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/20260821144805_28_16.png",
-            "alt": "Slub Repaired Denim, Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5487_concrete.jpg",
+            "alt": "Basic Denim, Olive",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8187.png",
-            "alt": "Slub Repaired Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02290_copy.jpg",
-            "alt": "Slub Repaired Denim, Light Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5501_concrete.jpg",
+            "alt": "Basic Denim, Olive",
             "width": 1000,
             "height": 1000
           }
@@ -5074,7 +5293,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-09-23",
+    "releasedAt": "2026-12-10",
     "featuredRank": 119
   },
   {
@@ -5129,14 +5348,14 @@ export const products: Product[] = [
     "featuredRank": 120
   },
   {
-    "id": "japanese-selvedge-slub-denim-jet-black",
-    "slug": "japanese-selvedge-slub-denim-jet-black",
-    "name": "Japanese Selvedge Slub Denim",
+    "id": "basic-denim-mustard",
+    "slug": "basic-denim-mustard",
+    "name": "Basic Denim",
     "category": "pants-jeans",
-    "price": 3199,
-    "compareAtPrice": 17600,
+    "price": 3399,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Japanese Selvedge Slub Denim in jet black. Imported from the Ditch denim collection.",
+    "description": "Basic Denim in mustard. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5150,25 +5369,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Jet Black",
-        "slug": "jet-black",
+        "name": "Mustard",
+        "slug": "mustard",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02677_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5432_concrete.jpg",
+            "alt": "Basic Denim, Mustard",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02682_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Jet Black",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02679_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5446_concrete.jpg",
+            "alt": "Basic Denim, Mustard",
             "width": 1000,
             "height": 1000
           }
@@ -5176,7 +5389,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2025-05-06",
+    "releasedAt": "2026-12-10",
     "featuredRank": 121
   },
   {
@@ -5231,14 +5444,13 @@ export const products: Product[] = [
     "featuredRank": 122
   },
   {
-    "id": "japanese-selvedge-slub-denim-indigo",
-    "slug": "japanese-selvedge-slub-denim-indigo",
-    "name": "Japanese Selvedge Slub Denim",
+    "id": "baggy-denim-blue",
+    "slug": "baggy-denim-blue",
+    "name": "Baggy Denim",
     "category": "pants-jeans",
-    "price": 3099,
-    "compareAtPrice": 17600,
+    "price": 2999,
     "currency": "USD",
-    "description": "Japanese Selvedge Slub Denim in indigo. Imported from the Ditch denim collection.",
+    "description": "Baggy Denim in blue. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5252,25 +5464,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Indigo",
-        "slug": "indigo",
-        "swatch": "#bdb6ab",
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02665_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4935_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02670_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4938_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04660_copy_c0e9dd81-8d98-444b-abd8-807fcfe2e3a4.jpg",
-            "alt": "Japanese Selvedge Slub Denim, Indigo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4943_concrete.jpg",
+            "alt": "Baggy Denim, Blue",
             "width": 1000,
             "height": 1000
           }
@@ -5278,7 +5490,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2025-05-06",
+    "releasedAt": "2026-12-10",
     "featuredRank": 123
   },
   {
@@ -5333,14 +5545,13 @@ export const products: Product[] = [
     "featuredRank": 124
   },
   {
-    "id": "j-shaped-selvedge-denim-zc27210",
-    "slug": "j-shaped-selvedge-denim-zc27210",
-    "name": "Japanese Selvedge Clawmark Denim",
+    "id": "baggy-denim-noir",
+    "slug": "baggy-denim-noir",
+    "name": "Baggy Denim",
     "category": "pants-jeans",
-    "price": 3399,
-    "compareAtPrice": 13800,
+    "price": 2899,
     "currency": "USD",
-    "description": "Japanese Selvedge Clawmark Denim in jet black. Imported from the Ditch denim collection.",
+    "description": "Baggy Denim in noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5354,25 +5565,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Jet Black",
-        "slug": "jet-black",
+        "name": "Noir",
+        "slug": "noir",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_a0222c06-29c3-4c1c-a200-38b6e8781271.png",
-            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4957_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2.png",
-            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4966_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/3.png",
-            "alt": "Japanese Selvedge Clawmark Denim, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4961_concrete.jpg",
+            "alt": "Baggy Denim, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -5380,7 +5591,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-08-19",
+    "releasedAt": "2026-12-10",
     "featuredRank": 125
   },
   {
@@ -5435,14 +5646,14 @@ export const products: Product[] = [
     "featuredRank": 126
   },
   {
-    "id": "flared-bootcut-coated-denim-waxed-noir",
-    "slug": "flared-bootcut-coated-denim-waxed-noir",
-    "name": "Flared Bootcut Coated Denim",
+    "id": "cheetah-torn-denim-coal",
+    "slug": "cheetah-torn-denim-coal",
+    "name": "Cheetah Torn Denim",
     "category": "pants-jeans",
-    "price": 3099,
-    "compareAtPrice": 13800,
+    "price": 2999,
+    "compareAtPrice": 10800,
     "currency": "USD",
-    "description": "Flared Bootcut Coated Denim in waxed noir. Imported from the Ditch denim collection.",
+    "description": "Cheetah Torn Denim in coal. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5456,25 +5667,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Waxed Noir",
-        "slug": "waxed-noir",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_bff8468e-b73a-42c8-82db-7f5a1bbda513.png",
-            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2234_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_1496a1f6-887c-4c5c-8b38-2a36e304878a.png",
-            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2247_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04764_copy_02d04e2e-af65-43e3-83e9-8792a99bd440.jpg",
-            "alt": "Flared Bootcut Coated Denim, Waxed Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2235_Concrete.jpg",
+            "alt": "Cheetah Torn Denim, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -5482,7 +5693,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-09-07",
+    "releasedAt": "2026-12-10",
     "featuredRank": 127
   },
   {
@@ -5537,14 +5748,13 @@ export const products: Product[] = [
     "featuredRank": 128
   },
   {
-    "id": "repaired-denim-dark-wash",
-    "slug": "repaired-denim-dark-wash",
-    "name": "Repaired Denim",
+    "id": "baggy-denim-muddy",
+    "slug": "baggy-denim-muddy",
+    "name": "Baggy Denim",
     "category": "pants-jeans",
-    "price": 3299,
-    "compareAtPrice": 10600,
+    "price": 2999,
     "currency": "USD",
-    "description": "Repaired Denim in dark wash. Imported from the Ditch denim collection.",
+    "description": "Baggy Denim in muddy. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5558,25 +5768,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Dark Wash",
-        "slug": "dark-wash",
-        "swatch": "#2c3546",
+        "name": "Muddy",
+        "slug": "muddy",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8194.png",
-            "alt": "Repaired Denim, Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0678_Concrete.jpg",
+            "alt": "Baggy Denim, Muddy",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_8198.png",
-            "alt": "Repaired Denim, Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0690_Concrete.jpg",
+            "alt": "Baggy Denim, Muddy",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02365_copy.jpg",
-            "alt": "Repaired Denim, Dark Wash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0684_Concrete.jpg",
+            "alt": "Baggy Denim, Muddy",
             "width": 1000,
             "height": 1000
           }
@@ -5584,7 +5794,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-09-23",
+    "releasedAt": "2024-11-22",
     "featuredRank": 129
   },
   {
@@ -5639,14 +5849,13 @@ export const products: Product[] = [
     "featuredRank": 130
   },
   {
-    "id": "flared-bootcut-coated-denim-waxed-blue",
-    "slug": "flared-bootcut-coated-denim-waxed-blue",
-    "name": "Flared Bootcut Coated Denim",
+    "id": "daily-denim-noir",
+    "slug": "daily-denim-noir",
+    "name": "Daily Denim",
     "category": "pants-jeans",
-    "price": 3099,
-    "compareAtPrice": 13800,
+    "price": 2099,
     "currency": "USD",
-    "description": "Flared Bootcut Coated Denim in waxed blue. Imported from the Ditch denim collection.",
+    "description": "Daily Denim in noir. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5660,25 +5869,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Waxed Blue",
-        "slug": "waxed-blue",
+        "name": "Noir",
+        "slug": "noir",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_e9279d3c-5d32-470d-91f9-939e87ab54e8.png",
-            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02783_45.png",
+            "alt": "Daily Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_69a589d1-1d4e-4a95-80ea-99ee1d642299.png",
-            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02794_45.png",
+            "alt": "Daily Denim, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04746_copy_2d5aa0ed-8b90-459b-8c03-25087541aa1e.jpg",
-            "alt": "Flared Bootcut Coated Denim, Waxed Blue",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02784_45.png",
+            "alt": "Daily Denim, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -5686,7 +5895,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-09-07",
+    "releasedAt": "2025-11-09",
     "featuredRank": 131
   },
   {
@@ -5741,14 +5950,14 @@ export const products: Product[] = [
     "featuredRank": 132
   },
   {
-    "id": "japanese-selvedge-slub-double-knees-jet-black",
-    "slug": "japanese-selvedge-slub-double-knees-jet-black",
-    "name": "Japanese Selvedge Slub Double Knees",
+    "id": "clawmark-denim-bone",
+    "slug": "clawmark-denim-bone",
+    "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 2499,
-    "compareAtPrice": 18200,
+    "price": 2199,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Japanese Selvedge Slub Double Knees in jet black. Imported from the Ditch denim collection.",
+    "description": "Clawmark Denim in bone. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5762,25 +5971,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Jet Black",
-        "slug": "jet-black",
+        "name": "Bone",
+        "slug": "bone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02526_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0750_e6a8e1aa-9be6-48df-98c0-77b95dd46fd8.png",
+            "alt": "Clawmark Denim, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02532_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0752.png",
+            "alt": "Clawmark Denim, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02527_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Jet Black",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02158copy.jpg",
+            "alt": "Clawmark Denim, Bone",
             "width": 1000,
             "height": 1000
           }
@@ -5788,7 +5997,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2025-05-06",
+    "releasedAt": "2026-11-13",
     "featuredRank": 133
   },
   {
@@ -5843,14 +6052,14 @@ export const products: Product[] = [
     "featuredRank": 134
   },
   {
-    "id": "japanese-selvedge-slub-double-knees-indigo",
-    "slug": "japanese-selvedge-slub-double-knees-indigo",
-    "name": "Japanese Selvedge Slub Double Knees",
+    "id": "clawmark-denim-light-wash",
+    "slug": "clawmark-denim-light-wash",
+    "name": "Clawmark Denim",
     "category": "pants-jeans",
-    "price": 3499,
-    "compareAtPrice": 18200,
+    "price": 2399,
+    "compareAtPrice": 13800,
     "currency": "USD",
-    "description": "Japanese Selvedge Slub Double Knees in indigo. Imported from the Ditch denim collection.",
+    "description": "Clawmark Denim in light wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5864,25 +6073,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Indigo",
-        "slug": "indigo",
-        "swatch": "#bdb6ab",
+        "name": "Light Wash",
+        "slug": "light-wash",
+        "swatch": "#b9c6d2",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02517_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0852_4a2f2c3f-4d18-4446-90fb-770b51a0ca5a.png",
+            "alt": "Clawmark Denim, Light Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02523_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0853_679725fc-886d-42c6-bff6-06c8e57bbae7.png",
+            "alt": "Clawmark Denim, Light Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02518_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Indigo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02399copy.jpg",
+            "alt": "Clawmark Denim, Light Wash",
             "width": 1000,
             "height": 1000
           }
@@ -5890,7 +6099,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2025-05-06",
+    "releasedAt": "2026-11-13",
     "featuredRank": 135
   },
   {
@@ -5945,14 +6154,14 @@ export const products: Product[] = [
     "featuredRank": 136
   },
   {
-    "id": "slim-bootcut-coated-denim-waxed-noir",
-    "slug": "slim-bootcut-coated-denim-waxed-noir",
-    "name": "Slim Bootcut Coated Denim",
+    "id": "handmedown-denim-patched-dirty-wash",
+    "slug": "handmedown-denim-patched-dirty-wash",
+    "name": "Handmedown Denim",
     "category": "pants-jeans",
-    "price": 2099,
-    "compareAtPrice": 13800,
+    "price": 2699,
+    "compareAtPrice": 18800,
     "currency": "USD",
-    "description": "Slim Bootcut Coated Denim in waxed noir. Imported from the Ditch denim collection.",
+    "description": "Handmedown Denim in patched dirty wash. Imported from the Ditch denim collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5966,25 +6175,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Waxed Noir",
-        "slug": "waxed-noir",
+        "name": "Patched Dirty Wash",
+        "slug": "patched-dirty-wash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_feb28baa-1bc8-46eb-95e1-24d5b23841de.png",
-            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0806.png",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_d30d445e-f323-4eec-b806-62c5c30f36f6.png",
-            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0808.png",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04764_copy_e79569fc-8134-473f-8f2d-5e53bf299aa2.jpg",
-            "alt": "Slim Bootcut Coated Denim, Waxed Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02119copy.jpg",
+            "alt": "Handmedown Denim, Patched Dirty Wash",
             "width": 1000,
             "height": 1000
           }
@@ -5992,7 +6201,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-09-07",
+    "releasedAt": "2026-11-13",
     "featuredRank": 137
   },
   {
@@ -6045,2171 +6254,6 @@ export const products: Product[] = [
     "isNew": false,
     "releasedAt": "2026-12-10",
     "featuredRank": 138
-  },
-  {
-    "id": "japanese-selvedge-slim-bootcut-denim-noir",
-    "slug": "japanese-selvedge-slim-bootcut-denim-noir",
-    "name": "Japanese Selvedge Slim Bootcut Denim",
-    "category": "pants-jeans",
-    "price": 2399,
-    "compareAtPrice": 12800,
-    "currency": "USD",
-    "description": "Japanese Selvedge Slim Bootcut Denim in jet black. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Jet Black",
-        "slug": "jet-black",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_42768a22-9489-4627-8ccc-1a3be05838dd.png",
-            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_2481767b-d393-4a15-b146-55be044185a4.png",
-            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04649_copy_3f4f4b08-eda5-45da-8b92-b88549167c26.jpg",
-            "alt": "Japanese Selvedge Slim Bootcut Denim, Jet Black",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-09-07",
-    "featuredRank": 139
-  },
-  {
-    "id": "poem-zipup-coal",
-    "slug": "poem-zipup-coal",
-    "name": "Poem Zipup",
-    "category": "hoodies",
-    "price": 3299,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
-            "alt": "Poem Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
-            "alt": "Poem Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
-            "alt": "Poem Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 140
-  },
-  {
-    "id": "japanese-selvedge-slub-double-knees-coal",
-    "slug": "japanese-selvedge-slub-double-knees-coal",
-    "name": "Japanese Selvedge Slub Double Knees",
-    "category": "pants-jeans",
-    "price": 2199,
-    "compareAtPrice": 18200,
-    "currency": "USD",
-    "description": "Japanese Selvedge Slub Double Knees in coal. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/COAL_SELVEDGE_SLUB.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02498_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02494_CONCRETE.jpg",
-            "alt": "Japanese Selvedge Slub Double Knees, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-03-31",
-    "featuredRank": 141
-  },
-  {
-    "id": "bunny-zipup-coal",
-    "slug": "bunny-zipup-coal",
-    "name": "Bunny Zipup",
-    "category": "hoodies",
-    "price": 2599,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Bunny Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_23fe40f8-fad6-49b4-a72e-5d10c962680b.png",
-            "alt": "Bunny Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_1a6c2561-e6e7-4277-95c4-004c89455740.png",
-            "alt": "Bunny Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_128adca7-5f69-4d99-9bff-6c37f8cf4890.png",
-            "alt": "Bunny Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 142
-  },
-  {
-    "id": "slim-bootcut-coated-denim-waxed-blue",
-    "slug": "slim-bootcut-coated-denim-waxed-blue",
-    "name": "Slim Bootcut Coated Denim",
-    "category": "pants-jeans",
-    "price": 3499,
-    "compareAtPrice": 13800,
-    "currency": "USD",
-    "description": "Slim Bootcut Coated Denim in waxed blue. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Waxed Blue",
-        "slug": "waxed-blue",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_dbe356bb-ac20-4b52-9b58-c6b252a1dccc.png",
-            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_3ee68e60-c794-4fcb-8872-85bbe2cf06d3.png",
-            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04757_copy_4ecbaf77-8909-436a-a51c-ef004cff6245.jpg",
-            "alt": "Slim Bootcut Coated Denim, Waxed Blue",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-09-07",
-    "featuredRank": 143
-  },
-  {
-    "id": "bunny-pullover-coal",
-    "slug": "bunny-pullover-coal",
-    "name": "Bunny Pullover",
-    "category": "hoodies",
-    "price": 3499,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Bunny Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_fccfb68e-b229-4a21-aa98-409457c02b2a.png",
-            "alt": "Bunny Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e3e90c5a-1718-44cd-97eb-e2b494bb7f21.png",
-            "alt": "Bunny Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_ecbcd6fb-006e-4e20-8823-37e7bc80662a.png",
-            "alt": "Bunny Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 144
-  },
-  {
-    "id": "straight-legged-dark-blue-denim-zc26939",
-    "slug": "straight-legged-dark-blue-denim-zc26939",
-    "name": "Core Denim",
-    "category": "pants-jeans",
-    "price": 3099,
-    "compareAtPrice": 8400,
-    "currency": "USD",
-    "description": "Core Denim in dark wash. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Dark Wash",
-        "slug": "dark-wash",
-        "swatch": "#2c3546",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_de5962f6-30c0-400e-be72-27f8bf4c2ad0.png",
-            "alt": "Core Denim, Dark Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_126e36c9-02f9-4cf6-b2c3-8dc22fe60b98.png",
-            "alt": "Core Denim, Dark Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02237_copy.jpg",
-            "alt": "Core Denim, Dark Wash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-08-21",
-    "featuredRank": 145
-  },
-  {
-    "id": "knight-pullover-coal",
-    "slug": "knight-pullover-coal",
-    "name": "Knight Pullover",
-    "category": "hoodies",
-    "price": 2299,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Knight Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTFRONT.png",
-            "alt": "Knight Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b08205cf-f86d-4ecd-a1d4-e1ab79ce34a1.png",
-            "alt": "Knight Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTGRAPHICDETAIL.png",
-            "alt": "Knight Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 146
-  },
-  {
-    "id": "straight-legged-light-blue-denim-zc27899",
-    "slug": "straight-legged-light-blue-denim-zc27899",
-    "name": "Core Denim",
-    "category": "pants-jeans",
-    "price": 3399,
-    "compareAtPrice": 8400,
-    "currency": "USD",
-    "description": "Core Denim in light wash. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Light Wash",
-        "slug": "light-wash",
-        "swatch": "#b9c6d2",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/2_41fc58ff-a4b2-47bc-a934-0d8cdc331562.png",
-            "alt": "Core Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1_03ec7c60-7232-4be6-926d-8f5e989982b7.png",
-            "alt": "Core Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02369_copy.jpg",
-            "alt": "Core Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-08-19",
-    "featuredRank": 147
-  },
-  {
-    "id": "athletic-zipup-coal-ash",
-    "slug": "athletic-zipup-coal-ash",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 3299,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Zipup in coal/ash. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal/Ash",
-        "slug": "coal-ash",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9995_45.png",
-            "alt": "Athletic Zipup, Coal/Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0009_45.png",
-            "alt": "Athletic Zipup, Coal/Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0004_45.png",
-            "alt": "Athletic Zipup, Coal/Ash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 148
-  },
-  {
-    "id": "ditch-cargos-navy",
-    "slug": "ditch-cargos-navy",
-    "name": "Denim Cargos",
-    "category": "pants-jeans",
-    "price": 2399,
-    "compareAtPrice": 7200,
-    "currency": "USD",
-    "description": "Denim Cargos in navy. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Navy",
-        "slug": "navy",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7516_Concrete.jpg",
-            "alt": "Denim Cargos, Navy",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 149
-  },
-  {
-    "id": "fossil-pullover-coal",
-    "slug": "fossil-pullover-coal",
-    "name": "Fossil Pullover",
-    "category": "hoodies",
-    "price": 2699,
-    "currency": "USD",
-    "description": "Fossil Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02856_CONCRETE.jpg",
-            "alt": "Fossil Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02859_CONCRETE.jpg",
-            "alt": "Fossil Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02857_CONCRETE.jpg",
-            "alt": "Fossil Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 150
-  },
-  {
-    "id": "ditch-cargos-coal",
-    "slug": "ditch-cargos-coal",
-    "name": "Denim Cargos",
-    "category": "pants-jeans",
-    "price": 2599,
-    "compareAtPrice": 7200,
-    "currency": "USD",
-    "description": "Denim Cargos in coal. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A7621_Concrete.jpg",
-            "alt": "Denim Cargos, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A6680_Concrete.jpg",
-            "alt": "Denim Cargos, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 151
-  },
-  {
-    "id": "athletic-zipup-crimson-1",
-    "slug": "athletic-zipup-crimson-1",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 3099,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Zipup in crimson. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Crimson",
-        "slug": "crimson",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01768_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Crimson",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01772_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Crimson",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-JYB73IRPveVj.jpg",
-            "alt": "Athletic Zipup, Crimson",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 152
-  },
-  {
-    "id": "basic-denim-blue",
-    "slug": "basic-denim-blue",
-    "name": "Basic Denim",
-    "category": "pants-jeans",
-    "price": 3099,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Basic Denim in blue. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Blue",
-        "slug": "blue",
-        "swatch": "#3f5f8f",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5635_concrete.jpg",
-            "alt": "Basic Denim, Blue",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5645_concrete.jpg",
-            "alt": "Basic Denim, Blue",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 153
-  },
-  {
-    "id": "racehorse-zipup-coal-1",
-    "slug": "racehorse-zipup-coal-1",
-    "name": "Racehorse Zipup",
-    "category": "hoodies",
-    "price": 3199,
-    "currency": "USD",
-    "description": "Racehorse Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03026_CONCRETE_7f579bbe-762e-4e0e-9408-0244cb188a80.jpg",
-            "alt": "Racehorse Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03033_CONCRETE_c04021ee-904f-4b65-81af-f5722fa6f3cf.jpg",
-            "alt": "Racehorse Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03027_CONCRETE_8a6cfb7c-9838-43eb-859d-1ebc6b1a4f5f.jpg",
-            "alt": "Racehorse Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 154
-  },
-  {
-    "id": "basic-denim-noir",
-    "slug": "basic-denim-noir",
-    "name": "Basic Denim",
-    "category": "pants-jeans",
-    "price": 3499,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Basic Denim in noir. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Noir",
-        "slug": "noir",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5654_concrete.jpg",
-            "alt": "Basic Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5661_concrete.jpg",
-            "alt": "Basic Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 155
-  },
-  {
-    "id": "athletic-zipup-ash",
-    "slug": "athletic-zipup-ash",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Zipup in ash. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Ash",
-        "slug": "ash",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3640_Concrete.jpg",
-            "alt": "Athletic Zipup, Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3644_Concrete.jpg",
-            "alt": "Athletic Zipup, Ash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 156
-  },
-  {
-    "id": "barbed-wire-denim-coal-1",
-    "slug": "barbed-wire-denim-coal-1",
-    "name": "Barbed Wire Denim",
-    "category": "pants-jeans",
-    "price": 2699,
-    "compareAtPrice": 12600,
-    "currency": "USD",
-    "description": "Barbed Wire Denim in coal. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5886_concrete.jpg",
-            "alt": "Barbed Wire Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5905_concrete.jpg",
-            "alt": "Barbed Wire Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 157
-  },
-  {
-    "id": "athletic-zipup-flint",
-    "slug": "athletic-zipup-flint",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 3499,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Zipup in flint. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Flint",
-        "slug": "flint",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3559_Concrete.jpg",
-            "alt": "Athletic Zipup, Flint",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3592_Concrete.jpg",
-            "alt": "Athletic Zipup, Flint",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3560_Concrete.jpg",
-            "alt": "Athletic Zipup, Flint",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 158
-  },
-  {
-    "id": "basic-denim-stone",
-    "slug": "basic-denim-stone",
-    "name": "Basic Denim",
-    "category": "pants-jeans",
-    "price": 2499,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Basic Denim in stone. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Stone",
-        "slug": "stone",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5407_concrete.jpg",
-            "alt": "Basic Denim, Stone",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5427_concrete.jpg",
-            "alt": "Basic Denim, Stone",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 159
-  },
-  {
-    "id": "athletic-zipup-navy",
-    "slug": "athletic-zipup-navy",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 3199,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Zipup in navy. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Navy",
-        "slug": "navy",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3596_Concrete.jpg",
-            "alt": "Athletic Zipup, Navy",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3601_Concrete.jpg",
-            "alt": "Athletic Zipup, Navy",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 160
-  },
-  {
-    "id": "basic-denim-coffee",
-    "slug": "basic-denim-coffee",
-    "name": "Basic Denim",
-    "category": "pants-jeans",
-    "price": 2199,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Basic Denim in mocha. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Mocha",
-        "slug": "mocha",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5456_concrete.jpg",
-            "alt": "Basic Denim, Mocha",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5470_concrete.jpg",
-            "alt": "Basic Denim, Mocha",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 161
-  },
-  {
-    "id": "athletic-barbed-zipup-ash",
-    "slug": "athletic-barbed-zipup-ash",
-    "name": "Athletic Barbed Zipup",
-    "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Barbed Zipup in ash. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Ash",
-        "slug": "ash",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6652_45-2.png",
-            "alt": "Athletic Barbed Zipup, Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6653_45-2.png",
-            "alt": "Athletic Barbed Zipup, Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00117_copy_4590027a-41a5-4c1c-b461-891fd146d1fd.jpg",
-            "alt": "Athletic Barbed Zipup, Ash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 162
-  },
-  {
-    "id": "basic-denim-pine",
-    "slug": "basic-denim-pine",
-    "name": "Basic Denim",
-    "category": "pants-jeans",
-    "price": 3299,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Basic Denim in olive. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Olive",
-        "slug": "olive",
-        "swatch": "#5f6440",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5487_concrete.jpg",
-            "alt": "Basic Denim, Olive",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5501_concrete.jpg",
-            "alt": "Basic Denim, Olive",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 163
-  },
-  {
-    "id": "athletic-barbed-zipup-coal",
-    "slug": "athletic-barbed-zipup-coal",
-    "name": "Athletic Barbed Zipup",
-    "category": "hoodies",
-    "price": 3399,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Barbed Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_82f78665-dafe-4e7a-900c-57d94d75e3d9.png",
-            "alt": "Athletic Barbed Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6688_45-2.png",
-            "alt": "Athletic Barbed Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00091_copy.jpg",
-            "alt": "Athletic Barbed Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 164
-  },
-  {
-    "id": "basic-denim-mustard",
-    "slug": "basic-denim-mustard",
-    "name": "Basic Denim",
-    "category": "pants-jeans",
-    "price": 3399,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Basic Denim in mustard. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Mustard",
-        "slug": "mustard",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5432_concrete.jpg",
-            "alt": "Basic Denim, Mustard",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5446_concrete.jpg",
-            "alt": "Basic Denim, Mustard",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 165
-  },
-  {
-    "id": "athletic-barbed-zipup-crimson",
-    "slug": "athletic-barbed-zipup-crimson",
-    "name": "Athletic Barbed Zipup",
-    "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Barbed Zipup in crimson. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Crimson",
-        "slug": "crimson",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTNEW.png",
-            "alt": "Athletic Barbed Zipup, Crimson",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_df915455-6b9d-429d-ad0f-87590fad8c58.png",
-            "alt": "Athletic Barbed Zipup, Crimson",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00244_copy.jpg",
-            "alt": "Athletic Barbed Zipup, Crimson",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 166
-  },
-  {
-    "id": "baggy-denim-blue",
-    "slug": "baggy-denim-blue",
-    "name": "Baggy Denim",
-    "category": "pants-jeans",
-    "price": 2999,
-    "currency": "USD",
-    "description": "Baggy Denim in blue. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Blue",
-        "slug": "blue",
-        "swatch": "#3f5f8f",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4935_concrete.jpg",
-            "alt": "Baggy Denim, Blue",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4938_concrete.jpg",
-            "alt": "Baggy Denim, Blue",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4943_concrete.jpg",
-            "alt": "Baggy Denim, Blue",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 167
-  },
-  {
-    "id": "athletic-barbed-zipup-heather",
-    "slug": "athletic-barbed-zipup-heather",
-    "name": "Athletic Barbed Zipup",
-    "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Barbed Zipup in heather. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Heather",
-        "slug": "heather",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6633_45-2.png",
-            "alt": "Athletic Barbed Zipup, Heather",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6635_45-2.png",
-            "alt": "Athletic Barbed Zipup, Heather",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6638_45-2.png",
-            "alt": "Athletic Barbed Zipup, Heather",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 168
-  },
-  {
-    "id": "baggy-denim-noir",
-    "slug": "baggy-denim-noir",
-    "name": "Baggy Denim",
-    "category": "pants-jeans",
-    "price": 2899,
-    "currency": "USD",
-    "description": "Baggy Denim in noir. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Noir",
-        "slug": "noir",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4957_concrete.jpg",
-            "alt": "Baggy Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4966_concrete.jpg",
-            "alt": "Baggy Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A4961_concrete.jpg",
-            "alt": "Baggy Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 169
-  },
-  {
-    "id": "athletic-barbed-zipup-pine",
-    "slug": "athletic-barbed-zipup-pine",
-    "name": "Athletic Barbed Zipup",
-    "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Barbed Zipup in pine. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Pine",
-        "slug": "pine",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02920_CONCRETE.jpg",
-            "alt": "Athletic Barbed Zipup, Pine",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02926_CONCRETE.jpg",
-            "alt": "Athletic Barbed Zipup, Pine",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02922_CONCRETE.jpg",
-            "alt": "Athletic Barbed Zipup, Pine",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 170
-  },
-  {
-    "id": "cheetah-torn-denim-coal",
-    "slug": "cheetah-torn-denim-coal",
-    "name": "Cheetah Torn Denim",
-    "category": "pants-jeans",
-    "price": 2999,
-    "compareAtPrice": 10800,
-    "currency": "USD",
-    "description": "Cheetah Torn Denim in coal. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2234_Concrete.jpg",
-            "alt": "Cheetah Torn Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2247_Concrete.jpg",
-            "alt": "Cheetah Torn Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A2235_Concrete.jpg",
-            "alt": "Cheetah Torn Denim, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 171
-  },
-  {
-    "id": "fossil-zipup-coal",
-    "slug": "fossil-zipup-coal",
-    "name": "Fossil Zipup",
-    "category": "hoodies",
-    "price": 3199,
-    "currency": "USD",
-    "description": "Fossil Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02956_CONCRETE.jpg",
-            "alt": "Fossil Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02959_CONCRETE.jpg",
-            "alt": "Fossil Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02957_CONCRETE.jpg",
-            "alt": "Fossil Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 172
-  },
-  {
-    "id": "baggy-denim-muddy",
-    "slug": "baggy-denim-muddy",
-    "name": "Baggy Denim",
-    "category": "pants-jeans",
-    "price": 2999,
-    "currency": "USD",
-    "description": "Baggy Denim in muddy. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Muddy",
-        "slug": "muddy",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0678_Concrete.jpg",
-            "alt": "Baggy Denim, Muddy",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0690_Concrete.jpg",
-            "alt": "Baggy Denim, Muddy",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A0684_Concrete.jpg",
-            "alt": "Baggy Denim, Muddy",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2024-11-22",
-    "featuredRank": 173
-  },
-  {
-    "id": "athletic-zipup-sand-1",
-    "slug": "athletic-zipup-sand-1",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Zipup in sand. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Sand",
-        "slug": "sand",
-        "swatch": "#cbb9a0",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01785_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Sand",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01792_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Sand",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-g1gho56jbWJUAHD.jpg",
-            "alt": "Athletic Zipup, Sand",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 174
-  },
-  {
-    "id": "daily-denim-noir",
-    "slug": "daily-denim-noir",
-    "name": "Daily Denim",
-    "category": "pants-jeans",
-    "price": 2099,
-    "currency": "USD",
-    "description": "Daily Denim in noir. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Noir",
-        "slug": "noir",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02783_45.png",
-            "alt": "Daily Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02794_45.png",
-            "alt": "Daily Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/JS_02784_45.png",
-            "alt": "Daily Denim, Noir",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2025-11-09",
-    "featuredRank": 175
-  },
-  {
-    "id": "racehorse-pullover-coal",
-    "slug": "racehorse-pullover-coal",
-    "name": "Racehorse Pullover",
-    "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Racehorse Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02823_CONCRETE.jpg",
-            "alt": "Racehorse Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02825_CONCRETE.jpg",
-            "alt": "Racehorse Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02827_CONCRETE.jpg",
-            "alt": "Racehorse Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 176
-  },
-  {
-    "id": "clawmark-denim-bone",
-    "slug": "clawmark-denim-bone",
-    "name": "Clawmark Denim",
-    "category": "pants-jeans",
-    "price": 2199,
-    "compareAtPrice": 13800,
-    "currency": "USD",
-    "description": "Clawmark Denim in bone. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Bone",
-        "slug": "bone",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0750_e6a8e1aa-9be6-48df-98c0-77b95dd46fd8.png",
-            "alt": "Clawmark Denim, Bone",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0752.png",
-            "alt": "Clawmark Denim, Bone",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02158copy.jpg",
-            "alt": "Clawmark Denim, Bone",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-13",
-    "featuredRank": 177
-  },
-  {
-    "id": "pony-pullover-coal",
-    "slug": "pony-pullover-coal",
-    "name": "Pony Pullover",
-    "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Pony Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02797_CONCRETE.jpg",
-            "alt": "Pony Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02801_CONCRETE.jpg",
-            "alt": "Pony Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02799_CONCRETE.jpg",
-            "alt": "Pony Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 178
-  },
-  {
-    "id": "clawmark-denim-light-wash",
-    "slug": "clawmark-denim-light-wash",
-    "name": "Clawmark Denim",
-    "category": "pants-jeans",
-    "price": 2399,
-    "compareAtPrice": 13800,
-    "currency": "USD",
-    "description": "Clawmark Denim in light wash. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Light Wash",
-        "slug": "light-wash",
-        "swatch": "#b9c6d2",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0852_4a2f2c3f-4d18-4446-90fb-770b51a0ca5a.png",
-            "alt": "Clawmark Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0853_679725fc-886d-42c6-bff6-06c8e57bbae7.png",
-            "alt": "Clawmark Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02399copy.jpg",
-            "alt": "Clawmark Denim, Light Wash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-13",
-    "featuredRank": 179
-  },
-  {
-    "id": "athletic-barbed-pullover-coal",
-    "slug": "athletic-barbed-pullover-coal",
-    "name": "Athletic Barbed Pullover",
-    "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Athletic Barbed Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6934_45-2_3e673157-fccc-447c-9d49-8e15e3c7d404.png",
-            "alt": "Athletic Barbed Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6935_45-2_8b4da1f5-28f5-48a8-8632-a27f8c7fb56e.png",
-            "alt": "Athletic Barbed Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01788_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 180
-  },
-  {
-    "id": "handmedown-denim-patched-dirty-wash",
-    "slug": "handmedown-denim-patched-dirty-wash",
-    "name": "Handmedown Denim",
-    "category": "pants-jeans",
-    "price": 2699,
-    "compareAtPrice": 18800,
-    "currency": "USD",
-    "description": "Handmedown Denim in patched dirty wash. Imported from the Ditch denim collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Patched Dirty Wash",
-        "slug": "patched-dirty-wash",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0806.png",
-            "alt": "Handmedown Denim, Patched Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0808.png",
-            "alt": "Handmedown Denim, Patched Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02119copy.jpg",
-            "alt": "Handmedown Denim, Patched Dirty Wash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-11-13",
-    "featuredRank": 181
-  },
-  {
-    "id": "pony-zipup-coal",
-    "slug": "pony-zipup-coal",
-    "name": "Pony Zipup",
-    "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 7400,
-    "currency": "USD",
-    "description": "Pony Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02971_CONCRETE.jpg",
-            "alt": "Pony Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02976_CONCRETE.jpg",
-            "alt": "Pony Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02972_CONCRETE.jpg",
-            "alt": "Pony Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-10",
-    "featuredRank": 182
   },
   {
     "id": "matcha-green-denim",
@@ -8265,16 +6309,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
-    "featuredRank": 183
+    "featuredRank": 139
   },
   {
-    "id": "horseshoe-zipup-coal",
-    "slug": "horseshoe-zipup-coal",
-    "name": "Horseshoe Zipup",
+    "id": "poem-zipup-coal",
+    "slug": "poem-zipup-coal",
+    "name": "Poem Zipup",
     "category": "hoodies",
-    "price": 2199,
+    "price": 3299,
+    "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Horseshoe Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8293,20 +6338,20 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02869_CONCRETE.jpg",
-            "alt": "Horseshoe Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
+            "alt": "Poem Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02874_CONCRETE.jpg",
-            "alt": "Horseshoe Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
+            "alt": "Poem Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02871_CONCRETE.jpg",
-            "alt": "Horseshoe Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
+            "alt": "Poem Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8315,7 +6360,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 184
+    "featuredRank": 140
   },
   {
     "id": "vintage-distressed-jeans",
@@ -8371,17 +6416,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-11-17",
-    "featuredRank": 185
+    "featuredRank": 141
   },
   {
-    "id": "athletic-barbed-pullover-ash",
-    "slug": "athletic-barbed-pullover-ash",
-    "name": "Athletic Barbed Pullover",
+    "id": "bunny-zipup-coal",
+    "slug": "bunny-zipup-coal",
+    "name": "Bunny Zipup",
     "category": "hoodies",
-    "price": 2299,
+    "price": 2599,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Athletic Barbed Pullover in ash. Imported from the Ditch hoodies collection.",
+    "description": "Bunny Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8395,25 +6440,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Ash",
-        "slug": "ash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7048_45-2.png",
-            "alt": "Athletic Barbed Pullover, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_23fe40f8-fad6-49b4-a72e-5d10c962680b.png",
+            "alt": "Bunny Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7052_45-2.png",
-            "alt": "Athletic Barbed Pullover, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_1a6c2561-e6e7-4277-95c4-004c89455740.png",
+            "alt": "Bunny Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00111_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_128adca7-5f69-4d99-9bff-6c37f8cf4890.png",
+            "alt": "Bunny Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8422,7 +6467,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 186
+    "featuredRank": 142
   },
   {
     "id": "plaid-selvedge-jeans-navy",
@@ -8478,17 +6523,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-08-18",
-    "featuredRank": 187
+    "featuredRank": 143
   },
   {
-    "id": "athletic-barbed-pullover-heather-grey",
-    "slug": "athletic-barbed-pullover-heather-grey",
-    "name": "Athletic Barbed Pullover",
+    "id": "bunny-pullover-coal",
+    "slug": "bunny-pullover-coal",
+    "name": "Bunny Pullover",
     "category": "hoodies",
-    "price": 2599,
+    "price": 3499,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Athletic Barbed Pullover in heather grey. Imported from the Ditch hoodies collection.",
+    "description": "Bunny Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8502,25 +6547,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Heather Grey",
-        "slug": "heather-grey",
-        "swatch": "#a6a5a1",
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6977_45-2_1692483b-abe7-4cfc-89aa-44f41c3ce261.png",
-            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_fccfb68e-b229-4a21-aa98-409457c02b2a.png",
+            "alt": "Bunny Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6978_45-2_eec53be0-bf07-4d6b-a2d2-09ddf57052f7.png",
-            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e3e90c5a-1718-44cd-97eb-e2b494bb7f21.png",
+            "alt": "Bunny Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00315_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_ecbcd6fb-006e-4e20-8823-37e7bc80662a.png",
+            "alt": "Bunny Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8529,7 +6574,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 188
+    "featuredRank": 144
   },
   {
     "id": "black-japanese-selvedge-denim",
@@ -8585,17 +6630,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
-    "featuredRank": 189
+    "featuredRank": 145
   },
   {
-    "id": "athletic-barbed-pullover-crimson",
-    "slug": "athletic-barbed-pullover-crimson",
-    "name": "Athletic Barbed Pullover",
+    "id": "knight-pullover-coal",
+    "slug": "knight-pullover-coal",
+    "name": "Knight Pullover",
     "category": "hoodies",
-    "price": 2199,
+    "price": 2299,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Athletic Barbed Pullover in crimson. Imported from the Ditch hoodies collection.",
+    "description": "Knight Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8609,25 +6654,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Crimson",
-        "slug": "crimson",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7012_45-2_74be4b32-75b9-45ba-b264-ea7f7a1f7c82.png",
-            "alt": "Athletic Barbed Pullover, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTFRONT.png",
+            "alt": "Knight Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7015_45-2_bab1dfe3-7b3f-42b8-b90b-4d426521e22c.png",
-            "alt": "Athletic Barbed Pullover, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b08205cf-f86d-4ecd-a1d4-e1ab79ce34a1.png",
+            "alt": "Knight Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01061_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTGRAPHICDETAIL.png",
+            "alt": "Knight Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8636,7 +6681,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 190
+    "featuredRank": 146
   },
   {
     "id": "raw-denim-selvedge-jeans",
@@ -8693,17 +6738,17 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
-    "featuredRank": 191
+    "featuredRank": 147
   },
   {
-    "id": "athletic-zipup-thermal",
-    "slug": "athletic-zipup-thermal",
+    "id": "athletic-zipup-coal-ash",
+    "slug": "athletic-zipup-coal-ash",
     "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2599,
+    "price": 3299,
     "compareAtPrice": 7400,
     "currency": "USD",
-    "description": "Athletic Zipup in thermal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in coal/ash. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8717,25 +6762,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Thermal",
-        "slug": "thermal",
+        "name": "Coal/Ash",
+        "slug": "coal-ash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5433_CONCRETE_a9bccfb8-7c37-484d-b1b4-ac076d8a2cda.jpg",
-            "alt": "Athletic Zipup, Thermal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9995_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5440_concrete.jpg",
-            "alt": "Athletic Zipup, Thermal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0009_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5435_CONCRETE_4c4fba98-ec02-4d32-83b2-198cfd7a7559.jpg",
-            "alt": "Athletic Zipup, Thermal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0004_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
             "width": 1000,
             "height": 1000
           }
@@ -8744,7 +6789,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 192
+    "featuredRank": 148
   },
   {
     "id": "jet-black-selvedge-jeans",
@@ -8800,16 +6845,16 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
-    "featuredRank": 193
+    "featuredRank": 149
   },
   {
-    "id": "pumpkin-patch-pullover-coal-orange",
-    "slug": "pumpkin-patch-pullover-coal-orange",
-    "name": "Pumpkin Patch Pullover",
+    "id": "fossil-pullover-coal",
+    "slug": "fossil-pullover-coal",
+    "name": "Fossil Pullover",
     "category": "hoodies",
-    "price": 3099,
+    "price": 2699,
     "currency": "USD",
-    "description": "Pumpkin Patch Pullover in coal/orange. Imported from the Ditch hoodies collection.",
+    "description": "Fossil Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8823,25 +6868,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal/Orange",
-        "slug": "coal-orange",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1589_Concrete.jpg",
-            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02856_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1593_Concrete.jpg",
-            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02859_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1590_Concrete.jpg",
-            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02857_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8850,7 +6895,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 194
+    "featuredRank": 150
   },
   {
     "id": "cream-selvedge-jeans",
@@ -8906,7 +6951,1113 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-07-10",
-    "featuredRank": 195
+    "featuredRank": 151
+  },
+  {
+    "id": "athletic-zipup-crimson-1",
+    "slug": "athletic-zipup-crimson-1",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01768_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01772_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-JYB73IRPveVj.jpg",
+            "alt": "Athletic Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 152
+  },
+  {
+    "id": "racehorse-zipup-coal-1",
+    "slug": "racehorse-zipup-coal-1",
+    "name": "Racehorse Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Racehorse Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03026_CONCRETE_7f579bbe-762e-4e0e-9408-0244cb188a80.jpg",
+            "alt": "Racehorse Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03033_CONCRETE_c04021ee-904f-4b65-81af-f5722fa6f3cf.jpg",
+            "alt": "Racehorse Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03027_CONCRETE_8a6cfb7c-9838-43eb-859d-1ebc6b1a4f5f.jpg",
+            "alt": "Racehorse Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 153
+  },
+  {
+    "id": "athletic-zipup-ash",
+    "slug": "athletic-zipup-ash",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3640_Concrete.jpg",
+            "alt": "Athletic Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3644_Concrete.jpg",
+            "alt": "Athletic Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 154
+  },
+  {
+    "id": "athletic-zipup-flint",
+    "slug": "athletic-zipup-flint",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3499,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in flint. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Flint",
+        "slug": "flint",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3559_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3592_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3560_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 155
+  },
+  {
+    "id": "athletic-zipup-navy",
+    "slug": "athletic-zipup-navy",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in navy. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Navy",
+        "slug": "navy",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3596_Concrete.jpg",
+            "alt": "Athletic Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3601_Concrete.jpg",
+            "alt": "Athletic Zipup, Navy",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 156
+  },
+  {
+    "id": "athletic-barbed-zipup-ash",
+    "slug": "athletic-barbed-zipup-ash",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6652_45-2.png",
+            "alt": "Athletic Barbed Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6653_45-2.png",
+            "alt": "Athletic Barbed Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00117_copy_4590027a-41a5-4c1c-b461-891fd146d1fd.jpg",
+            "alt": "Athletic Barbed Zipup, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 157
+  },
+  {
+    "id": "athletic-barbed-zipup-coal",
+    "slug": "athletic-barbed-zipup-coal",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 3399,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_82f78665-dafe-4e7a-900c-57d94d75e3d9.png",
+            "alt": "Athletic Barbed Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6688_45-2.png",
+            "alt": "Athletic Barbed Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00091_copy.jpg",
+            "alt": "Athletic Barbed Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 158
+  },
+  {
+    "id": "athletic-barbed-zipup-crimson",
+    "slug": "athletic-barbed-zipup-crimson",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2899,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTNEW.png",
+            "alt": "Athletic Barbed Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_df915455-6b9d-429d-ad0f-87590fad8c58.png",
+            "alt": "Athletic Barbed Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00244_copy.jpg",
+            "alt": "Athletic Barbed Zipup, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 159
+  },
+  {
+    "id": "athletic-barbed-zipup-heather",
+    "slug": "athletic-barbed-zipup-heather",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in heather. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather",
+        "slug": "heather",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6633_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6635_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6638_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 160
+  },
+  {
+    "id": "athletic-barbed-zipup-pine",
+    "slug": "athletic-barbed-zipup-pine",
+    "name": "Athletic Barbed Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Zipup in pine. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Pine",
+        "slug": "pine",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02920_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02926_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02922_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 161
+  },
+  {
+    "id": "fossil-zipup-coal",
+    "slug": "fossil-zipup-coal",
+    "name": "Fossil Zipup",
+    "category": "hoodies",
+    "price": 3199,
+    "currency": "USD",
+    "description": "Fossil Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02956_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02959_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02957_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 162
+  },
+  {
+    "id": "athletic-zipup-sand-1",
+    "slug": "athletic-zipup-sand-1",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in sand. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01785_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01792_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-g1gho56jbWJUAHD.jpg",
+            "alt": "Athletic Zipup, Sand",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 163
+  },
+  {
+    "id": "racehorse-pullover-coal",
+    "slug": "racehorse-pullover-coal",
+    "name": "Racehorse Pullover",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Racehorse Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02823_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02825_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02827_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 164
+  },
+  {
+    "id": "pony-pullover-coal",
+    "slug": "pony-pullover-coal",
+    "name": "Pony Pullover",
+    "category": "hoodies",
+    "price": 2799,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Pony Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02797_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02801_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02799_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 165
+  },
+  {
+    "id": "athletic-barbed-pullover-coal",
+    "slug": "athletic-barbed-pullover-coal",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2699,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6934_45-2_3e673157-fccc-447c-9d49-8e15e3c7d404.png",
+            "alt": "Athletic Barbed Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6935_45-2_8b4da1f5-28f5-48a8-8632-a27f8c7fb56e.png",
+            "alt": "Athletic Barbed Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01788_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 166
+  },
+  {
+    "id": "pony-zipup-coal",
+    "slug": "pony-zipup-coal",
+    "name": "Pony Zipup",
+    "category": "hoodies",
+    "price": 2099,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Pony Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02971_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02976_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02972_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 167
+  },
+  {
+    "id": "horseshoe-zipup-coal",
+    "slug": "horseshoe-zipup-coal",
+    "name": "Horseshoe Zipup",
+    "category": "hoodies",
+    "price": 2199,
+    "currency": "USD",
+    "description": "Horseshoe Zipup in coal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02869_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02874_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02871_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 168
+  },
+  {
+    "id": "athletic-barbed-pullover-ash",
+    "slug": "athletic-barbed-pullover-ash",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2299,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in ash. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Ash",
+        "slug": "ash",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7048_45-2.png",
+            "alt": "Athletic Barbed Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7052_45-2.png",
+            "alt": "Athletic Barbed Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00111_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Ash",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 169
+  },
+  {
+    "id": "athletic-barbed-pullover-heather-grey",
+    "slug": "athletic-barbed-pullover-heather-grey",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in heather grey. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Heather Grey",
+        "slug": "heather-grey",
+        "swatch": "#a6a5a1",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6977_45-2_1692483b-abe7-4cfc-89aa-44f41c3ce261.png",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6978_45-2_eec53be0-bf07-4d6b-a2d2-09ddf57052f7.png",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00315_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 170
+  },
+  {
+    "id": "athletic-barbed-pullover-crimson",
+    "slug": "athletic-barbed-pullover-crimson",
+    "name": "Athletic Barbed Pullover",
+    "category": "hoodies",
+    "price": 2199,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Barbed Pullover in crimson. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Crimson",
+        "slug": "crimson",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7012_45-2_74be4b32-75b9-45ba-b264-ea7f7a1f7c82.png",
+            "alt": "Athletic Barbed Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7015_45-2_bab1dfe3-7b3f-42b8-b90b-4d426521e22c.png",
+            "alt": "Athletic Barbed Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01061_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Crimson",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 171
+  },
+  {
+    "id": "athletic-zipup-thermal",
+    "slug": "athletic-zipup-thermal",
+    "name": "Athletic Zipup",
+    "category": "hoodies",
+    "price": 2599,
+    "compareAtPrice": 7400,
+    "currency": "USD",
+    "description": "Athletic Zipup in thermal. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Thermal",
+        "slug": "thermal",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5433_CONCRETE_a9bccfb8-7c37-484d-b1b4-ac076d8a2cda.jpg",
+            "alt": "Athletic Zipup, Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5440_concrete.jpg",
+            "alt": "Athletic Zipup, Thermal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A5435_CONCRETE_4c4fba98-ec02-4d32-83b2-198cfd7a7559.jpg",
+            "alt": "Athletic Zipup, Thermal",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 172
+  },
+  {
+    "id": "pumpkin-patch-pullover-coal-orange",
+    "slug": "pumpkin-patch-pullover-coal-orange",
+    "name": "Pumpkin Patch Pullover",
+    "category": "hoodies",
+    "price": 3099,
+    "currency": "USD",
+    "description": "Pumpkin Patch Pullover in coal/orange. Imported from the Ditch hoodies collection.",
+    "details": [],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOutSizes": [],
+    "colors": [
+      {
+        "name": "Coal/Orange",
+        "slug": "coal-orange",
+        "swatch": "#bdb6ab",
+        "images": [
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1589_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1593_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A1590_Concrete.jpg",
+            "alt": "Pumpkin Patch Pullover, Coal/Orange",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    ],
+    "isNew": false,
+    "releasedAt": "2026-12-10",
+    "featuredRank": 173
   },
   {
     "id": "blank-zipup-coal",
@@ -8957,7 +8108,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 196
+    "featuredRank": 174
   },
   {
     "id": "cheetah-zipup-safari",
@@ -9008,7 +8159,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 197
+    "featuredRank": 175
   },
   {
     "id": "cheetah-zipup-coal",
@@ -9059,7 +8210,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 198
+    "featuredRank": 176
   },
   {
     "id": "blank-zipup-sand",
@@ -9110,7 +8261,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 199
+    "featuredRank": 177
   },
   {
     "id": "blank-zipup-baby-pink",
@@ -9161,7 +8312,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 200
+    "featuredRank": 178
   },
   {
     "id": "blank-zipup-navy",
@@ -9212,7 +8363,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 201
+    "featuredRank": 179
   },
   {
     "id": "blank-zipup-mocha",
@@ -9263,7 +8414,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 202
+    "featuredRank": 180
   },
   {
     "id": "blank-zipup-crimson",
@@ -9314,7 +8465,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 203
+    "featuredRank": 181
   },
   {
     "id": "blank-zipup-ash",
@@ -9365,7 +8516,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 204
+    "featuredRank": 182
   },
   {
     "id": "ribbed-knit-pullover-coal",
@@ -9409,7 +8560,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 205
+    "featuredRank": 183
   },
   {
     "id": "leftbehind-college-pullover-ash",
@@ -9454,7 +8605,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 206
+    "featuredRank": 184
   },
   {
     "id": "leftbehind-college-pullover-navy",
@@ -9505,7 +8656,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 207
+    "featuredRank": 185
   },
   {
     "id": "leftbehind-college-pullover-coal",
@@ -9550,7 +8701,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 208
+    "featuredRank": 186
   },
   {
     "id": "pumpkin-patch-pullover-orange-white",
@@ -9600,7 +8751,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 209
+    "featuredRank": 187
   },
   {
     "id": "pumpkin-patch-pullover-coal-coal",
@@ -9650,7 +8801,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 210
+    "featuredRank": 188
   },
   {
     "id": "missing-bat-pullover-ash",
@@ -9695,7 +8846,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 211
+    "featuredRank": 189
   },
   {
     "id": "missing-bat-pullover-coal",
@@ -9740,7 +8891,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 212
+    "featuredRank": 190
   },
   {
     "id": "missing-bat-pullover-crimson",
@@ -9785,7 +8936,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 213
+    "featuredRank": 191
   },
   {
     "id": "track-hoodie-crimson",
@@ -9835,7 +8986,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 214
+    "featuredRank": 192
   },
   {
     "id": "track-hoodie-mocha",
@@ -9885,7 +9036,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 215
+    "featuredRank": 193
   },
   {
     "id": "track-hoodie-sand",
@@ -9935,7 +9086,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 216
+    "featuredRank": 194
   },
   {
     "id": "track-hoodie-grape",
@@ -9985,7 +9136,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 217
+    "featuredRank": 195
   },
   {
     "id": "track-hoodie-coal",
@@ -10035,7 +9186,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 218
+    "featuredRank": 196
   },
   {
     "id": "embroidered-vine-pullover-coal",
@@ -10080,7 +9231,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 219
+    "featuredRank": 197
   },
   {
     "id": "embroidered-vine-zipup-coal",
@@ -10124,7 +9275,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 220
+    "featuredRank": 198
   },
   {
     "id": "blank-pullover-pink-1",
@@ -10168,7 +9319,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 221
+    "featuredRank": 199
   },
   {
     "id": "blank-pullover-pink",
@@ -10212,7 +9363,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 222
+    "featuredRank": 200
   },
   {
     "id": "copy-of-blank-pullover-mocha",
@@ -10256,7 +9407,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 223
+    "featuredRank": 201
   },
   {
     "id": "blank-pullover-purple",
@@ -10306,7 +9457,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 224
+    "featuredRank": 202
   },
   {
     "id": "blank-pullover-ash",
@@ -10356,7 +9507,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 225
+    "featuredRank": 203
   },
   {
     "id": "blank-pullover-coal-1",
@@ -10400,7 +9551,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 226
+    "featuredRank": 204
   },
   {
     "id": "blank-pullover-coal",
@@ -10444,7 +9595,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 227
+    "featuredRank": 205
   },
   {
     "id": "blank-pullover-sand",
@@ -10488,7 +9639,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 228
+    "featuredRank": 206
   },
   {
     "id": "missing-patch-pullover-flint",
@@ -10539,7 +9690,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 229
+    "featuredRank": 207
   },
   {
     "id": "missing-patch-pullover-ash",
@@ -10590,7 +9741,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 230
+    "featuredRank": 208
   },
   {
     "id": "missing-patch-pullover-purple",
@@ -10641,7 +9792,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 231
+    "featuredRank": 209
   },
   {
     "id": "missing-patch-pullover-crimson",
@@ -10692,7 +9843,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 232
+    "featuredRank": 210
   },
   {
     "id": "missing-patch-pullover-coal",
@@ -10743,7 +9894,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 233
+    "featuredRank": 211
   },
   {
     "id": "masked-hoodie-baby-pink",
@@ -10794,7 +9945,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 234
+    "featuredRank": 212
   },
   {
     "id": "knitted-pullover-coal",
@@ -10845,7 +9996,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 235
+    "featuredRank": 213
   },
   {
     "id": "masked-hoodie-navy",
@@ -10896,7 +10047,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 236
+    "featuredRank": 214
   },
   {
     "id": "masked-hoodie-crimson-1",
@@ -10947,7 +10098,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 237
+    "featuredRank": 215
   },
   {
     "id": "masked-hoodie-mocha",
@@ -10998,7 +10149,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 238
+    "featuredRank": 216
   },
   {
     "id": "masked-hoodie-ash-1",
@@ -11049,7 +10200,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 239
+    "featuredRank": 217
   },
   {
     "id": "masked-hoodie-coal",
@@ -11100,7 +10251,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 240
+    "featuredRank": 218
   },
   {
     "id": "masked-hoodie-creme",
@@ -11145,7 +10296,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 241
+    "featuredRank": 219
   },
   {
     "id": "masked-hoodie-pine-1",
@@ -11196,7 +10347,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 242
+    "featuredRank": 220
   },
   {
     "id": "masked-hoodie-sand",
@@ -11247,7 +10398,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 243
+    "featuredRank": 221
   },
   {
     "id": "womens-cropped-zip-coal",
@@ -11298,7 +10449,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 244
+    "featuredRank": 222
   },
   {
     "id": "womens-cropped-zip-baby-pink",
@@ -11349,7 +10500,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 245
+    "featuredRank": 223
   },
   {
     "id": "womens-cropped-zip-ash",
@@ -11394,7 +10545,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 246
+    "featuredRank": 224
   },
   {
     "id": "womens-cropped-zip-crimson",
@@ -11439,7 +10590,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 247
+    "featuredRank": 225
   },
   {
     "id": "womens-cropped-zip-flint",
@@ -11490,7 +10641,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 248
+    "featuredRank": 226
   },
   {
     "id": "womens-cropped-zip-heather",
@@ -11541,7 +10692,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 249
+    "featuredRank": 227
   },
   {
     "id": "womens-cropped-zip-navy",
@@ -11592,7 +10743,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 250
+    "featuredRank": 228
   },
   {
     "id": "athletic-barbed-pullover-pine",
@@ -11637,7 +10788,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 251
+    "featuredRank": 229
   },
   {
     "id": "biker-hoodie-ash",
@@ -11687,7 +10838,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 252
+    "featuredRank": 230
   },
   {
     "id": "biker-hoodie-coal",
@@ -11737,7 +10888,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 253
+    "featuredRank": 231
   },
   {
     "id": "biker-hoodie-crimson",
@@ -11787,7 +10938,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 254
+    "featuredRank": 232
   },
   {
     "id": "biker-hoodie-flint",
@@ -11837,7 +10988,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 255
+    "featuredRank": 233
   },
   {
     "id": "biker-hoodie-heather-grey",
@@ -11887,7 +11038,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 256
+    "featuredRank": 234
   },
   {
     "id": "biker-hoodie-mocha",
@@ -11937,7 +11088,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 257
+    "featuredRank": 235
   },
   {
     "id": "biker-hoodie-sand",
@@ -11987,7 +11138,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 258
+    "featuredRank": 236
   },
   {
     "id": "summit-zipup-coal",
@@ -12037,7 +11188,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 259
+    "featuredRank": 237
   },
   {
     "id": "summit-zipup-coal-thermal",
@@ -12087,7 +11238,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 260
+    "featuredRank": 238
   },
   {
     "id": "summit-zipup-ash",
@@ -12138,7 +11289,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 261
+    "featuredRank": 239
   },
   {
     "id": "summit-zipup-bleu",
@@ -12189,7 +11340,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 262
+    "featuredRank": 240
   },
   {
     "id": "summit-zipup-crimson",
@@ -12240,7 +11391,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 263
+    "featuredRank": 241
   },
   {
     "id": "summit-zipup-flint",
@@ -12290,7 +11441,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 264
+    "featuredRank": 242
   },
   {
     "id": "summit-zipup-heather-grey",
@@ -12340,7 +11491,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 265
+    "featuredRank": 243
   },
   {
     "id": "summit-zipup-pine",
@@ -12391,7 +11542,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 266
+    "featuredRank": 244
   },
   {
     "id": "summit-zipup-white",
@@ -12441,7 +11592,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 267
+    "featuredRank": 245
   },
   {
     "id": "summit-masked-hoodie-ash",
@@ -12491,7 +11642,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 268
+    "featuredRank": 246
   },
   {
     "id": "summit-masked-hoodie-bleu",
@@ -12541,7 +11692,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 269
+    "featuredRank": 247
   },
   {
     "id": "summit-masked-hoodie-coal",
@@ -12591,7 +11742,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 270
+    "featuredRank": 248
   },
   {
     "id": "summit-masked-hoodie-coal-thermal",
@@ -12641,7 +11792,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 271
+    "featuredRank": 249
   },
   {
     "id": "summit-masked-hoodie-crimson",
@@ -12691,7 +11842,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 272
+    "featuredRank": 250
   },
   {
     "id": "summit-masked-hoodie-flint",
@@ -12741,7 +11892,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 273
+    "featuredRank": 251
   },
   {
     "id": "summit-masked-hoodie-heather-grey",
@@ -12791,7 +11942,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 274
+    "featuredRank": 252
   },
   {
     "id": "summit-masked-hoodie-pine",
@@ -12841,7 +11992,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 275
+    "featuredRank": 253
   },
   {
     "id": "summit-masked-hoodie-white",
@@ -12891,7 +12042,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 276
+    "featuredRank": 254
   },
   {
     "id": "mended-zipup-coal",
@@ -12941,7 +12092,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 277
+    "featuredRank": 255
   },
   {
     "id": "untitled-aug9_16-38",
@@ -12991,7 +12142,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 278
+    "featuredRank": 256
   },
   {
     "id": "masked-hoodie-noir",
@@ -13042,7 +12193,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 279
+    "featuredRank": 257
   },
   {
     "id": "nightmare-pullover-coal",
@@ -13092,7 +12243,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 280
+    "featuredRank": 258
   },
   {
     "id": "faces-pullover-coal",
@@ -13142,7 +12293,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 281
+    "featuredRank": 259
   },
   {
     "id": "resort-zipup-navy",
@@ -13193,7 +12344,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 282
+    "featuredRank": 260
   },
   {
     "id": "resort-zipup-heather",
@@ -13244,7 +12395,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 283
+    "featuredRank": 261
   },
   {
     "id": "double-layered-blank-zipup-camo",
@@ -13295,7 +12446,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 284
+    "featuredRank": 262
   },
   {
     "id": "snow-tribal-zipup-white",
@@ -13345,7 +12496,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 285
+    "featuredRank": 263
   },
   {
     "id": "sport-track-hoodie-blk-ash",
@@ -13396,7 +12547,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 286
+    "featuredRank": 264
   },
   {
     "id": "sport-track-hoodie-wht-flint",
@@ -13447,7 +12598,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 287
+    "featuredRank": 265
   },
   {
     "id": "masked-hoodie-matcha",
@@ -13498,7 +12649,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 288
+    "featuredRank": 266
   },
   {
     "id": "masked-hoodie-pine",
@@ -13549,7 +12700,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 289
+    "featuredRank": 267
   },
   {
     "id": "ruin-zipup-blue",
@@ -13600,7 +12751,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 290
+    "featuredRank": 268
   },
   {
     "id": "ruin-zipup-sand",
@@ -13651,7 +12802,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 291
+    "featuredRank": 269
   },
   {
     "id": "ruin-zipup-dawn",
@@ -13702,7 +12853,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 292
+    "featuredRank": 270
   },
   {
     "id": "ruin-zipup-cement",
@@ -13753,7 +12904,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 293
+    "featuredRank": 271
   },
   {
     "id": "ruin-pullover-ash",
@@ -13804,7 +12955,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 294
+    "featuredRank": 272
   },
   {
     "id": "masked-hoodie-heather",
@@ -13855,7 +13006,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 295
+    "featuredRank": 273
   },
   {
     "id": "double-layered-canvas-hoodie-noir",
@@ -13906,7 +13057,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 296
+    "featuredRank": 274
   },
   {
     "id": "ruin-masked-hoodie-coal",
@@ -13957,7 +13108,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 297
+    "featuredRank": 275
   },
   {
     "id": "ruin-masked-hoodie-heather",
@@ -14008,7 +13159,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 298
+    "featuredRank": 276
   },
   {
     "id": "masked-hoodie-camo",
@@ -14059,7 +13210,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 299
+    "featuredRank": 277
   },
   {
     "id": "coated-zipup-waxed-noir",
@@ -14110,7 +13261,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 300
+    "featuredRank": 278
   },
   {
     "id": "reverse-coated-zipup-waxed-noir",
@@ -14161,7 +13312,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 301
+    "featuredRank": 279
   },
   {
     "id": "cross-zipup-coal",
@@ -14212,7 +13363,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 302
+    "featuredRank": 280
   },
   {
     "id": "warden-pullover-cement",
@@ -14262,7 +13413,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 303
+    "featuredRank": 281
   },
   {
     "id": "warden-pullover-coal",
@@ -14312,6 +13463,6 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-10",
-    "featuredRank": 304
+    "featuredRank": 282
   }
 ];

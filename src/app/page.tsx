@@ -10,7 +10,7 @@ import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { getCategories, getNewArrivals, getProductsBySlugs } from "@/lib/products";
 
 /** Pieces worn in the featured look, in caption order. */
-const FEATURED_LOOK_SLUGS = ["bankroll-club-long-sleeve", "saint-studded-denim-washed-tan"];
+const FEATURED_LOOK_SLUGS = ["bankroll-club-long-sleeve", "barbed-wire-denim-coal-1"];
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },

@@ -64,6 +64,30 @@ export const EXCLUDED_HANDLES: Record<string, string> = {
   "faded-denim-jacket-dirty-wash": "Removed from the storefront on request",
   "faded-denim-jacket-dark-wash": "Removed from the storefront on request",
   "faded-denim-jacket-light-wash": "Removed from the storefront on request",
+  // Pulled 2026-12-09: the original Bucke jeans, cleared from the top of
+  // the Pants & Jeans grid down to the Cargo Baggy / Tiger Embroidery row.
+  "bunny-alex-crystal-wash-jeans": "Removed from the storefront on request",
+  "spray-paint-jeans": "Removed from the storefront on request",
+  "rhinestone-jeans": "Removed from the storefront on request",
+  "starburst-rhinestone-denim-shorts": "Removed from the storefront on request",
+  "flame-denim-pink-acid-wash": "Removed from the storefront on request",
+  "snake-denim-teal-python": "Removed from the storefront on request",
+  "saint-studded-denim-washed-tan": "Removed from the storefront on request",
+  "saint-faded-jeans": "Removed from the storefront on request",
+  "ggg-patch-denim-jeans": "Removed from the storefront on request",
+  "embellished-cargo-denim": "Removed from the storefront on request",
+  "painters-cargo-pants": "Removed from the storefront on request",
+  "saints-leopard-jeans": "Removed from the storefront on request",
+  "camo-graffiti-jeans": "Removed from the storefront on request",
+  "text-graphic-jeans": "Removed from the storefront on request",
+  "patchwork-jeans": "Removed from the storefront on request",
+  "distressed-baggy-jeans": "Removed from the storefront on request",
+  "patchwork-jeans-light-blue": "Removed from the storefront on request",
+  "floral-pocket-jeans": "Removed from the storefront on request",
+  "faded-baggy-jeans": "Removed from the storefront on request",
+  "cargo-baggy-jeans": "Removed from the storefront on request",
+  "tiger-embroidery-jeans": "Removed from the storefront on request",
+  "rhinestone-wash-jeans": "Removed from the storefront on request",
 };
 
 /**
