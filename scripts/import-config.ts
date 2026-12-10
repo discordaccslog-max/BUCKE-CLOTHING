@@ -90,6 +90,7 @@ export const IMAGE_OVERRIDES: Record<string, { src: string; alt?: string }[]> = 
   "haunted-mound-polo": [
     { src: "/products/haunted-mound-polo/red.webp", alt: "Haunted Mound Polo, red" },
     { src: "/products/haunted-mound-polo/royal-blue.webp", alt: "Haunted Mound Polo, royal blue" },
+    { src: "/products/haunted-mound-polo/white.webp", alt: "Haunted Mound Polo, white" },
   ],
   "bandana-star-camo-hoodie": [{ src: "/products/bandana-star-camo-hoodie/front.webp", alt: "Bandana Star Camo Hoodie" }],
   "cross-long-sleeve-tee": [{ src: "/products/cross-long-sleeve-tee/front.webp", alt: "Cross Long Sleeve Tee" }],
@@ -235,6 +236,7 @@ export const COLOR_SWATCHES: Record<string, string> = {
   "baby blue": "#b5d1ea",
   sand: "#cbb9a0",
   cream: "#e6d9bf",
+  white: "#ffffff",
   "washed olive": "#5d5a3a",
   "olive / grey multi": "#6c6b56",
   "pink acid wash": "#d58a92",

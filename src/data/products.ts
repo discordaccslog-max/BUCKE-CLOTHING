@@ -708,7 +708,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 16
   },
   {
@@ -860,7 +860,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 20
   },
   {
@@ -1088,7 +1088,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 26
   },
   {
@@ -1240,7 +1240,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 30
   },
   {
@@ -1278,7 +1278,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 31
   },
   {
@@ -1392,7 +1392,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 34
   },
   {
@@ -1430,7 +1430,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 35
   },
   {
@@ -1544,7 +1544,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 38
   },
   {
@@ -1582,7 +1582,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 39
   },
   {
@@ -1696,7 +1696,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 42
   },
   {
@@ -1734,7 +1734,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 43
   },
   {
@@ -1848,7 +1848,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 46
   },
   {
@@ -1886,7 +1886,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 47
   },
   {
@@ -2000,7 +2000,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 50
   },
   {
@@ -2038,7 +2038,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 51
   },
   {
@@ -2152,7 +2152,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 54
   },
   {
@@ -2190,7 +2190,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 55
   },
   {
@@ -2228,7 +2228,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 56
   },
   {
@@ -2304,7 +2304,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 58
   },
   {
@@ -2342,7 +2342,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 59
   },
   {
@@ -2380,7 +2380,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 60
   },
   {
@@ -2456,7 +2456,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 62
   },
   {
@@ -2494,7 +2494,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 63
   },
   {
@@ -2532,7 +2532,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 64
   },
   {
@@ -2608,7 +2608,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 66
   },
   {
@@ -2646,7 +2646,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 67
   },
   {
@@ -2684,7 +2684,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 68
   },
   {
@@ -2760,7 +2760,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 70
   },
   {
@@ -2798,7 +2798,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 71
   },
   {
@@ -2836,7 +2836,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 72
   },
   {
@@ -2912,7 +2912,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 74
   },
   {
@@ -2950,7 +2950,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 75
   },
   {
@@ -2988,7 +2988,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 76
   },
   {
@@ -3064,7 +3064,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 78
   },
   {
@@ -3102,7 +3102,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 79
   },
   {
@@ -3140,7 +3140,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 80
   },
   {
@@ -3216,7 +3216,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 82
   },
   {
@@ -3226,7 +3226,7 @@ export const products: Product[] = [
     "category": "shirts",
     "price": 1899,
     "currency": "USD",
-    "description": "Short-sleeve cotton pique polo with a contrast black collar and a colour-blocked chest panel carrying an embroidered Haunted Mound wordmark. Dead-tree crest stitched at the right chest, flag patch at the left, appliqued numerals on both sleeves. Two-button placket, straight hem.",
+    "description": "Short-sleeve cotton pique polo with a ribbed collar and a colour-blocked chest panel carrying an embroidered Haunted Mound wordmark. Dead-tree crest stitched at the right chest, flag patch at the left, appliqued numerals on both sleeves. Two-button placket, straight hem.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3255,6 +3255,12 @@ export const products: Product[] = [
             "alt": "Haunted Mound Polo, royal blue",
             "width": 1200,
             "height": 1200
+          },
+          {
+            "src": "/products/haunted-mound-polo/white.webp",
+            "alt": "Haunted Mound Polo, white",
+            "width": 1200,
+            "height": 1200
           }
         ]
       },
@@ -3274,12 +3280,43 @@ export const products: Product[] = [
             "alt": "Haunted Mound Polo, red",
             "width": 1200,
             "height": 1200
+          },
+          {
+            "src": "/products/haunted-mound-polo/white.webp",
+            "alt": "Haunted Mound Polo, white",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "White",
+        "slug": "white",
+        "swatch": "#ffffff",
+        "images": [
+          {
+            "src": "/products/haunted-mound-polo/white.webp",
+            "alt": "Haunted Mound Polo, white",
+            "width": 1200,
+            "height": 1200
+          },
+          {
+            "src": "/products/haunted-mound-polo/red.webp",
+            "alt": "Haunted Mound Polo, red",
+            "width": 1200,
+            "height": 1200
+          },
+          {
+            "src": "/products/haunted-mound-polo/royal-blue.webp",
+            "alt": "Haunted Mound Polo, royal blue",
+            "width": 1200,
+            "height": 1200
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 83
   },
   {
@@ -3317,7 +3354,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 84
   },
   {
@@ -3393,7 +3430,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 86
   },
   {
@@ -3431,7 +3468,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 87
   },
   {
@@ -3507,7 +3544,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 89
   },
   {
@@ -3545,7 +3582,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 90
   },
   {
@@ -3621,7 +3658,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 92
   },
   {
@@ -3659,7 +3696,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 93
   },
   {
@@ -3735,7 +3772,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 95
   },
   {
@@ -3979,7 +4016,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 98
   },
   {
@@ -4081,7 +4118,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 100
   },
   {
@@ -4183,7 +4220,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 102
   },
   {
@@ -4285,7 +4322,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 104
   },
   {
@@ -4387,7 +4424,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 106
   },
   {
@@ -4489,7 +4526,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 108
   },
   {
@@ -4591,7 +4628,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 110
   },
   {
@@ -4693,7 +4730,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 112
   },
   {
@@ -4795,7 +4832,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 114
   },
   {
@@ -4885,7 +4922,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 116
   },
   {
@@ -4986,7 +5023,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 118
   },
   {
@@ -5088,7 +5125,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 120
   },
   {
@@ -5190,7 +5227,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 122
   },
   {
@@ -5292,7 +5329,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 124
   },
   {
@@ -5394,7 +5431,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 126
   },
   {
@@ -5496,7 +5533,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 128
   },
   {
@@ -5598,7 +5635,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 130
   },
   {
@@ -5700,7 +5737,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 132
   },
   {
@@ -5802,7 +5839,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 134
   },
   {
@@ -5904,7 +5941,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 136
   },
   {
@@ -6006,7 +6043,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 138
   },
   {
@@ -6108,7 +6145,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 140
   },
   {
@@ -6210,7 +6247,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 142
   },
   {
@@ -6312,7 +6349,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 144
   },
   {
@@ -6414,7 +6451,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 146
   },
   {
@@ -6516,7 +6553,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 148
   },
   {
@@ -6555,7 +6592,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 149
   },
   {
@@ -6605,7 +6642,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 150
   },
   {
@@ -6650,7 +6687,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 151
   },
   {
@@ -6701,7 +6738,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 152
   },
   {
@@ -6746,7 +6783,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 153
   },
   {
@@ -6796,7 +6833,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 154
   },
   {
@@ -6841,7 +6878,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 155
   },
   {
@@ -6886,7 +6923,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 156
   },
   {
@@ -6931,7 +6968,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 157
   },
   {
@@ -6982,7 +7019,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 158
   },
   {
@@ -7027,7 +7064,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 159
   },
   {
@@ -7072,7 +7109,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 160
   },
   {
@@ -7117,7 +7154,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 161
   },
   {
@@ -7168,7 +7205,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 162
   },
   {
@@ -7213,7 +7250,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 163
   },
   {
@@ -7264,7 +7301,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 164
   },
   {
@@ -7309,7 +7346,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 165
   },
   {
@@ -7360,7 +7397,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 166
   },
   {
@@ -7410,7 +7447,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 167
   },
   {
@@ -7461,7 +7498,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 168
   },
   {
@@ -7511,7 +7548,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 169
   },
   {
@@ -7562,7 +7599,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 170
   },
   {
@@ -7613,7 +7650,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 171
   },
   {
@@ -7663,7 +7700,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 172
   },
   {
@@ -7764,7 +7801,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 174
   },
   {
@@ -7865,7 +7902,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 176
   },
   {
@@ -7967,7 +8004,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 178
   },
   {
@@ -8069,7 +8106,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 180
   },
   {
@@ -8171,7 +8208,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 182
   },
   {
@@ -8277,7 +8314,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 184
   },
   {
@@ -8384,7 +8421,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 186
   },
   {
@@ -8491,7 +8528,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 188
   },
   {
@@ -8598,7 +8635,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 190
   },
   {
@@ -8706,7 +8743,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 192
   },
   {
@@ -8812,7 +8849,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 194
   },
   {
@@ -8919,7 +8956,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 196
   },
   {
@@ -8970,7 +9007,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 197
   },
   {
@@ -9021,7 +9058,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 198
   },
   {
@@ -9072,7 +9109,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 199
   },
   {
@@ -9123,7 +9160,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 200
   },
   {
@@ -9174,7 +9211,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 201
   },
   {
@@ -9225,7 +9262,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 202
   },
   {
@@ -9276,7 +9313,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 203
   },
   {
@@ -9327,7 +9364,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 204
   },
   {
@@ -9371,7 +9408,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 205
   },
   {
@@ -9416,7 +9453,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 206
   },
   {
@@ -9467,7 +9504,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 207
   },
   {
@@ -9512,7 +9549,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 208
   },
   {
@@ -9562,7 +9599,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 209
   },
   {
@@ -9612,7 +9649,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 210
   },
   {
@@ -9657,7 +9694,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 211
   },
   {
@@ -9702,7 +9739,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 212
   },
   {
@@ -9747,7 +9784,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 213
   },
   {
@@ -9797,7 +9834,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 214
   },
   {
@@ -9847,7 +9884,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 215
   },
   {
@@ -9897,7 +9934,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 216
   },
   {
@@ -9947,7 +9984,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 217
   },
   {
@@ -9997,7 +10034,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 218
   },
   {
@@ -10042,7 +10079,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 219
   },
   {
@@ -10086,7 +10123,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 220
   },
   {
@@ -10130,7 +10167,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 221
   },
   {
@@ -10174,7 +10211,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 222
   },
   {
@@ -10218,7 +10255,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 223
   },
   {
@@ -10268,7 +10305,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 224
   },
   {
@@ -10318,7 +10355,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 225
   },
   {
@@ -10362,7 +10399,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 226
   },
   {
@@ -10406,7 +10443,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 227
   },
   {
@@ -10450,7 +10487,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 228
   },
   {
@@ -10501,7 +10538,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 229
   },
   {
@@ -10552,7 +10589,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 230
   },
   {
@@ -10603,7 +10640,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 231
   },
   {
@@ -10654,7 +10691,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 232
   },
   {
@@ -10705,7 +10742,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 233
   },
   {
@@ -10756,7 +10793,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 234
   },
   {
@@ -10807,7 +10844,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 235
   },
   {
@@ -10858,7 +10895,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 236
   },
   {
@@ -10909,7 +10946,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 237
   },
   {
@@ -10960,7 +10997,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 238
   },
   {
@@ -11011,7 +11048,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 239
   },
   {
@@ -11062,7 +11099,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 240
   },
   {
@@ -11107,7 +11144,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 241
   },
   {
@@ -11158,7 +11195,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 242
   },
   {
@@ -11209,7 +11246,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 243
   },
   {
@@ -11260,7 +11297,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 244
   },
   {
@@ -11311,7 +11348,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 245
   },
   {
@@ -11356,7 +11393,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 246
   },
   {
@@ -11401,7 +11438,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 247
   },
   {
@@ -11452,7 +11489,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 248
   },
   {
@@ -11503,7 +11540,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 249
   },
   {
@@ -11554,7 +11591,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 250
   },
   {
@@ -11599,7 +11636,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 251
   },
   {
@@ -11649,7 +11686,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 252
   },
   {
@@ -11699,7 +11736,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 253
   },
   {
@@ -11749,7 +11786,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 254
   },
   {
@@ -11799,7 +11836,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 255
   },
   {
@@ -11849,7 +11886,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 256
   },
   {
@@ -11899,7 +11936,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 257
   },
   {
@@ -11949,7 +11986,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 258
   },
   {
@@ -11999,7 +12036,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 259
   },
   {
@@ -12049,7 +12086,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 260
   },
   {
@@ -12100,7 +12137,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 261
   },
   {
@@ -12151,7 +12188,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 262
   },
   {
@@ -12202,7 +12239,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 263
   },
   {
@@ -12252,7 +12289,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 264
   },
   {
@@ -12302,7 +12339,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 265
   },
   {
@@ -12353,7 +12390,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 266
   },
   {
@@ -12379,7 +12416,7 @@ export const products: Product[] = [
       {
         "name": "White",
         "slug": "white",
-        "swatch": "#bdb6ab",
+        "swatch": "#ffffff",
         "images": [
           {
             "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00318_CONCRETE.jpg",
@@ -12403,7 +12440,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 267
   },
   {
@@ -12453,7 +12490,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 268
   },
   {
@@ -12503,7 +12540,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 269
   },
   {
@@ -12553,7 +12590,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 270
   },
   {
@@ -12603,7 +12640,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 271
   },
   {
@@ -12653,7 +12690,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 272
   },
   {
@@ -12703,7 +12740,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 273
   },
   {
@@ -12753,7 +12790,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 274
   },
   {
@@ -12803,7 +12840,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 275
   },
   {
@@ -12829,7 +12866,7 @@ export const products: Product[] = [
       {
         "name": "White",
         "slug": "white",
-        "swatch": "#bdb6ab",
+        "swatch": "#ffffff",
         "images": [
           {
             "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00645_CONCRETE.jpg",
@@ -12853,7 +12890,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 276
   },
   {
@@ -12903,7 +12940,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 277
   },
   {
@@ -12953,7 +12990,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 278
   },
   {
@@ -13004,7 +13041,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 279
   },
   {
@@ -13054,7 +13091,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 280
   },
   {
@@ -13104,7 +13141,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 281
   },
   {
@@ -13155,7 +13192,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 282
   },
   {
@@ -13206,7 +13243,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 283
   },
   {
@@ -13257,7 +13294,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 284
   },
   {
@@ -13283,7 +13320,7 @@ export const products: Product[] = [
       {
         "name": "White",
         "slug": "white",
-        "swatch": "#bdb6ab",
+        "swatch": "#ffffff",
         "images": [
           {
             "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03199_45.png",
@@ -13307,7 +13344,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 285
   },
   {
@@ -13358,7 +13395,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 286
   },
   {
@@ -13409,7 +13446,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 287
   },
   {
@@ -13460,7 +13497,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 288
   },
   {
@@ -13511,7 +13548,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 289
   },
   {
@@ -13562,7 +13599,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 290
   },
   {
@@ -13613,7 +13650,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 291
   },
   {
@@ -13664,7 +13701,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 292
   },
   {
@@ -13715,7 +13752,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 293
   },
   {
@@ -13766,7 +13803,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 294
   },
   {
@@ -13817,7 +13854,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 295
   },
   {
@@ -13868,7 +13905,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 296
   },
   {
@@ -13919,7 +13956,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 297
   },
   {
@@ -13970,7 +14007,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 298
   },
   {
@@ -14021,7 +14058,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 299
   },
   {
@@ -14072,7 +14109,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 300
   },
   {
@@ -14123,7 +14160,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 301
   },
   {
@@ -14174,7 +14211,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 302
   },
   {
@@ -14224,7 +14261,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 303
   },
   {
@@ -14274,7 +14311,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "featuredRank": 304
   }
 ];
