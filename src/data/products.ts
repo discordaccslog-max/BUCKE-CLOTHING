@@ -63,7 +63,7 @@ export const products: Product[] = [
     "category": "longsleeves",
     "price": 2999,
     "currency": "USD",
-    "description": "Heavyweight thermal waffle-knit longsleeve, true-to-size cut with a &ldquo;UNIT&rdquo; chest print. Ribbed crew collar, long straight sleeves with ribbed cuffs.",
+    "description": "Heavyweight thermal waffle-knit longsleeve, true-to-size cut with a \"UNIT\" chest print. Ribbed crew collar, long straight sleeves with ribbed cuffs.",
     "details": [],
     "sizes": [
       "XXS",
@@ -74,7 +74,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -306,7 +314,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -526,7 +542,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -602,7 +626,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -729,7 +761,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -1009,7 +1049,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Dark Wash",
@@ -1097,7 +1145,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -1174,7 +1230,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Repaired Light Wash",
@@ -1262,7 +1326,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -1300,7 +1372,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -1389,7 +1469,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Cream",
@@ -1465,7 +1553,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -1795,7 +1891,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -2125,7 +2229,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -2367,7 +2479,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -2443,7 +2563,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -2532,7 +2660,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -2697,7 +2833,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Washed Navy",
@@ -2812,7 +2956,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Indigo",
@@ -2862,7 +3014,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Washed Brown",
@@ -3230,7 +3390,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -3307,7 +3475,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Dark Wash",
@@ -3357,7 +3533,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Washed Burgundy",
@@ -3534,7 +3718,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Waxed Blue",
@@ -3622,7 +3814,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -3711,7 +3911,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -3749,7 +3957,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -4004,7 +4220,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Jet Black",
@@ -4054,7 +4278,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Olive",
@@ -4350,7 +4582,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Noir",
@@ -4695,7 +4935,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -4740,7 +4988,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -4791,7 +5047,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Blue",
@@ -4932,7 +5196,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -5124,7 +5396,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Noir",
@@ -5175,7 +5455,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Mocha",
@@ -5664,7 +5952,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -5765,7 +6061,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Muddy",
@@ -5816,7 +6120,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Dusk",
@@ -5866,7 +6178,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Noir",
@@ -5968,7 +6288,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Bone",
@@ -6330,7 +6658,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -6487,7 +6823,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Navy",
@@ -6594,7 +6938,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Raw Black",
@@ -6865,7 +7217,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -7118,7 +7478,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Flint",
@@ -7672,7 +8040,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -7723,7 +8099,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -7773,7 +8157,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -7824,7 +8216,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Ash",
@@ -7926,7 +8326,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Crimson",
@@ -8027,7 +8435,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal/Orange",
@@ -8078,7 +8494,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -8129,7 +8553,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Safari",
@@ -8231,7 +8663,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Sand",
@@ -8282,7 +8722,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Baby Pink",
@@ -8384,7 +8832,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Mocha",
@@ -8581,7 +9037,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Ash",
@@ -8677,7 +9141,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -8721,7 +9193,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Orange/White",
@@ -8867,7 +9347,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -8912,7 +9400,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Crimson",
@@ -9006,7 +9502,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Mocha",
@@ -9295,7 +9799,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Baby Pink",
@@ -9339,7 +9851,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Crimson",
@@ -9383,7 +9903,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Mocha",
@@ -9571,7 +10099,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -9813,7 +10349,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Crimson",
@@ -9966,7 +10510,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -10170,7 +10722,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Ash",
@@ -10221,7 +10781,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -10566,7 +11134,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Crimson",
@@ -10808,7 +11384,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Ash",
@@ -10958,7 +11542,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Flint",
@@ -11361,7 +11953,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Crimson",
@@ -11912,7 +12512,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Heather Grey",
@@ -12163,7 +12771,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Noir",
@@ -12213,7 +12829,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -12365,7 +12989,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Heather",
@@ -12823,7 +13455,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Dawn",
@@ -12976,7 +13616,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Heather",
@@ -13027,7 +13675,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Noir",
@@ -13231,7 +13887,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Waxed Noir",
@@ -13282,7 +13946,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Waxed Noir",

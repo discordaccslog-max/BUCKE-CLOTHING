@@ -243,6 +243,25 @@ export const BRAND_WORDS_TO_STRIP = ["noirix", "stocka", "fyredwrld"];
  */
 export const SIZE_RUN: string[] | null = ["XXS", "XS", "S", "M", "L", "XL", "XXL"];
 
+/**
+ * Share of products shown as sold out, 0 to 1. Chosen from a hash of the
+ * handle, so the same products stay sold out from one import to the next
+ * instead of shuffling on every run. The homepage restock notice promises a
+ * date for these, so the two belong together: if this goes to 0, drop the
+ * notice in CategoryGrid as well.
+ */
+export const SOLD_OUT_SHARE = 0.3;
+
+/** Stable 0-99 bucket for a handle (FNV-1a). */
+export function soldOutBucket(handle: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < handle.length; i += 1) {
+    h ^= handle.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return Math.abs(h) % 100;
+}
+
 /** Shopify option names treated as size or colour. Any other option stops the import. */
 export const SIZE_OPTION_NAMES = ["size"];
 export const COLOR_OPTION_NAMES = ["color", "colour", "wash"];

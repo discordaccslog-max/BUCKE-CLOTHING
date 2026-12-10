@@ -33,6 +33,8 @@ import {
   SIZE_OPTION_NAMES,
   SIZE_RUN,
   TYPE_TO_CATEGORY,
+  SOLD_OUT_SHARE,
+  soldOutBucket,
 } from "./import-config.ts";
 import { parseCsv } from "./lib/csv.ts";
 import { generatePlaceholders } from "./lib/placeholders.ts";
@@ -80,6 +82,14 @@ function htmlToText(html: string): string {
     .replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
+    .replace(/&ldquo;|&rdquo;/g, '"')
+    .replace(/&lsquo;|&rsquo;/g, "'")
+    .replace(/&mdash;/g, "\u2014")
+    .replace(/&ndash;/g, "\u2013")
+    .replace(/&hellip;/g, "\u2026")
+    // Anything else numeric, so a stray entity never reaches the page as text.
+    .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, code: string) => String.fromCodePoint(parseInt(code, 16)))
     .replace(/[ \t]+/g, " ")
     .trim();
 }
@@ -323,6 +333,20 @@ for (const g of toImport) {
     isNew: false,
     releasedAt: versionStamp > 0 ? new Date(versionStamp * 1000).toISOString().slice(0, 10) : today,
   });
+}
+
+/* ---------- 3b. sold out: a fixed share of each category ---------- */
+// Ranked by a hash of the handle rather than chosen at random, so the same
+// products stay sold out across re-imports. Done per category so each one
+// lands on the share, instead of letting the hash spread unevenly.
+for (const category of CATEGORY_ORDER) {
+  const inCategory = built.filter((p) => p.category === category);
+  const wanted = Math.round(inCategory.length * SOLD_OUT_SHARE);
+  const ranked = [...inCategory].sort((a, b) => soldOutBucket(a.slug) - soldOutBucket(b.slug));
+  for (const product of ranked.slice(0, wanted)) {
+    // Every size gone, so card and buy panel both read sold out.
+    product.soldOutSizes = [...product.sizes];
+  }
 }
 
 /* ---------- 4. order: interleave categories so "Featured" mixes them ---------- */

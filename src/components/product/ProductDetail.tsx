@@ -37,6 +37,7 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
   const errorId = useId();
   const [guideOpen, setGuideOpen] = useState(false);
   const buyRef = useRef<HTMLButtonElement>(null);
+  const allSoldOut = product.sizes.length > 0 && product.soldOutSizes.length === product.sizes.length;
   const optionsRef = useRef<HTMLDivElement>(null);
 
   // Every colour's photos in one gallery; picking a colour jumps to its first photo.
@@ -217,7 +218,11 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
               })}
             </div>
             <p id={errorId} role="alert" className="mt-3 min-h-5 text-sm text-accent">
-              {sizeError ? "Select a size to add this to your bag." : ""}
+              {allSoldOut
+                ? "Every size is sold out. Back in stock January 3, 2027."
+                : sizeError
+                  ? "Select a size to add this to your bag."
+                  : ""}
             </p>
           </fieldset>
         </div>
@@ -236,13 +241,15 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
               ref={buyRef}
               type="button"
               onClick={onAddToCart}
-              className={cn(bigButtonClasses, "flex-1")}
+              disabled={allSoldOut}
+              className={cn(bigButtonClasses, "flex-1", allSoldOut && "cursor-not-allowed opacity-40")}
             >
               <BagIcon width={24} height={24} strokeWidth={2} />
-              Add to cart
+              {allSoldOut ? "Sold out" : "Add to cart"}
             </button>
           </div>
-          <DeliveryTimeline className="pt-3" />
+          {/* No delivery promise on something that cannot be bought. */}
+          {!allSoldOut && <DeliveryTimeline className="pt-3" />}
         </div>
 
         {checkoutExtras.trustRow && (
@@ -313,7 +320,7 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
           targetRef={optionsRef}
           name={product.name}
           image={color.images[0]}
-          label={stickyBar.buttonLabel}
+          label={allSoldOut ? "Sold out" : stickyBar.buttonLabel}
         />
       )}
     </div>

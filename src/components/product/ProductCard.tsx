@@ -16,6 +16,7 @@ export function ProductCard({ product, sizes, preload, className }: ProductCardP
   const color = product.colors[0];
   const [primary, secondary] = color.images;
   const onSale = product.compareAtPrice && product.compareAtPrice > product.price;
+  const soldOut = product.sizes.length > 0 && product.soldOutSizes.length === product.sizes.length;
 
   return (
     <article className={cn("group relative", className)}>
@@ -30,7 +31,10 @@ export function ProductCard({ product, sizes, preload, className }: ProductCardP
             sizes={sizes}
             preload={preload}
             loading={preload ? "eager" : "lazy"}
-            className="object-contain p-3 transition-[transform,opacity] duration-[1.2s] ease-out-expo group-hover:scale-[1.04]"
+            className={cn(
+              "object-contain p-3 transition-[transform,opacity] duration-[1.2s] ease-out-expo group-hover:scale-[1.04]",
+              soldOut && "opacity-45",
+            )}
           />
           {secondary && (
             <Image
@@ -43,10 +47,16 @@ export function ProductCard({ product, sizes, preload, className }: ProductCardP
               className="object-contain p-3 opacity-0 transition-[transform,opacity] duration-[1.2s] ease-out-expo group-hover:scale-[1.04] group-hover:opacity-100"
             />
           )}
-          {(product.isNew || onSale) && (
-            <span className="type-label absolute left-3 top-3 bg-bone px-2 py-1 text-[0.625rem] text-accent">
-              {onSale ? "Sale" : "New"}
+          {soldOut ? (
+            <span className="type-label absolute top-3 left-3 bg-ink px-2 py-1 text-[0.625rem] text-bone">
+              Sold out
             </span>
+          ) : (
+            (product.isNew || onSale) && (
+              <span className="type-label absolute top-3 left-3 bg-bone px-2 py-1 text-[0.625rem] text-accent">
+                {onSale ? "Sale" : "New"}
+              </span>
+            )
           )}
         </div>
         <div className="mt-3 flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
