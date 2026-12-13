@@ -16,14 +16,19 @@ import { useEffect, useRef } from "react";
  */
 export function TikTokRouteChange() {
   const pathname = usePathname();
-  const seenFirst = useRef(false);
+  const reported = useRef<string | null>(null);
 
   useEffect(() => {
-    // Skip the first run: the snippet's own ttq.page() already covered it.
-    if (!seenFirst.current) {
-      seenFirst.current = true;
+    // The first path is already covered by the snippet's own ttq.page(), so it
+    // is recorded without firing. Comparing paths rather than counting runs
+    // keeps a re-run on the same path from sending a second view, which React
+    // Strict Mode causes in development.
+    if (reported.current === null) {
+      reported.current = pathname;
       return;
     }
+    if (reported.current === pathname) return;
+    reported.current = pathname;
     window.ttq?.page();
   }, [pathname]);
 

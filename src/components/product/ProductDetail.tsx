@@ -13,6 +13,7 @@ import { Sheet } from "@/components/ui/Sheet";
 import { shippingCopy, sizeGuides } from "@/data/size-guides";
 import { actionVideos, badge, checkoutExtras, productInfo, stickyBar } from "@/data/storefront";
 import { cn, formatPrice } from "@/lib/format";
+import { trackAddToCart } from "@/lib/tiktok";
 import { UNNAMED_COLOR, type Product } from "@/types/product";
 import type { ReviewSummary } from "@/types/review";
 import { DeliveryTimeline } from "./DeliveryEstimate";
@@ -59,21 +60,20 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
       sizeGroupRef.current?.querySelector<HTMLInputElement>("input:not(:disabled)")?.focus();
       return false;
     }
-    cartStore.add(
-      {
-        key: `${product.id}:${color.slug}:${size}`,
-        productId: product.id,
-        slug: product.slug,
-        name: product.name,
-        colorName: color.name,
-        colorSlug: color.slug,
-        size,
-        price: product.price,
-        compareAtPrice: product.compareAtPrice && product.compareAtPrice > product.price ? product.compareAtPrice : undefined,
-        image: { src: color.images[0].src, alt: color.images[0].alt },
-      },
-      quantity,
-    );
+    const line = {
+      key: `${product.id}:${color.slug}:${size}`,
+      productId: product.id,
+      slug: product.slug,
+      name: product.name,
+      colorName: color.name,
+      colorSlug: color.slug,
+      size,
+      price: product.price,
+      compareAtPrice: product.compareAtPrice && product.compareAtPrice > product.price ? product.compareAtPrice : undefined,
+      image: { src: color.images[0].src, alt: color.images[0].alt },
+    };
+    cartStore.add(line, quantity);
+    trackAddToCart(line, quantity);
     setQuantity(1);
     return true;
   }
