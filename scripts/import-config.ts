@@ -37,6 +37,14 @@ export const EXCLUDED_TYPES: Record<string, string> = {
  * anything with NOIRIX branding on the garment itself is excluded.
  */
 export const EXCLUDED_HANDLES: Record<string, string> = {
+  "valley-zip-hoodie": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "bandana-patchwork-zip-hoodie-olive-grey-multi": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "cigarette-graphic-zip-hoodie-washed-olive": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "notebook-zip-hoodie": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "painted-faces-hoodie-washed-black": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "camo-graffiti-zip-hoodie": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "camo-14-zip-hoodie": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
+  "sketch-graphic-hoodie": "Removed from the hoodies lead rows at the owner's request, 2026-12-13",
   "distressed-workwear-zip-hoodie-washed-brown": "Carhartt logo patch on the pocket (another brand's trademark)",
   "sabre-graffiti-jeans": "Rotary International emblem patch on the leg (another organisation's trademark)",
   "forest-splatter-hoodie": "California YMCA logo on the chest (another organisation's trademark)",

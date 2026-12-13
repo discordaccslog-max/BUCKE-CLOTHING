@@ -749,14 +749,14 @@ export const products: Product[] = [
     "featuredRank": 16
   },
   {
-    "id": "valley-zip-hoodie",
-    "slug": "valley-zip-hoodie",
-    "name": "Valley Zip Hoodie",
+    "id": "bandana-patchwork-zip-hoodie",
+    "slug": "bandana-patchwork-zip-hoodie",
+    "name": "Bandana Patchwork Zip Hoodie - Sage Multi",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4299,
+    "price": 2099,
+    "compareAtPrice": 2999,
     "currency": "USD",
-    "description": "Full-zip hoodie in an all-over vintage print with \"Valley\" lettering, finished with raw-edge pink fringe panels. Patch pockets and a lined hood complete the build. Boxy, cropped fit that sits right over wide-leg denim.",
+    "description": "Full-zip hoodie built from diagonal patchwork panels of distressed paisley bandana jacquard in washed sage, olive and bone. Raw-edge seams, a front kangaroo pocket and a contrast-lined hood. Faded ribbed cuffs and hem finish the worn-in look.",
     "details": [],
     "sizes": [
       "XXS",
@@ -767,7 +767,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -775,8 +783,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/valley-zip-hoodie/front.webp",
-            "alt": "Valley Zip Hoodie",
+            "src": "/products/bandana-patchwork-zip-hoodie/front.webp",
+            "alt": "Bandana Patchwork Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -919,14 +927,14 @@ export const products: Product[] = [
     "featuredRank": 20
   },
   {
-    "id": "bandana-patchwork-zip-hoodie",
-    "slug": "bandana-patchwork-zip-hoodie",
-    "name": "Bandana Patchwork Zip Hoodie - Sage Multi",
+    "id": "star-applique-zip-hoodie-cream",
+    "slug": "star-applique-zip-hoodie-cream",
+    "name": "Star Appliqué Zip Hoodie",
     "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 2999,
+    "price": 2899,
+    "compareAtPrice": 4199,
     "currency": "USD",
-    "description": "Full-zip hoodie built from diagonal patchwork panels of distressed paisley bandana jacquard in washed sage, olive and bone. Raw-edge seams, a front kangaroo pocket and a contrast-lined hood. Faded ribbed cuffs and hem finish the worn-in look.",
+    "description": "Washed cream full-zip hoodie with raised puff star appliqués on the chest and sleeves. Eyelet-trimmed hood and a stitched kangaroo pocket. A soft neutral with standout texture.",
     "details": [],
     "sizes": [
       "XXS",
@@ -948,13 +956,13 @@ export const products: Product[] = [
     ],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Cream",
+        "slug": "cream",
+        "swatch": "#e6d9bf",
         "images": [
           {
-            "src": "/products/bandana-patchwork-zip-hoodie/front.webp",
-            "alt": "Bandana Patchwork Zip Hoodie",
+            "src": "/products/star-applique-zip-hoodie-cream/front.webp",
+            "alt": "Star Applique Zip Hoodie Cream",
             "width": 1200,
             "height": 1200
           }
@@ -1097,14 +1105,14 @@ export const products: Product[] = [
     "featuredRank": 24
   },
   {
-    "id": "bandana-patchwork-zip-hoodie-olive-grey-multi",
-    "slug": "bandana-patchwork-zip-hoodie-olive-grey-multi",
-    "name": "Bandana Patchwork Zip Hoodie - Olive Grey Multi",
+    "id": "pink-star-stud-zip-hoodie",
+    "slug": "pink-star-stud-zip-hoodie",
+    "name": "Pink Star Stud Zip Hoodie",
     "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 2999,
+    "price": 2899,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Full-zip hoodie built from washed bandana-print patchwork panels in olive and grey tones. Raw-edge seams, a kangaroo pocket and ribbed cuffs. A more muted take on the patchwork zip that pairs easily with dark or washed denim.",
+    "description": "Washed pink full-zip hoodie with studded star outlines on the hood and chest and scattered rhinestones across the front. Kangaroo pocket and a boxy fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1118,13 +1126,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Olive / Grey Multi",
-        "slug": "olive-grey-multi",
-        "swatch": "#6c6b56",
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/bandana-patchwork-zip-hoodie-olive-grey-multi/front.webp",
-            "alt": "Bandana Patchwork Zip Hoodie Olive Grey Multi",
+            "src": "/products/pink-star-stud-zip-hoodie/front.webp",
+            "alt": "Pink Star Stud Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -1132,7 +1140,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-10-31",
     "featuredRank": 25
   },
   {
@@ -1275,14 +1283,14 @@ export const products: Product[] = [
     "featuredRank": 28
   },
   {
-    "id": "cigarette-graphic-zip-hoodie-washed-olive",
-    "slug": "cigarette-graphic-zip-hoodie-washed-olive",
-    "name": "Cigarette Graphic Zip Hoodie",
+    "id": "camo-stud-cross-zip-hoodie",
+    "slug": "camo-stud-cross-zip-hoodie",
+    "name": "Camo Stud Cross Zip Hoodie",
     "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 4099,
+    "price": 2199,
+    "compareAtPrice": 3299,
     "currency": "USD",
-    "description": "Sun-faded olive full-zip hoodie with a row of photo-real cigarette butt graphics across the chest. Kangaroo pocket, ribbed cuffs and hem. A darkly humorous graphic on a broken-in, vintage-washed base.",
+    "description": "Woodland camo full-zip hoodie with a large silver-studded cross down the front and studded trails along the hood and sleeves. Oversized fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1293,16 +1301,24 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Washed Olive",
-        "slug": "washed-olive",
-        "swatch": "#5d5a3a",
+        "name": "As pictured",
+        "slug": "as-pictured",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/cigarette-graphic-zip-hoodie-washed-olive/front.webp",
-            "alt": "Cigarette Graphic Zip Hoodie Washed Olive",
+            "src": "/products/camo-stud-cross-zip-hoodie/front.webp",
+            "alt": "Camo Stud Cross Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -1310,7 +1326,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-10-31",
     "featuredRank": 29
   },
   {
@@ -1453,14 +1469,14 @@ export const products: Product[] = [
     "featuredRank": 32
   },
   {
-    "id": "notebook-zip-hoodie",
-    "slug": "notebook-zip-hoodie",
-    "name": "Notebook Zip Hoodie",
+    "id": "embellished-denim-bomber",
+    "slug": "embellished-denim-bomber",
+    "name": "Embellished Denim Bomber",
     "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 3199,
+    "price": 2999,
+    "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Cream full-zip hoodie printed like a page of lined notebook paper, with blue rules and red margin lines running across the body and up the hood. Covered in hand-drawn graffiti scribbles in black, purple and orange, finished with a red zip and contrast stitching.",
+    "description": "Cropped denim bomber in a dirty vintage teal wash with pearl-studded swirl embellishments across the chest. Stud-trimmed pockets, raw rips and distressed tan rib trim.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1471,7 +1487,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "As pictured",
@@ -1479,8 +1503,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/notebook-zip-hoodie/front.webp",
-            "alt": "Notebook Zip Hoodie",
+            "src": "/products/embellished-denim-bomber/front.webp",
+            "alt": "Embellished Denim Bomber",
             "width": 1200,
             "height": 1200
           }
@@ -1631,14 +1655,14 @@ export const products: Product[] = [
     "featuredRank": 36
   },
   {
-    "id": "star-applique-zip-hoodie-cream",
-    "slug": "star-applique-zip-hoodie-cream",
-    "name": "Star Appliqué Zip Hoodie",
+    "id": "saint-los-santos-zip-hoodie-washed-navy",
+    "slug": "saint-los-santos-zip-hoodie-washed-navy",
+    "name": "Saint Los Santos Zip Hoodie",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4199,
+    "price": 2499,
+    "compareAtPrice": 3799,
     "currency": "USD",
-    "description": "Washed cream full-zip hoodie with raised puff star appliqués on the chest and sleeves. Eyelet-trimmed hood and a stitched kangaroo pocket. A soft neutral with standout texture.",
+    "description": "Washed navy zip hoodie with studded SAINT varsity lettering, a laurel crown crest and a LOS SANTOS coordinates print. Scattered rhinestones run down the sleeves, with distressed rips throughout.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1649,24 +1673,16 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Cream",
-        "slug": "cream",
-        "swatch": "#e6d9bf",
+        "name": "Washed Navy",
+        "slug": "washed-navy",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/star-applique-zip-hoodie-cream/front.webp",
-            "alt": "Star Applique Zip Hoodie Cream",
+            "src": "/products/saint-los-santos-zip-hoodie-washed-navy/front.webp",
+            "alt": "Saint Los Santos Zip Hoodie Washed Navy",
             "width": 1200,
             "height": 1200
           }
@@ -1809,14 +1825,14 @@ export const products: Product[] = [
     "featuredRank": 40
   },
   {
-    "id": "painted-faces-hoodie-washed-black",
-    "slug": "painted-faces-hoodie-washed-black",
-    "name": "Painted Faces Hoodie",
+    "id": "beaded-workwear-zip-hoodie-washed-brown",
+    "slug": "beaded-workwear-zip-hoodie-washed-brown",
+    "name": "Beaded Workwear Zip Hoodie",
     "category": "hoodies",
-    "price": 2999,
+    "price": 2799,
     "compareAtPrice": 4299,
     "currency": "USD",
-    "description": "Washed black heavyweight hoodie covered in hand-painted splatter, chalk scribbles and graffiti strokes in pink, yellow and blue, with dripping green painted faces across the chest. Kangaroo pocket and ribbed cuffs.",
+    "description": "Sun-faded brown workwear zip hoodie with hand-beaded starburst embroidery across the shoulders and pockets. A studded hood rim and light distressing throughout.",
     "details": [],
     "sizes": [
       "XXS",
@@ -1830,13 +1846,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Black",
-        "slug": "washed-black",
-        "swatch": "#2a2927",
+        "name": "Washed Brown",
+        "slug": "washed-brown",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/painted-faces-hoodie-washed-black/front.webp",
-            "alt": "Painted Faces Hoodie Washed Black",
+            "src": "/products/beaded-workwear-zip-hoodie-washed-brown/front.webp",
+            "alt": "Beaded Workwear Zip Hoodie Washed Brown",
             "width": 1200,
             "height": 1200
           }
@@ -1987,14 +2003,14 @@ export const products: Product[] = [
     "featuredRank": 44
   },
   {
-    "id": "camo-graffiti-zip-hoodie",
-    "slug": "camo-graffiti-zip-hoodie",
-    "name": "Graffiti Camo Zip Hoodie",
+    "id": "orbit-patchwork-zip-hoodie-washed-red",
+    "slug": "orbit-patchwork-zip-hoodie-washed-red",
+    "name": "Orbit Patchwork Zip Hoodie",
     "category": "hoodies",
-    "price": 2099,
+    "price": 2199,
     "compareAtPrice": 3199,
     "currency": "USD",
-    "description": "Woodland camo full-zip hoodie covered in hand-scrawled graffiti, with pink and purple frayed trim around the hood, pockets and cuffs. Mesh-lined hood and pin-badge details on the chest. Camo with a chaotic twist.",
+    "description": "Washed red zip hoodie with raw-edge suede-look appliqués: an orbit swirl, flame sleeve, star, 08 and globe patches. Patchwork sleeve panels and distressed rips finish the look.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2008,13 +2024,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Washed Red",
+        "slug": "washed-red",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-graffiti-zip-hoodie/front.webp",
-            "alt": "Camo Graffiti Zip Hoodie",
+            "src": "/products/orbit-patchwork-zip-hoodie-washed-red/front.webp",
+            "alt": "Orbit Patchwork Zip Hoodie Washed Red",
             "width": 1200,
             "height": 1200
           }
@@ -2157,14 +2173,14 @@ export const products: Product[] = [
     "featuredRank": 48
   },
   {
-    "id": "camo-14-zip-hoodie",
-    "slug": "camo-14-zip-hoodie",
-    "name": "Camo 14 Zip Hoodie",
+    "id": "salvage-patch-zip-hoodie-washed-olive",
+    "slug": "salvage-patch-zip-hoodie-washed-olive",
+    "name": "Salvage Patch Zip Hoodie",
     "category": "hoodies",
-    "price": 2599,
-    "compareAtPrice": 3899,
+    "price": 2999,
+    "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Faded desert-camo full-zip hoodie with a gold \"14\" varsity appliqué and a leopard-print kangaroo pocket. Relaxed oversized fit.",
+    "description": "Washed olive zip hoodie built from salvaged patchwork: camo, denim and red panels, a 13 varsity patch and tribal flame stitching. Eyelet details and heavy raw-edge distressing throughout.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2178,13 +2194,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
-        "swatch": "#bdb6ab",
+        "name": "Washed Olive",
+        "slug": "washed-olive",
+        "swatch": "#5d5a3a",
         "images": [
           {
-            "src": "/products/camo-14-zip-hoodie/front.webp",
-            "alt": "Camo 14 Zip Hoodie",
+            "src": "/products/salvage-patch-zip-hoodie-washed-olive/front.webp",
+            "alt": "Salvage Patch Zip Hoodie Washed Olive",
             "width": 1200,
             "height": 1200
           }
@@ -2192,7 +2208,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 49
   },
   {
@@ -2335,14 +2351,14 @@ export const products: Product[] = [
     "featuredRank": 52
   },
   {
-    "id": "sketch-graphic-hoodie",
-    "slug": "sketch-graphic-hoodie",
-    "name": "Sketch Graphic Hoodie",
+    "id": "fade-core-zip-hoodie-washed-burgundy",
+    "slug": "fade-core-zip-hoodie-washed-burgundy",
+    "name": "Fade Core Zip Hoodie",
     "category": "hoodies",
     "price": 2999,
-    "compareAtPrice": 4299,
+    "compareAtPrice": 4599,
     "currency": "USD",
-    "description": "Cream pullover hoodie with an all-over hand-sketched city collage on the back and sleeves: graffiti, script and pastel color pops. Relaxed fit.",
+    "description": "Burgundy waffle-knit zip hoodie with a sun-faded spray wash and a small tonal embroidered logo on the chest. Kangaroo pocket, ribbed cuffs and a boxy fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2356,13 +2372,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Washed Burgundy",
+        "slug": "washed-burgundy",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/sketch-graphic-hoodie/front.webp",
-            "alt": "Sketch Graphic Hoodie",
+            "src": "/products/fade-core-zip-hoodie-washed-burgundy/front.webp",
+            "alt": "Fade Core Zip Hoodie Washed Burgundy",
             "width": 1200,
             "height": 1200
           }
@@ -2370,7 +2386,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 53
   },
   {
@@ -2505,14 +2521,14 @@ export const products: Product[] = [
     "featuredRank": 56
   },
   {
-    "id": "pink-star-stud-zip-hoodie",
-    "slug": "pink-star-stud-zip-hoodie",
-    "name": "Pink Star Stud Zip Hoodie",
+    "id": "drift-panel-zip-hoodie-washed-charcoal",
+    "slug": "drift-panel-zip-hoodie-washed-charcoal",
+    "name": "Drift Panel Zip Hoodie",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4399,
+    "price": 2499,
+    "compareAtPrice": 3599,
     "currency": "USD",
-    "description": "Washed pink full-zip hoodie with studded star outlines on the hood and chest and scattered rhinestones across the front. Kangaroo pocket and a boxy fit.",
+    "description": "Washed charcoal waffle-knit zip hoodie with sweeping contrast swoosh panels across the body and sleeves. Tonal chest logo, kangaroo pocket and a boxy fit.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2526,13 +2542,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Washed Charcoal",
+        "slug": "washed-charcoal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/pink-star-stud-zip-hoodie/front.webp",
-            "alt": "Pink Star Stud Zip Hoodie",
+            "src": "/products/drift-panel-zip-hoodie-washed-charcoal/front.webp",
+            "alt": "Drift Panel Zip Hoodie Washed Charcoal",
             "width": 1200,
             "height": 1200
           }
@@ -2540,7 +2556,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-01",
     "featuredRank": 57
   },
   {
@@ -2683,14 +2699,14 @@ export const products: Product[] = [
     "featuredRank": 60
   },
   {
-    "id": "camo-stud-cross-zip-hoodie",
-    "slug": "camo-stud-cross-zip-hoodie",
-    "name": "Camo Stud Cross Zip Hoodie",
+    "id": "akira-winners-club-hoodie",
+    "slug": "akira-winners-club-hoodie",
+    "name": "Akira Winners Club Hoodie",
     "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 3299,
+    "price": 2099,
+    "compareAtPrice": 3199,
     "currency": "USD",
-    "description": "Woodland camo full-zip hoodie with a large silver-studded cross down the front and studded trails along the hood and sleeves. Oversized fit.",
+    "description": "Washed olive zip hoodie with a stitched arch-letter appliqué across the chest, rhinestone studs all over and printed detailing on the hood.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2701,15 +2717,7 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
         "name": "As pictured",
@@ -2717,8 +2725,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-stud-cross-zip-hoodie/front.webp",
-            "alt": "Camo Stud Cross Zip Hoodie",
+            "src": "/products/akira-winners-club-hoodie/front.webp",
+            "alt": "Akira Winners Club Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -2726,7 +2734,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-10-31",
+    "releasedAt": "2026-11-06",
     "featuredRank": 61
   },
   {
@@ -2863,14 +2871,14 @@ export const products: Product[] = [
     "featuredRank": 64
   },
   {
-    "id": "embellished-denim-bomber",
-    "slug": "embellished-denim-bomber",
-    "name": "Embellished Denim Bomber",
+    "id": "chaotic-athletics-hoodie",
+    "slug": "chaotic-athletics-hoodie",
+    "name": "Chaotic Athletics Hoodie",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4499,
+    "price": 2499,
+    "compareAtPrice": 3799,
     "currency": "USD",
-    "description": "Cropped denim bomber in a dirty vintage teal wash with pearl-studded swirl embellishments across the chest. Stud-trimmed pockets, raw rips and distressed tan rib trim.",
+    "description": "Faded pink pullover hoodie with a cracked \"Chaotic Athl. Div\" print, a sun-washed finish and distressed holes on the sleeves and body.",
     "details": [],
     "sizes": [
       "XXS",
@@ -2881,15 +2889,7 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
         "name": "As pictured",
@@ -2897,8 +2897,8 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/embellished-denim-bomber/front.webp",
-            "alt": "Embellished Denim Bomber",
+            "src": "/products/chaotic-athletics-hoodie/front.webp",
+            "alt": "Chaotic Athletics Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -2906,7 +2906,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-11-06",
     "featuredRank": 65
   },
   {
@@ -3047,14 +3047,14 @@ export const products: Product[] = [
     "featuredRank": 68
   },
   {
-    "id": "saint-los-santos-zip-hoodie-washed-navy",
-    "slug": "saint-los-santos-zip-hoodie-washed-navy",
-    "name": "Saint Los Santos Zip Hoodie",
+    "id": "camo-zip-hoodie-pink-hood",
+    "slug": "camo-zip-hoodie-pink-hood",
+    "name": "Camo Zip Hoodie",
     "category": "hoodies",
-    "price": 2499,
-    "compareAtPrice": 3799,
+    "price": 2999,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Washed navy zip hoodie with studded SAINT varsity lettering, a laurel crown crest and a LOS SANTOS coordinates print. Scattered rhinestones run down the sleeves, with distressed rips throughout.",
+    "description": "Classic woodland camo zip hoodie with a contrast hot-pink lined hood, front pouch pockets and ribbed cuffs.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3068,13 +3068,13 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Navy",
-        "slug": "washed-navy",
+        "name": "Pink Hood",
+        "slug": "pink-hood",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/saint-los-santos-zip-hoodie-washed-navy/front.webp",
-            "alt": "Saint Los Santos Zip Hoodie Washed Navy",
+            "src": "/products/camo-zip-hoodie-pink-hood/front.webp",
+            "alt": "Camo Zip Hoodie Pink Hood",
             "width": 1200,
             "height": 1200
           }
@@ -3082,7 +3082,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-11-06",
     "featuredRank": 69
   },
   {
@@ -3223,14 +3223,14 @@ export const products: Product[] = [
     "featuredRank": 72
   },
   {
-    "id": "beaded-workwear-zip-hoodie-washed-brown",
-    "slug": "beaded-workwear-zip-hoodie-washed-brown",
-    "name": "Beaded Workwear Zip Hoodie",
+    "id": "cloud-camo-zip-hoodie",
+    "slug": "cloud-camo-zip-hoodie",
+    "name": "Cloud Camo Zip Hoodie",
     "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 4299,
+    "price": 2699,
+    "compareAtPrice": 3899,
     "currency": "USD",
-    "description": "Sun-faded brown workwear zip hoodie with hand-beaded starburst embroidery across the shoulders and pockets. A studded hood rim and light distressing throughout.",
+    "description": "Heavyweight washed zip hoodie in an all-over cloud camo print. Double-zip front, kangaroo pockets and ribbed cuffs. Available in 9 colorways.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3241,16 +3241,128 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Washed Brown",
-        "slug": "washed-brown",
-        "swatch": "#bdb6ab",
+        "name": "Olive",
+        "slug": "olive",
+        "swatch": "#5f6440",
         "images": [
           {
-            "src": "/products/beaded-workwear-zip-hoodie-washed-brown/front.webp",
-            "alt": "Beaded Workwear Zip Hoodie Washed Brown",
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Grey",
+        "slug": "grey",
+        "swatch": "#6f6f6c",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Blue",
+        "slug": "blue",
+        "swatch": "#3f5f8f",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Pink",
+        "slug": "pink",
+        "swatch": "#d991ad",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Purple",
+        "slug": "purple",
+        "swatch": "#6e5a8c",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Red",
+        "slug": "red",
+        "swatch": "#a8302f",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Black",
+        "slug": "black",
+        "swatch": "#262626",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      {
+        "name": "Orange",
+        "slug": "orange",
+        "swatch": "#d9772f",
+        "images": [
+          {
+            "src": "/products/cloud-camo-zip-hoodie/front.webp",
+            "alt": "Cloud Camo Zip Hoodie",
             "width": 1200,
             "height": 1200
           }
@@ -3258,7 +3370,7 @@ export const products: Product[] = [
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-11-06",
     "featuredRank": 73
   },
   {
@@ -3407,14 +3519,14 @@ export const products: Product[] = [
     "featuredRank": 76
   },
   {
-    "id": "orbit-patchwork-zip-hoodie-washed-red",
-    "slug": "orbit-patchwork-zip-hoodie-washed-red",
-    "name": "Orbit Patchwork Zip Hoodie",
+    "id": "blank-zipup-camo",
+    "slug": "blank-zipup-camo",
+    "name": "Blank Zipup",
     "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 3199,
+    "price": 2999,
+    "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Washed red zip hoodie with raw-edge suede-look appliqués: an orbit swirl, flame sleeve, star, 08 and globe patches. Patchwork sleeve panels and distressed rips finish the look.",
+    "description": "Blank Zipup in camo. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3428,21 +3540,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Red",
-        "slug": "washed-red",
+        "name": "Camo",
+        "slug": "camo",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/orbit-patchwork-zip-hoodie-washed-red/front.webp",
-            "alt": "Orbit Patchwork Zip Hoodie Washed Red",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09083_Concrete45_eed2e05a-038a-43c6-b245-587a67310aa6.png",
+            "alt": "Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09087_Concrete45_b1412add-16c3-406e-bdd6-5e66ce1e3c6f.png",
+            "alt": "Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00167_copy.jpg",
+            "alt": "Blank Zipup, Camo",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-12-13",
     "featuredRank": 77
   },
   {
@@ -3591,14 +3715,14 @@ export const products: Product[] = [
     "featuredRank": 80
   },
   {
-    "id": "salvage-patch-zip-hoodie-washed-olive",
-    "slug": "salvage-patch-zip-hoodie-washed-olive",
-    "name": "Salvage Patch Zip Hoodie",
+    "id": "slub-pullover-noir",
+    "slug": "slub-pullover-noir",
+    "name": "Slub Pullover",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4499,
+    "price": 2199,
+    "compareAtPrice": 3299,
     "currency": "USD",
-    "description": "Washed olive zip hoodie built from salvaged patchwork: camo, denim and red panels, a 13 varsity patch and tribal flame stitching. Eyelet details and heavy raw-edge distressing throughout.",
+    "description": "Slub Pullover in noir. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3609,24 +3733,44 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Washed Olive",
-        "slug": "washed-olive",
-        "swatch": "#5d5a3a",
+        "name": "Noir",
+        "slug": "noir",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/salvage-patch-zip-hoodie-washed-olive/front.webp",
-            "alt": "Salvage Patch Zip Hoodie Washed Olive",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9745_1_CONCRETE_b4211b64-f1e3-44d5-93f4-4bc5f4ec675a.jpg",
+            "alt": "Slub Pullover, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9752_CONCRETE.jpg",
+            "alt": "Slub Pullover, Noir",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9746_CONCRETE.jpg",
+            "alt": "Slub Pullover, Noir",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-12-13",
     "featuredRank": 81
   },
   {
@@ -3829,14 +3973,14 @@ export const products: Product[] = [
     "featuredRank": 84
   },
   {
-    "id": "fade-core-zip-hoodie-washed-burgundy",
-    "slug": "fade-core-zip-hoodie-washed-burgundy",
-    "name": "Fade Core Zip Hoodie",
+    "id": "knight-zipup-coal",
+    "slug": "knight-zipup-coal",
+    "name": "Knight Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4599,
+    "price": 2499,
+    "compareAtPrice": 3799,
     "currency": "USD",
-    "description": "Burgundy waffle-knit zip hoodie with a sun-faded spray wash and a small tonal embroidered logo on the chest. Kangaroo pocket, ribbed cuffs and a boxy fit.",
+    "description": "Knight Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3850,21 +3994,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Burgundy",
-        "slug": "washed-burgundy",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/fade-core-zip-hoodie-washed-burgundy/front.webp",
-            "alt": "Fade Core Zip Hoodie Washed Burgundy",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTZIP.png",
+            "alt": "Knight Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_9b70e0a5-8e02-4de4-86e0-5c2646291172.png",
+            "alt": "Knight Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTZIPFRONTDETAIL.png",
+            "alt": "Knight Zipup, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-12-13",
     "featuredRank": 85
   },
   {
@@ -3966,14 +4122,14 @@ export const products: Product[] = [
     "featuredRank": 87
   },
   {
-    "id": "drift-panel-zip-hoodie-washed-charcoal",
-    "slug": "drift-panel-zip-hoodie-washed-charcoal",
-    "name": "Drift Panel Zip Hoodie",
+    "id": "fang-pullover-coal",
+    "slug": "fang-pullover-coal",
+    "name": "Fang Pullover",
     "category": "hoodies",
-    "price": 2499,
-    "compareAtPrice": 3599,
+    "price": 2599,
+    "compareAtPrice": 3799,
     "currency": "USD",
-    "description": "Washed charcoal waffle-knit zip hoodie with sweeping contrast swoosh panels across the body and sleeves. Tonal chest logo, kangaroo pocket and a boxy fit.",
+    "description": "Fang Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -3987,21 +4143,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Washed Charcoal",
-        "slug": "washed-charcoal",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/drift-panel-zip-hoodie-washed-charcoal/front.webp",
-            "alt": "Drift Panel Zip Hoodie Washed Charcoal",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_4295737f-575d-49dc-a599-33a58db53bd3.png",
+            "alt": "Fang Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_f584f464-d784-4e7a-954c-8e81d4896252.png",
+            "alt": "Fang Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_4839ffcf-feb6-45cd-b3f6-35904b2239b9.png",
+            "alt": "Fang Pullover, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-01",
+    "releasedAt": "2026-12-13",
     "featuredRank": 88
   },
   {
@@ -4103,14 +4271,14 @@ export const products: Product[] = [
     "featuredRank": 90
   },
   {
-    "id": "akira-winners-club-hoodie",
-    "slug": "akira-winners-club-hoodie",
-    "name": "Akira Winners Club Hoodie",
+    "id": "rivet-pullover-coal",
+    "slug": "rivet-pullover-coal",
+    "name": "Rivet Pullover",
     "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 3199,
+    "price": 2599,
+    "compareAtPrice": 3799,
     "currency": "USD",
-    "description": "Washed olive zip hoodie with a stitched arch-letter appliqué across the chest, rhinestone studs all over and printed detailing on the hood.",
+    "description": "Rivet Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4124,21 +4292,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/akira-winners-club-hoodie/front.webp",
-            "alt": "Akira Winners Club Hoodie",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_39b9ce5c-bcd6-4495-baab-4e8e265bd641.png",
+            "alt": "Rivet Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACKRIVET.png",
+            "alt": "Rivet Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04625_copy-2.jpg",
+            "alt": "Rivet Pullover, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-06",
+    "releasedAt": "2026-12-13",
     "featuredRank": 91
   },
   {
@@ -4240,14 +4420,14 @@ export const products: Product[] = [
     "featuredRank": 93
   },
   {
-    "id": "chaotic-athletics-hoodie",
-    "slug": "chaotic-athletics-hoodie",
-    "name": "Chaotic Athletics Hoodie",
+    "id": "ruin-zipup-coal",
+    "slug": "ruin-zipup-coal",
+    "name": "Ruin Zipup",
     "category": "hoodies",
-    "price": 2499,
-    "compareAtPrice": 3799,
+    "price": 2999,
+    "compareAtPrice": 4599,
     "currency": "USD",
-    "description": "Faded pink pullover hoodie with a cracked \"Chaotic Athl. Div\" print, a sun-washed finish and distressed holes on the sleeves and body.",
+    "description": "Ruin Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4258,24 +4438,44 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "As pictured",
-        "slug": "as-pictured",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/chaotic-athletics-hoodie/front.webp",
-            "alt": "Chaotic Athletics Hoodie",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_70d823e4-405d-4dce-9490-4740d560e8a2.png",
+            "alt": "Ruin Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/OPEN_4f01db6b-a29c-4df0-820d-3aa44db3413a.png",
+            "alt": "Ruin Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00638_copy_83a0743f-599b-4855-9850-ec4aa2143b60.jpg",
+            "alt": "Ruin Zipup, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-06",
+    "releasedAt": "2026-12-13",
     "featuredRank": 94
   },
   {
@@ -4330,14 +4530,14 @@ export const products: Product[] = [
     "featuredRank": 95
   },
   {
-    "id": "camo-zip-hoodie-pink-hood",
-    "slug": "camo-zip-hoodie-pink-hood",
-    "name": "Camo Zip Hoodie",
+    "id": "lthdi-a",
+    "slug": "lthdi-a",
+    "name": "Vintage Blank Pullover",
     "category": "hoodies",
     "price": 2999,
-    "compareAtPrice": 4399,
+    "compareAtPrice": 4599,
     "currency": "USD",
-    "description": "Classic woodland camo zip hoodie with a contrast hot-pink lined hood, front pouch pockets and ribbed cuffs.",
+    "description": "Vintage Blank Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4351,21 +4551,33 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Pink Hood",
-        "slug": "pink-hood",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/camo-zip-hoodie-pink-hood/front.webp",
-            "alt": "Camo Zip Hoodie Pink Hood",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_3853.png",
+            "alt": "Vintage Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/backwashedhoodie.png",
+            "alt": "Vintage Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04579_copy-2.jpg",
+            "alt": "Vintage Blank Pullover, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-06",
+    "releasedAt": "2026-12-13",
     "featuredRank": 96
   },
   {
@@ -4408,14 +4620,14 @@ export const products: Product[] = [
     "featuredRank": 97
   },
   {
-    "id": "cloud-camo-zip-hoodie",
-    "slug": "cloud-camo-zip-hoodie",
-    "name": "Cloud Camo Zip Hoodie",
+    "id": "athletic-zipup-coal",
+    "slug": "athletic-zipup-coal",
+    "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 3899,
+    "price": 2399,
+    "compareAtPrice": 3599,
     "currency": "USD",
-    "description": "Heavyweight washed zip hoodie in an all-over cloud camo print. Double-zip front, kangaroo pockets and ribbed cuffs. Available in 9 colorways.",
+    "description": "Athletic Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4437,125 +4649,33 @@ export const products: Product[] = [
     ],
     "colors": [
       {
-        "name": "Olive",
-        "slug": "olive",
-        "swatch": "#5f6440",
+        "name": "Coal",
+        "slug": "coal",
+        "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Grey",
-        "slug": "grey",
-        "swatch": "#6f6f6c",
-        "images": [
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9989_45.png",
+            "alt": "Athletic Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
           {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Sand",
-        "slug": "sand",
-        "swatch": "#cbb9a0",
-        "images": [
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0056_45.png",
+            "alt": "Athletic Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
           {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Blue",
-        "slug": "blue",
-        "swatch": "#3f5f8f",
-        "images": [
-          {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Pink",
-        "slug": "pink",
-        "swatch": "#d991ad",
-        "images": [
-          {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Purple",
-        "slug": "purple",
-        "swatch": "#6e5a8c",
-        "images": [
-          {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Red",
-        "slug": "red",
-        "swatch": "#a8302f",
-        "images": [
-          {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Black",
-        "slug": "black",
-        "swatch": "#262626",
-        "images": [
-          {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
-          }
-        ]
-      },
-      {
-        "name": "Orange",
-        "slug": "orange",
-        "swatch": "#d9772f",
-        "images": [
-          {
-            "src": "/products/cloud-camo-zip-hoodie/front.webp",
-            "alt": "Cloud Camo Zip Hoodie",
-            "width": 1200,
-            "height": 1200
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0006_45.png",
+            "alt": "Athletic Zipup, Coal",
+            "width": 1000,
+            "height": 1000
           }
         ]
       }
     ],
     "isNew": false,
-    "releasedAt": "2026-11-06",
+    "releasedAt": "2026-12-13",
     "featuredRank": 98
   },
   {
@@ -4610,14 +4730,14 @@ export const products: Product[] = [
     "featuredRank": 99
   },
   {
-    "id": "blank-zipup-camo",
-    "slug": "blank-zipup-camo",
-    "name": "Blank Zipup",
+    "id": "slub-zipup-bone",
+    "slug": "slub-zipup-bone",
+    "name": "Slub Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4499,
+    "price": 2399,
+    "compareAtPrice": 3499,
     "currency": "USD",
-    "description": "Blank Zipup in camo. Imported from the Ditch hoodies collection.",
+    "description": "Slub Zipup in bone. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4631,25 +4751,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Camo",
-        "slug": "camo",
+        "name": "Bone",
+        "slug": "bone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09083_Concrete45_eed2e05a-038a-43c6-b245-587a67310aa6.png",
-            "alt": "Blank Zipup, Camo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9773_CONCRETE_bb39dff0-fb41-4fb9-9829-0a47709606d4.jpg",
+            "alt": "Slub Zipup, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09087_Concrete45_b1412add-16c3-406e-bdd6-5e66ce1e3c6f.png",
-            "alt": "Blank Zipup, Camo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9782_CONCRETE.jpg",
+            "alt": "Slub Zipup, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00167_copy.jpg",
-            "alt": "Blank Zipup, Camo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9776_CONCRETE.jpg",
+            "alt": "Slub Zipup, Bone",
             "width": 1000,
             "height": 1000
           }
@@ -4712,14 +4832,14 @@ export const products: Product[] = [
     "featuredRank": 101
   },
   {
-    "id": "slub-pullover-noir",
-    "slug": "slub-pullover-noir",
-    "name": "Slub Pullover",
+    "id": "slub-zipup-noir",
+    "slug": "slub-zipup-noir",
+    "name": "Slub Zipup",
     "category": "hoodies",
     "price": 2199,
-    "compareAtPrice": 3299,
+    "compareAtPrice": 3199,
     "currency": "USD",
-    "description": "Slub Pullover in noir. Imported from the Ditch hoodies collection.",
+    "description": "Slub Zipup in noir. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4746,20 +4866,20 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9745_1_CONCRETE_b4211b64-f1e3-44d5-93f4-4bc5f4ec675a.jpg",
-            "alt": "Slub Pullover, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9745_2_CONCRETE_9a9a98c7-679d-4f28-b23e-ec4d83dd0974.jpg",
+            "alt": "Slub Zipup, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9752_CONCRETE.jpg",
-            "alt": "Slub Pullover, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9737_CONCRETE.jpg",
+            "alt": "Slub Zipup, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9746_CONCRETE.jpg",
-            "alt": "Slub Pullover, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9735_CONCRETE.jpg",
+            "alt": "Slub Zipup, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -4822,14 +4942,14 @@ export const products: Product[] = [
     "featuredRank": 103
   },
   {
-    "id": "knight-zipup-coal",
-    "slug": "knight-zipup-coal",
-    "name": "Knight Zipup",
+    "id": "blank-pullover-camo",
+    "slug": "blank-pullover-camo",
+    "name": "Blank Pullover",
     "category": "hoodies",
-    "price": 2499,
-    "compareAtPrice": 3799,
+    "price": 2899,
+    "compareAtPrice": 4199,
     "currency": "USD",
-    "description": "Knight Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Blank Pullover in camo. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4843,25 +4963,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Camo",
+        "slug": "camo",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTZIP.png",
-            "alt": "Knight Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09033_45.png",
+            "alt": "Blank Pullover, Camo",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_9b70e0a5-8e02-4de4-86e0-5c2646291172.png",
-            "alt": "Knight Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09026_Concrete4_5.png",
+            "alt": "Blank Pullover, Camo",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTZIPFRONTDETAIL.png",
-            "alt": "Knight Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09027_Concrete45.png",
+            "alt": "Blank Pullover, Camo",
             "width": 1000,
             "height": 1000
           }
@@ -4932,14 +5052,14 @@ export const products: Product[] = [
     "featuredRank": 105
   },
   {
-    "id": "fang-pullover-coal",
-    "slug": "fang-pullover-coal",
-    "name": "Fang Pullover",
+    "id": "grave-digging-knit-hoodie-noir",
+    "slug": "grave-digging-knit-hoodie-noir",
+    "name": "Grave Digging Knit Hoodie",
     "category": "hoodies",
-    "price": 2599,
-    "compareAtPrice": 3799,
+    "price": 2499,
+    "compareAtPrice": 3699,
     "currency": "USD",
-    "description": "Fang Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Grave Digging Knit Hoodie in noir. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -4953,25 +5073,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Noir",
+        "slug": "noir",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_4295737f-575d-49dc-a599-33a58db53bd3.png",
-            "alt": "Fang Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4792_45-2.png",
+            "alt": "Grave Digging Knit Hoodie, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_f584f464-d784-4e7a-954c-8e81d4896252.png",
-            "alt": "Fang Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4804_45-2.png",
+            "alt": "Grave Digging Knit Hoodie, Noir",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_4839ffcf-feb6-45cd-b3f6-35904b2239b9.png",
-            "alt": "Fang Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4793_45-2.png",
+            "alt": "Grave Digging Knit Hoodie, Noir",
             "width": 1000,
             "height": 1000
           }
@@ -5034,14 +5154,14 @@ export const products: Product[] = [
     "featuredRank": 107
   },
   {
-    "id": "rivet-pullover-coal",
-    "slug": "rivet-pullover-coal",
-    "name": "Rivet Pullover",
+    "id": "blank-zipup-flint",
+    "slug": "blank-zipup-flint",
+    "name": "Blank Zipup",
     "category": "hoodies",
-    "price": 2599,
-    "compareAtPrice": 3799,
+    "price": 2999,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Rivet Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Blank Zipup in flint. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5055,25 +5175,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Flint",
+        "slug": "flint",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_39b9ce5c-bcd6-4495-baab-4e8e265bd641.png",
-            "alt": "Rivet Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4901_CONCRETE.jpg",
+            "alt": "Blank Zipup, Flint",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACKRIVET.png",
-            "alt": "Rivet Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4911_CONCRETE.jpg",
+            "alt": "Blank Zipup, Flint",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04625_copy-2.jpg",
-            "alt": "Rivet Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00769_copy.jpg",
+            "alt": "Blank Zipup, Flint",
             "width": 1000,
             "height": 1000
           }
@@ -5136,14 +5256,14 @@ export const products: Product[] = [
     "featuredRank": 109
   },
   {
-    "id": "ruin-zipup-coal",
-    "slug": "ruin-zipup-coal",
-    "name": "Ruin Zipup",
+    "id": "blank-zipup-heather",
+    "slug": "blank-zipup-heather",
+    "name": "Blank Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4599,
+    "price": 2699,
+    "compareAtPrice": 4099,
     "currency": "USD",
-    "description": "Ruin Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Blank Zipup in heather. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5154,36 +5274,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Heather",
+        "slug": "heather",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_70d823e4-405d-4dce-9490-4740d560e8a2.png",
-            "alt": "Ruin Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4986_CONCRETE.jpg",
+            "alt": "Blank Zipup, Heather",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/OPEN_4f01db6b-a29c-4df0-820d-3aa44db3413a.png",
-            "alt": "Ruin Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4996_CONCRETE.jpg",
+            "alt": "Blank Zipup, Heather",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00638_copy_83a0743f-599b-4855-9850-ec4aa2143b60.jpg",
-            "alt": "Ruin Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00152_copy.jpg",
+            "alt": "Blank Zipup, Heather",
             "width": 1000,
             "height": 1000
           }
@@ -5254,14 +5366,14 @@ export const products: Product[] = [
     "featuredRank": 111
   },
   {
-    "id": "lthdi-a",
-    "slug": "lthdi-a",
-    "name": "Vintage Blank Pullover",
+    "id": "blank-zipup-matcha",
+    "slug": "blank-zipup-matcha",
+    "name": "Blank Zipup",
     "category": "hoodies",
     "price": 2999,
-    "compareAtPrice": 4599,
+    "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Vintage Blank Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Blank Zipup in matcha. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5275,25 +5387,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Matcha",
+        "slug": "matcha",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_3853.png",
-            "alt": "Vintage Blank Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4914_CONCRETE_8cbfefe3-b7ca-4b16-817b-7e553bf9079d.jpg",
+            "alt": "Blank Zipup, Matcha",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/backwashedhoodie.png",
-            "alt": "Vintage Blank Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4924_CONCRETE_15adcf7b-ca7b-40aa-b829-bfabcb6aaa5d.jpg",
+            "alt": "Blank Zipup, Matcha",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC04579_copy-2.jpg",
-            "alt": "Vintage Blank Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4923_CONCRETE_83985b6f-3b02-4d33-aa24-a1f843a348fb.jpg",
+            "alt": "Blank Zipup, Matcha",
             "width": 1000,
             "height": 1000
           }
@@ -5364,14 +5476,14 @@ export const products: Product[] = [
     "featuredRank": 113
   },
   {
-    "id": "athletic-zipup-coal",
-    "slug": "athletic-zipup-coal",
-    "name": "Athletic Zipup",
+    "id": "ruin-zipup-ash",
+    "slug": "ruin-zipup-ash",
+    "name": "Ruin Zipup",
     "category": "hoodies",
-    "price": 2399,
-    "compareAtPrice": 3599,
+    "price": 2999,
+    "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Athletic Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Ruin Zipup in ash. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5382,36 +5494,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Ash",
+        "slug": "ash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9989_45.png",
-            "alt": "Athletic Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9184.jpg",
+            "alt": "Ruin Zipup, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0056_45.png",
-            "alt": "Athletic Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9196.jpg",
+            "alt": "Ruin Zipup, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0006_45.png",
-            "alt": "Athletic Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9225.jpg",
+            "alt": "Ruin Zipup, Ash",
             "width": 1000,
             "height": 1000
           }
@@ -5474,14 +5578,14 @@ export const products: Product[] = [
     "featuredRank": 115
   },
   {
-    "id": "slub-zipup-bone",
-    "slug": "slub-zipup-bone",
-    "name": "Slub Zipup",
+    "id": "ruin-zipup-dusk",
+    "slug": "ruin-zipup-dusk",
+    "name": "Ruin Zipup",
     "category": "hoodies",
-    "price": 2399,
-    "compareAtPrice": 3499,
+    "price": 2899,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Slub Zipup in bone. Imported from the Ditch hoodies collection.",
+    "description": "Ruin Zipup in dusk. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5492,28 +5596,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Bone",
-        "slug": "bone",
+        "name": "Dusk",
+        "slug": "dusk",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9773_CONCRETE_bb39dff0-fb41-4fb9-9829-0a47709606d4.jpg",
-            "alt": "Slub Zipup, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9159_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dusk",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9782_CONCRETE.jpg",
-            "alt": "Slub Zipup, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9163_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dusk",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9776_CONCRETE.jpg",
-            "alt": "Slub Zipup, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9166_1__CONCRETE.jpg",
+            "alt": "Ruin Zipup, Dusk",
             "width": 1000,
             "height": 1000
           }
@@ -5576,14 +5688,14 @@ export const products: Product[] = [
     "featuredRank": 117
   },
   {
-    "id": "slub-zipup-noir",
-    "slug": "slub-zipup-noir",
-    "name": "Slub Zipup",
+    "id": "slub-pullover-bone",
+    "slug": "slub-pullover-bone",
+    "name": "Slub Pullover",
     "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 3199,
+    "price": 2299,
+    "compareAtPrice": 3499,
     "currency": "USD",
-    "description": "Slub Zipup in noir. Imported from the Ditch hoodies collection.",
+    "description": "Slub Pullover in bone. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5594,36 +5706,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Noir",
-        "slug": "noir",
+        "name": "Bone",
+        "slug": "bone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9745_2_CONCRETE_9a9a98c7-679d-4f28-b23e-ec4d83dd0974.jpg",
-            "alt": "Slub Zipup, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9757_CONCRETE.jpg",
+            "alt": "Slub Pullover, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9737_CONCRETE.jpg",
-            "alt": "Slub Zipup, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9769_CONCRETE.jpg",
+            "alt": "Slub Pullover, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9735_CONCRETE.jpg",
-            "alt": "Slub Zipup, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9758_CONCRETE.jpg",
+            "alt": "Slub Pullover, Bone",
             "width": 1000,
             "height": 1000
           }
@@ -5686,14 +5790,14 @@ export const products: Product[] = [
     "featuredRank": 119
   },
   {
-    "id": "blank-pullover-camo",
-    "slug": "blank-pullover-camo",
-    "name": "Blank Pullover",
+    "id": "blank-zipup-bone",
+    "slug": "blank-zipup-bone",
+    "name": "Blank Zipup",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4199,
+    "price": 2299,
+    "compareAtPrice": 3299,
     "currency": "USD",
-    "description": "Blank Pullover in camo. Imported from the Ditch hoodies collection.",
+    "description": "Blank Zipup in bone. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5707,25 +5811,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Camo",
-        "slug": "camo",
+        "name": "Bone",
+        "slug": "bone",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09033_45.png",
-            "alt": "Blank Pullover, Camo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4879_CONCRETE.jpg",
+            "alt": "Blank Zipup, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09026_Concrete4_5.png",
-            "alt": "Blank Pullover, Camo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4892_CONCRETE.jpg",
+            "alt": "Blank Zipup, Bone",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC09027_Concrete45.png",
-            "alt": "Blank Pullover, Camo",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00138_copy.jpg",
+            "alt": "Blank Zipup, Bone",
             "width": 1000,
             "height": 1000
           }
@@ -5796,14 +5900,14 @@ export const products: Product[] = [
     "featuredRank": 121
   },
   {
-    "id": "grave-digging-knit-hoodie-noir",
-    "slug": "grave-digging-knit-hoodie-noir",
-    "name": "Grave Digging Knit Hoodie",
+    "id": "sport-track-hoodie-blk-blk",
+    "slug": "sport-track-hoodie-blk-blk",
+    "name": "Sport Track Hoodie",
     "category": "hoodies",
-    "price": 2499,
-    "compareAtPrice": 3699,
+    "price": 2699,
+    "compareAtPrice": 3999,
     "currency": "USD",
-    "description": "Grave Digging Knit Hoodie in noir. Imported from the Ditch hoodies collection.",
+    "description": "Sport Track Hoodie in blk/blk. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5817,25 +5921,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Noir",
-        "slug": "noir",
+        "name": "Blk/Blk",
+        "slug": "blk-blk",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4792_45-2.png",
-            "alt": "Grave Digging Knit Hoodie, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6616_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4804_45-2.png",
-            "alt": "Grave Digging Knit Hoodie, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6630_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4793_45-2.png",
-            "alt": "Grave Digging Knit Hoodie, Noir",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6624_45-2.png",
+            "alt": "Sport Track Hoodie, Blk/Blk",
             "width": 1000,
             "height": 1000
           }
@@ -5898,14 +6002,14 @@ export const products: Product[] = [
     "featuredRank": 123
   },
   {
-    "id": "blank-zipup-flint",
-    "slug": "blank-zipup-flint",
-    "name": "Blank Zipup",
+    "id": "poem-pullover-coal",
+    "slug": "poem-pullover-coal",
+    "name": "Poem Pullover",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4399,
+    "price": 2699,
+    "compareAtPrice": 3899,
     "currency": "USD",
-    "description": "Blank Zipup in flint. Imported from the Ditch hoodies collection.",
+    "description": "Poem Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -5919,25 +6023,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Flint",
-        "slug": "flint",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4901_CONCRETE.jpg",
-            "alt": "Blank Zipup, Flint",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9da4c934-a690-4f83-85de-aaec0597e475.png",
+            "alt": "Poem Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4911_CONCRETE.jpg",
-            "alt": "Blank Zipup, Flint",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_401fb756-40bf-4fe7-9b2b-2518146edf03.png",
+            "alt": "Poem Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00769_copy.jpg",
-            "alt": "Blank Zipup, Flint",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAILGRAPH.png",
+            "alt": "Poem Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6000,14 +6104,14 @@ export const products: Product[] = [
     "featuredRank": 125
   },
   {
-    "id": "blank-zipup-heather",
-    "slug": "blank-zipup-heather",
-    "name": "Blank Zipup",
+    "id": "poem-zipup-coal",
+    "slug": "poem-zipup-coal",
+    "name": "Poem Zipup",
     "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 4099,
+    "price": 2999,
+    "compareAtPrice": 4299,
     "currency": "USD",
-    "description": "Blank Zipup in heather. Imported from the Ditch hoodies collection.",
+    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6018,28 +6122,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Heather",
-        "slug": "heather",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4986_CONCRETE.jpg",
-            "alt": "Blank Zipup, Heather",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
+            "alt": "Poem Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4996_CONCRETE.jpg",
-            "alt": "Blank Zipup, Heather",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
+            "alt": "Poem Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00152_copy.jpg",
-            "alt": "Blank Zipup, Heather",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
+            "alt": "Poem Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6102,14 +6214,14 @@ export const products: Product[] = [
     "featuredRank": 127
   },
   {
-    "id": "blank-zipup-matcha",
-    "slug": "blank-zipup-matcha",
-    "name": "Blank Zipup",
+    "id": "bunny-zipup-coal",
+    "slug": "bunny-zipup-coal",
+    "name": "Bunny Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4499,
+    "price": 2599,
+    "compareAtPrice": 3899,
     "currency": "USD",
-    "description": "Blank Zipup in matcha. Imported from the Ditch hoodies collection.",
+    "description": "Bunny Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6123,25 +6235,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Matcha",
-        "slug": "matcha",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4914_CONCRETE_8cbfefe3-b7ca-4b16-817b-7e553bf9079d.jpg",
-            "alt": "Blank Zipup, Matcha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_23fe40f8-fad6-49b4-a72e-5d10c962680b.png",
+            "alt": "Bunny Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4924_CONCRETE_15adcf7b-ca7b-40aa-b829-bfabcb6aaa5d.jpg",
-            "alt": "Blank Zipup, Matcha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_1a6c2561-e6e7-4277-95c4-004c89455740.png",
+            "alt": "Bunny Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4923_CONCRETE_83985b6f-3b02-4d33-aa24-a1f843a348fb.jpg",
-            "alt": "Blank Zipup, Matcha",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_128adca7-5f69-4d99-9bff-6c37f8cf4890.png",
+            "alt": "Bunny Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6204,14 +6316,14 @@ export const products: Product[] = [
     "featuredRank": 129
   },
   {
-    "id": "ruin-zipup-ash",
-    "slug": "ruin-zipup-ash",
-    "name": "Ruin Zipup",
+    "id": "bunny-pullover-coal",
+    "slug": "bunny-pullover-coal",
+    "name": "Bunny Pullover",
     "category": "hoodies",
     "price": 2999,
     "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Ruin Zipup in ash. Imported from the Ditch hoodies collection.",
+    "description": "Bunny Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6225,25 +6337,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Ash",
-        "slug": "ash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9184.jpg",
-            "alt": "Ruin Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_fccfb68e-b229-4a21-aa98-409457c02b2a.png",
+            "alt": "Bunny Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9196.jpg",
-            "alt": "Ruin Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e3e90c5a-1718-44cd-97eb-e2b494bb7f21.png",
+            "alt": "Bunny Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9225.jpg",
-            "alt": "Ruin Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_ecbcd6fb-006e-4e20-8823-37e7bc80662a.png",
+            "alt": "Bunny Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6308,14 +6420,14 @@ export const products: Product[] = [
     "featuredRank": 131
   },
   {
-    "id": "ruin-zipup-dusk",
-    "slug": "ruin-zipup-dusk",
-    "name": "Ruin Zipup",
+    "id": "knight-pullover-coal",
+    "slug": "knight-pullover-coal",
+    "name": "Knight Pullover",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4399,
+    "price": 2299,
+    "compareAtPrice": 3299,
     "currency": "USD",
-    "description": "Ruin Zipup in dusk. Imported from the Ditch hoodies collection.",
+    "description": "Knight Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6326,36 +6438,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Dusk",
-        "slug": "dusk",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9159_1__CONCRETE.jpg",
-            "alt": "Ruin Zipup, Dusk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTFRONT.png",
+            "alt": "Knight Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9163_1__CONCRETE.jpg",
-            "alt": "Ruin Zipup, Dusk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b08205cf-f86d-4ecd-a1d4-e1ab79ce34a1.png",
+            "alt": "Knight Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9166_1__CONCRETE.jpg",
-            "alt": "Ruin Zipup, Dusk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTGRAPHICDETAIL.png",
+            "alt": "Knight Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6420,14 +6524,14 @@ export const products: Product[] = [
     "featuredRank": 133
   },
   {
-    "id": "slub-pullover-bone",
-    "slug": "slub-pullover-bone",
-    "name": "Slub Pullover",
+    "id": "athletic-zipup-coal-ash",
+    "slug": "athletic-zipup-coal-ash",
+    "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2299,
-    "compareAtPrice": 3499,
+    "price": 2999,
+    "compareAtPrice": 4299,
     "currency": "USD",
-    "description": "Slub Pullover in bone. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in coal/ash. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6441,25 +6545,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Bone",
-        "slug": "bone",
+        "name": "Coal/Ash",
+        "slug": "coal-ash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9757_CONCRETE.jpg",
-            "alt": "Slub Pullover, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9995_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9769_CONCRETE.jpg",
-            "alt": "Slub Pullover, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0009_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9758_CONCRETE.jpg",
-            "alt": "Slub Pullover, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0004_45.png",
+            "alt": "Athletic Zipup, Coal/Ash",
             "width": 1000,
             "height": 1000
           }
@@ -6516,14 +6620,14 @@ export const products: Product[] = [
     "featuredRank": 135
   },
   {
-    "id": "blank-zipup-bone",
-    "slug": "blank-zipup-bone",
-    "name": "Blank Zipup",
+    "id": "fossil-pullover-coal",
+    "slug": "fossil-pullover-coal",
+    "name": "Fossil Pullover",
     "category": "hoodies",
-    "price": 2299,
-    "compareAtPrice": 3299,
+    "price": 2699,
+    "compareAtPrice": 3999,
     "currency": "USD",
-    "description": "Blank Zipup in bone. Imported from the Ditch hoodies collection.",
+    "description": "Fossil Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6537,25 +6641,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Bone",
-        "slug": "bone",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4879_CONCRETE.jpg",
-            "alt": "Blank Zipup, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02856_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_4892_CONCRETE.jpg",
-            "alt": "Blank Zipup, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02859_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00138_copy.jpg",
-            "alt": "Blank Zipup, Bone",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02857_CONCRETE.jpg",
+            "alt": "Fossil Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6612,14 +6716,14 @@ export const products: Product[] = [
     "featuredRank": 137
   },
   {
-    "id": "sport-track-hoodie-blk-blk",
-    "slug": "sport-track-hoodie-blk-blk",
-    "name": "Sport Track Hoodie",
+    "id": "athletic-zipup-crimson-1",
+    "slug": "athletic-zipup-crimson-1",
+    "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 3999,
+    "price": 2999,
+    "compareAtPrice": 4599,
     "currency": "USD",
-    "description": "Sport Track Hoodie in blk/blk. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in crimson. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6633,25 +6737,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Blk/Blk",
-        "slug": "blk-blk",
+        "name": "Crimson",
+        "slug": "crimson",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6616_45-2.png",
-            "alt": "Sport Track Hoodie, Blk/Blk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01768_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Crimson",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6630_45-2.png",
-            "alt": "Sport Track Hoodie, Blk/Blk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01772_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Crimson",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6624_45-2.png",
-            "alt": "Sport Track Hoodie, Blk/Blk",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-JYB73IRPveVj.jpg",
+            "alt": "Athletic Zipup, Crimson",
             "width": 1000,
             "height": 1000
           }
@@ -6708,14 +6812,14 @@ export const products: Product[] = [
     "featuredRank": 139
   },
   {
-    "id": "poem-pullover-coal",
-    "slug": "poem-pullover-coal",
-    "name": "Poem Pullover",
+    "id": "racehorse-zipup-coal-1",
+    "slug": "racehorse-zipup-coal-1",
+    "name": "Racehorse Zipup",
     "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 3899,
+    "price": 2999,
+    "compareAtPrice": 4599,
     "currency": "USD",
-    "description": "Poem Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Racehorse Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6734,20 +6838,20 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9da4c934-a690-4f83-85de-aaec0597e475.png",
-            "alt": "Poem Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03026_CONCRETE_7f579bbe-762e-4e0e-9408-0244cb188a80.jpg",
+            "alt": "Racehorse Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_401fb756-40bf-4fe7-9b2b-2518146edf03.png",
-            "alt": "Poem Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03033_CONCRETE_c04021ee-904f-4b65-81af-f5722fa6f3cf.jpg",
+            "alt": "Racehorse Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAILGRAPH.png",
-            "alt": "Poem Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03027_CONCRETE_8a6cfb7c-9838-43eb-859d-1ebc6b1a4f5f.jpg",
+            "alt": "Racehorse Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -6812,14 +6916,14 @@ export const products: Product[] = [
     "featuredRank": 141
   },
   {
-    "id": "poem-zipup-coal",
-    "slug": "poem-zipup-coal",
-    "name": "Poem Zipup",
+    "id": "athletic-zipup-ash",
+    "slug": "athletic-zipup-ash",
+    "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4299,
+    "price": 2899,
+    "compareAtPrice": 4199,
     "currency": "USD",
-    "description": "Poem Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in ash. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6830,36 +6934,22 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Ash",
+        "slug": "ash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_9a5053ae-a024-47f8-83e4-36b7f50689f6.png",
-            "alt": "Poem Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3640_Concrete.jpg",
+            "alt": "Athletic Zipup, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b472c34b-5948-46c8-8aa1-ce635315a279.png",
-            "alt": "Poem Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_2b363e15-df5e-4b16-a925-2c8087a27047.png",
-            "alt": "Poem Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3644_Concrete.jpg",
+            "alt": "Athletic Zipup, Ash",
             "width": 1000,
             "height": 1000
           }
@@ -6916,14 +7006,14 @@ export const products: Product[] = [
     "featuredRank": 143
   },
   {
-    "id": "bunny-zipup-coal",
-    "slug": "bunny-zipup-coal",
-    "name": "Bunny Zipup",
+    "id": "athletic-zipup-flint",
+    "slug": "athletic-zipup-flint",
+    "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2599,
-    "compareAtPrice": 3899,
+    "price": 2999,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Bunny Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in flint. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -6934,28 +7024,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Flint",
+        "slug": "flint",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_23fe40f8-fad6-49b4-a72e-5d10c962680b.png",
-            "alt": "Bunny Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3559_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_1a6c2561-e6e7-4277-95c4-004c89455740.png",
-            "alt": "Bunny Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3592_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_128adca7-5f69-4d99-9bff-6c37f8cf4890.png",
-            "alt": "Bunny Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3560_Concrete.jpg",
+            "alt": "Athletic Zipup, Flint",
             "width": 1000,
             "height": 1000
           }
@@ -7012,14 +7110,14 @@ export const products: Product[] = [
     "featuredRank": 145
   },
   {
-    "id": "bunny-pullover-coal",
-    "slug": "bunny-pullover-coal",
-    "name": "Bunny Pullover",
+    "id": "athletic-zipup-navy",
+    "slug": "athletic-zipup-navy",
+    "name": "Athletic Zipup",
     "category": "hoodies",
     "price": 2999,
     "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Bunny Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in navy. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7033,25 +7131,19 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Navy",
+        "slug": "navy",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_fccfb68e-b229-4a21-aa98-409457c02b2a.png",
-            "alt": "Bunny Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3596_Concrete.jpg",
+            "alt": "Athletic Zipup, Navy",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_e3e90c5a-1718-44cd-97eb-e2b494bb7f21.png",
-            "alt": "Bunny Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_ecbcd6fb-006e-4e20-8823-37e7bc80662a.png",
-            "alt": "Bunny Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3601_Concrete.jpg",
+            "alt": "Athletic Zipup, Navy",
             "width": 1000,
             "height": 1000
           }
@@ -7114,14 +7206,14 @@ export const products: Product[] = [
     "featuredRank": 147
   },
   {
-    "id": "knight-pullover-coal",
-    "slug": "knight-pullover-coal",
-    "name": "Knight Pullover",
+    "id": "athletic-barbed-zipup-ash",
+    "slug": "athletic-barbed-zipup-ash",
+    "name": "Athletic Barbed Zipup",
     "category": "hoodies",
-    "price": 2299,
-    "compareAtPrice": 3299,
+    "price": 2099,
+    "compareAtPrice": 2999,
     "currency": "USD",
-    "description": "Knight Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Zipup in ash. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7135,25 +7227,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Ash",
+        "slug": "ash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTFRONT.png",
-            "alt": "Knight Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6652_45-2.png",
+            "alt": "Athletic Barbed Zipup, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/BACK_b08205cf-f86d-4ecd-a1d4-e1ab79ce34a1.png",
-            "alt": "Knight Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6653_45-2.png",
+            "alt": "Athletic Barbed Zipup, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/KNIGHTGRAPHICDETAIL.png",
-            "alt": "Knight Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00117_copy_4590027a-41a5-4c1c-b461-891fd146d1fd.jpg",
+            "alt": "Athletic Barbed Zipup, Ash",
             "width": 1000,
             "height": 1000
           }
@@ -7216,14 +7308,14 @@ export const products: Product[] = [
     "featuredRank": 149
   },
   {
-    "id": "athletic-zipup-coal-ash",
-    "slug": "athletic-zipup-coal-ash",
-    "name": "Athletic Zipup",
+    "id": "athletic-barbed-zipup-coal",
+    "slug": "athletic-barbed-zipup-coal",
+    "name": "Athletic Barbed Zipup",
     "category": "hoodies",
     "price": 2999,
-    "compareAtPrice": 4299,
+    "compareAtPrice": 4499,
     "currency": "USD",
-    "description": "Athletic Zipup in coal/ash. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7237,25 +7329,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal/Ash",
-        "slug": "coal-ash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_9995_45.png",
-            "alt": "Athletic Zipup, Coal/Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_82f78665-dafe-4e7a-900c-57d94d75e3d9.png",
+            "alt": "Athletic Barbed Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0009_45.png",
-            "alt": "Athletic Zipup, Coal/Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6688_45-2.png",
+            "alt": "Athletic Barbed Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_0004_45.png",
-            "alt": "Athletic Zipup, Coal/Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00091_copy.jpg",
+            "alt": "Athletic Barbed Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -7326,14 +7418,14 @@ export const products: Product[] = [
     "featuredRank": 151
   },
   {
-    "id": "fossil-pullover-coal",
-    "slug": "fossil-pullover-coal",
-    "name": "Fossil Pullover",
+    "id": "athletic-barbed-zipup-crimson",
+    "slug": "athletic-barbed-zipup-crimson",
+    "name": "Athletic Barbed Zipup",
     "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 3999,
+    "price": 2899,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Fossil Pullover in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Zipup in crimson. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7344,36 +7436,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Crimson",
+        "slug": "crimson",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02856_CONCRETE.jpg",
-            "alt": "Fossil Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTNEW.png",
+            "alt": "Athletic Barbed Zipup, Crimson",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02859_CONCRETE.jpg",
-            "alt": "Fossil Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_df915455-6b9d-429d-ad0f-87590fad8c58.png",
+            "alt": "Athletic Barbed Zipup, Crimson",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02857_CONCRETE.jpg",
-            "alt": "Fossil Pullover, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00244_copy.jpg",
+            "alt": "Athletic Barbed Zipup, Crimson",
             "width": 1000,
             "height": 1000
           }
@@ -7444,14 +7528,14 @@ export const products: Product[] = [
     "featuredRank": 153
   },
   {
-    "id": "athletic-zipup-crimson-1",
-    "slug": "athletic-zipup-crimson-1",
-    "name": "Athletic Zipup",
+    "id": "athletic-barbed-zipup-heather",
+    "slug": "athletic-barbed-zipup-heather",
+    "name": "Athletic Barbed Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4599,
+    "price": 2799,
+    "compareAtPrice": 3999,
     "currency": "USD",
-    "description": "Athletic Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Zipup in heather. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7465,25 +7549,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Crimson",
-        "slug": "crimson",
+        "name": "Heather",
+        "slug": "heather",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01768_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6633_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01772_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6635_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-JYB73IRPveVj.jpg",
-            "alt": "Athletic Zipup, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6638_45-2.png",
+            "alt": "Athletic Barbed Zipup, Heather",
             "width": 1000,
             "height": 1000
           }
@@ -7554,14 +7638,14 @@ export const products: Product[] = [
     "featuredRank": 155
   },
   {
-    "id": "racehorse-zipup-coal-1",
-    "slug": "racehorse-zipup-coal-1",
-    "name": "Racehorse Zipup",
+    "id": "athletic-barbed-zipup-pine",
+    "slug": "athletic-barbed-zipup-pine",
+    "name": "Athletic Barbed Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4599,
+    "price": 2199,
+    "compareAtPrice": 3299,
     "currency": "USD",
-    "description": "Racehorse Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Zipup in pine. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7575,25 +7659,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
+        "name": "Pine",
+        "slug": "pine",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03026_CONCRETE_7f579bbe-762e-4e0e-9408-0244cb188a80.jpg",
-            "alt": "Racehorse Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02920_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03033_CONCRETE_c04021ee-904f-4b65-81af-f5722fa6f3cf.jpg",
-            "alt": "Racehorse Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02926_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC03027_CONCRETE_8a6cfb7c-9838-43eb-859d-1ebc6b1a4f5f.jpg",
-            "alt": "Racehorse Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02922_CONCRETE.jpg",
+            "alt": "Athletic Barbed Zipup, Pine",
             "width": 1000,
             "height": 1000
           }
@@ -7664,14 +7748,14 @@ export const products: Product[] = [
     "featuredRank": 157
   },
   {
-    "id": "athletic-zipup-ash",
-    "slug": "athletic-zipup-ash",
-    "name": "Athletic Zipup",
+    "id": "fossil-zipup-coal",
+    "slug": "fossil-zipup-coal",
+    "name": "Fossil Zipup",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4199,
+    "price": 2999,
+    "compareAtPrice": 4399,
     "currency": "USD",
-    "description": "Athletic Zipup in ash. Imported from the Ditch hoodies collection.",
+    "description": "Fossil Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7685,19 +7769,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Ash",
-        "slug": "ash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3640_Concrete.jpg",
-            "alt": "Athletic Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02956_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3644_Concrete.jpg",
-            "alt": "Athletic Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02959_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02957_CONCRETE.jpg",
+            "alt": "Fossil Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -7760,14 +7850,14 @@ export const products: Product[] = [
     "featuredRank": 159
   },
   {
-    "id": "athletic-zipup-flint",
-    "slug": "athletic-zipup-flint",
+    "id": "athletic-zipup-sand-1",
+    "slug": "athletic-zipup-sand-1",
     "name": "Athletic Zipup",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4399,
+    "price": 2099,
+    "compareAtPrice": 3099,
     "currency": "USD",
-    "description": "Athletic Zipup in flint. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Zipup in sand. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7778,36 +7868,28 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
-        "name": "Flint",
-        "slug": "flint",
-        "swatch": "#bdb6ab",
+        "name": "Sand",
+        "slug": "sand",
+        "swatch": "#cbb9a0",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3559_Concrete.jpg",
-            "alt": "Athletic Zipup, Flint",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01785_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Sand",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3592_Concrete.jpg",
-            "alt": "Athletic Zipup, Flint",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01792_CONCRETE.jpg",
+            "alt": "Athletic Zipup, Sand",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3560_Concrete.jpg",
-            "alt": "Athletic Zipup, Flint",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-g1gho56jbWJUAHD.jpg",
+            "alt": "Athletic Zipup, Sand",
             "width": 1000,
             "height": 1000
           }
@@ -7870,14 +7952,14 @@ export const products: Product[] = [
     "featuredRank": 161
   },
   {
-    "id": "athletic-zipup-navy",
-    "slug": "athletic-zipup-navy",
-    "name": "Athletic Zipup",
+    "id": "racehorse-pullover-coal",
+    "slug": "racehorse-pullover-coal",
+    "name": "Racehorse Pullover",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4499,
+    "price": 2799,
+    "compareAtPrice": 3999,
     "currency": "USD",
-    "description": "Athletic Zipup in navy. Imported from the Ditch hoodies collection.",
+    "description": "Racehorse Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7891,19 +7973,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Navy",
-        "slug": "navy",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3596_Concrete.jpg",
-            "alt": "Athletic Zipup, Navy",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02823_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/1C2A3601_Concrete.jpg",
-            "alt": "Athletic Zipup, Navy",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02825_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
+            "width": 1000,
+            "height": 1000
+          },
+          {
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02827_CONCRETE.jpg",
+            "alt": "Racehorse Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -7972,14 +8060,14 @@ export const products: Product[] = [
     "featuredRank": 163
   },
   {
-    "id": "athletic-barbed-zipup-ash",
-    "slug": "athletic-barbed-zipup-ash",
-    "name": "Athletic Barbed Zipup",
+    "id": "pony-pullover-coal",
+    "slug": "pony-pullover-coal",
+    "name": "Pony Pullover",
     "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 2999,
+    "price": 2799,
+    "compareAtPrice": 3999,
     "currency": "USD",
-    "description": "Athletic Barbed Zipup in ash. Imported from the Ditch hoodies collection.",
+    "description": "Pony Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -7993,25 +8081,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Ash",
-        "slug": "ash",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6652_45-2.png",
-            "alt": "Athletic Barbed Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02797_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6653_45-2.png",
-            "alt": "Athletic Barbed Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02801_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00117_copy_4590027a-41a5-4c1c-b461-891fd146d1fd.jpg",
-            "alt": "Athletic Barbed Zipup, Ash",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02799_CONCRETE.jpg",
+            "alt": "Pony Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8080,14 +8168,14 @@ export const products: Product[] = [
     "featuredRank": 165
   },
   {
-    "id": "athletic-barbed-zipup-coal",
-    "slug": "athletic-barbed-zipup-coal",
-    "name": "Athletic Barbed Zipup",
+    "id": "athletic-barbed-pullover-coal",
+    "slug": "athletic-barbed-pullover-coal",
+    "name": "Athletic Barbed Pullover",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4499,
+    "price": 2699,
+    "compareAtPrice": 4099,
     "currency": "USD",
-    "description": "Athletic Barbed Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Pullover in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8098,7 +8186,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Coal",
@@ -8106,20 +8202,20 @@ export const products: Product[] = [
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONT_82f78665-dafe-4e7a-900c-57d94d75e3d9.png",
-            "alt": "Athletic Barbed Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6934_45-2_3e673157-fccc-447c-9d49-8e15e3c7d404.png",
+            "alt": "Athletic Barbed Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6688_45-2.png",
-            "alt": "Athletic Barbed Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6935_45-2_8b4da1f5-28f5-48a8-8632-a27f8c7fb56e.png",
+            "alt": "Athletic Barbed Pullover, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00091_copy.jpg",
-            "alt": "Athletic Barbed Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01788_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8196,14 +8292,14 @@ export const products: Product[] = [
     "featuredRank": 167
   },
   {
-    "id": "athletic-barbed-zipup-crimson",
-    "slug": "athletic-barbed-zipup-crimson",
-    "name": "Athletic Barbed Zipup",
+    "id": "pony-zipup-coal",
+    "slug": "pony-zipup-coal",
+    "name": "Pony Zipup",
     "category": "hoodies",
-    "price": 2899,
-    "compareAtPrice": 4399,
+    "price": 2099,
+    "compareAtPrice": 2999,
     "currency": "USD",
-    "description": "Athletic Barbed Zipup in crimson. Imported from the Ditch hoodies collection.",
+    "description": "Pony Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8214,28 +8310,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Crimson",
-        "slug": "crimson",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTNEW.png",
-            "alt": "Athletic Barbed Zipup, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02971_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/FRONTDETAIL_df915455-6b9d-429d-ad0f-87590fad8c58.png",
-            "alt": "Athletic Barbed Zipup, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02976_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00244_copy.jpg",
-            "alt": "Athletic Barbed Zipup, Crimson",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02972_CONCRETE.jpg",
+            "alt": "Pony Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8312,14 +8416,14 @@ export const products: Product[] = [
     "featuredRank": 169
   },
   {
-    "id": "athletic-barbed-zipup-heather",
-    "slug": "athletic-barbed-zipup-heather",
-    "name": "Athletic Barbed Zipup",
+    "id": "horseshoe-zipup-coal",
+    "slug": "horseshoe-zipup-coal",
+    "name": "Horseshoe Zipup",
     "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 3999,
+    "price": 2199,
+    "compareAtPrice": 3299,
     "currency": "USD",
-    "description": "Athletic Barbed Zipup in heather. Imported from the Ditch hoodies collection.",
+    "description": "Horseshoe Zipup in coal. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8330,28 +8434,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Heather",
-        "slug": "heather",
+        "name": "Coal",
+        "slug": "coal",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6633_45-2.png",
-            "alt": "Athletic Barbed Zipup, Heather",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02869_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6635_45-2.png",
-            "alt": "Athletic Barbed Zipup, Heather",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02874_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6638_45-2.png",
-            "alt": "Athletic Barbed Zipup, Heather",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02871_CONCRETE.jpg",
+            "alt": "Horseshoe Zipup, Coal",
             "width": 1000,
             "height": 1000
           }
@@ -8420,14 +8532,14 @@ export const products: Product[] = [
     "featuredRank": 171
   },
   {
-    "id": "athletic-barbed-zipup-pine",
-    "slug": "athletic-barbed-zipup-pine",
-    "name": "Athletic Barbed Zipup",
+    "id": "athletic-barbed-pullover-ash",
+    "slug": "athletic-barbed-pullover-ash",
+    "name": "Athletic Barbed Pullover",
     "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 3299,
+    "price": 2299,
+    "compareAtPrice": 3499,
     "currency": "USD",
-    "description": "Athletic Barbed Zipup in pine. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Pullover in ash. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8438,28 +8550,36 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
-        "name": "Pine",
-        "slug": "pine",
+        "name": "Ash",
+        "slug": "ash",
         "swatch": "#bdb6ab",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02920_CONCRETE.jpg",
-            "alt": "Athletic Barbed Zipup, Pine",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7048_45-2.png",
+            "alt": "Athletic Barbed Pullover, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02926_CONCRETE.jpg",
-            "alt": "Athletic Barbed Zipup, Pine",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7052_45-2.png",
+            "alt": "Athletic Barbed Pullover, Ash",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02922_CONCRETE.jpg",
-            "alt": "Athletic Barbed Zipup, Pine",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00111_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Ash",
             "width": 1000,
             "height": 1000
           }
@@ -8528,14 +8648,14 @@ export const products: Product[] = [
     "featuredRank": 173
   },
   {
-    "id": "fossil-zipup-coal",
-    "slug": "fossil-zipup-coal",
-    "name": "Fossil Zipup",
+    "id": "athletic-barbed-pullover-heather-grey",
+    "slug": "athletic-barbed-pullover-heather-grey",
+    "name": "Athletic Barbed Pullover",
     "category": "hoodies",
-    "price": 2999,
-    "compareAtPrice": 4399,
+    "price": 2599,
+    "compareAtPrice": 3899,
     "currency": "USD",
-    "description": "Fossil Zipup in coal. Imported from the Ditch hoodies collection.",
+    "description": "Athletic Barbed Pullover in heather grey. Imported from the Ditch hoodies collection.",
     "details": [],
     "sizes": [
       "XXS",
@@ -8549,25 +8669,25 @@ export const products: Product[] = [
     "soldOutSizes": [],
     "colors": [
       {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
+        "name": "Heather Grey",
+        "slug": "heather-grey",
+        "swatch": "#a6a5a1",
         "images": [
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02956_CONCRETE.jpg",
-            "alt": "Fossil Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6977_45-2_1692483b-abe7-4cfc-89aa-44f41c3ce261.png",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02959_CONCRETE.jpg",
-            "alt": "Fossil Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6978_45-2_eec53be0-bf07-4d6b-a2d2-09ddf57052f7.png",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
             "width": 1000,
             "height": 1000
           },
           {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02957_CONCRETE.jpg",
-            "alt": "Fossil Zipup, Coal",
+            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00315_copy.jpg",
+            "alt": "Athletic Barbed Pullover, Heather Grey",
             "width": 1000,
             "height": 1000
           }
@@ -8636,454 +8756,6 @@ export const products: Product[] = [
     "featuredRank": 175
   },
   {
-    "id": "athletic-zipup-sand-1",
-    "slug": "athletic-zipup-sand-1",
-    "name": "Athletic Zipup",
-    "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 3099,
-    "currency": "USD",
-    "description": "Athletic Zipup in sand. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Sand",
-        "slug": "sand",
-        "swatch": "#cbb9a0",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01785_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Sand",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01792_CONCRETE.jpg",
-            "alt": "Athletic Zipup, Sand",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/imgonline-com-ua-compressed-g1gho56jbWJUAHD.jpg",
-            "alt": "Athletic Zipup, Sand",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 176
-  },
-  {
-    "id": "racehorse-pullover-coal",
-    "slug": "racehorse-pullover-coal",
-    "name": "Racehorse Pullover",
-    "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 3999,
-    "currency": "USD",
-    "description": "Racehorse Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02823_CONCRETE.jpg",
-            "alt": "Racehorse Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02825_CONCRETE.jpg",
-            "alt": "Racehorse Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02827_CONCRETE.jpg",
-            "alt": "Racehorse Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 177
-  },
-  {
-    "id": "pony-pullover-coal",
-    "slug": "pony-pullover-coal",
-    "name": "Pony Pullover",
-    "category": "hoodies",
-    "price": 2799,
-    "compareAtPrice": 3999,
-    "currency": "USD",
-    "description": "Pony Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02797_CONCRETE.jpg",
-            "alt": "Pony Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02801_CONCRETE.jpg",
-            "alt": "Pony Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02799_CONCRETE.jpg",
-            "alt": "Pony Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 178
-  },
-  {
-    "id": "athletic-barbed-pullover-coal",
-    "slug": "athletic-barbed-pullover-coal",
-    "name": "Athletic Barbed Pullover",
-    "category": "hoodies",
-    "price": 2699,
-    "compareAtPrice": 4099,
-    "currency": "USD",
-    "description": "Athletic Barbed Pullover in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6934_45-2_3e673157-fccc-447c-9d49-8e15e3c7d404.png",
-            "alt": "Athletic Barbed Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6935_45-2_8b4da1f5-28f5-48a8-8632-a27f8c7fb56e.png",
-            "alt": "Athletic Barbed Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC01788_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 179
-  },
-  {
-    "id": "pony-zipup-coal",
-    "slug": "pony-zipup-coal",
-    "name": "Pony Zipup",
-    "category": "hoodies",
-    "price": 2099,
-    "compareAtPrice": 2999,
-    "currency": "USD",
-    "description": "Pony Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02971_CONCRETE.jpg",
-            "alt": "Pony Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02976_CONCRETE.jpg",
-            "alt": "Pony Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02972_CONCRETE.jpg",
-            "alt": "Pony Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 180
-  },
-  {
-    "id": "horseshoe-zipup-coal",
-    "slug": "horseshoe-zipup-coal",
-    "name": "Horseshoe Zipup",
-    "category": "hoodies",
-    "price": 2199,
-    "compareAtPrice": 3299,
-    "currency": "USD",
-    "description": "Horseshoe Zipup in coal. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "colors": [
-      {
-        "name": "Coal",
-        "slug": "coal",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02869_CONCRETE.jpg",
-            "alt": "Horseshoe Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02874_CONCRETE.jpg",
-            "alt": "Horseshoe Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC02871_CONCRETE.jpg",
-            "alt": "Horseshoe Zipup, Coal",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 181
-  },
-  {
-    "id": "athletic-barbed-pullover-ash",
-    "slug": "athletic-barbed-pullover-ash",
-    "name": "Athletic Barbed Pullover",
-    "category": "hoodies",
-    "price": 2299,
-    "compareAtPrice": 3499,
-    "currency": "USD",
-    "description": "Athletic Barbed Pullover in ash. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "colors": [
-      {
-        "name": "Ash",
-        "slug": "ash",
-        "swatch": "#bdb6ab",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7048_45-2.png",
-            "alt": "Athletic Barbed Pullover, Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_7052_45-2.png",
-            "alt": "Athletic Barbed Pullover, Ash",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00111_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Ash",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 182
-  },
-  {
-    "id": "athletic-barbed-pullover-heather-grey",
-    "slug": "athletic-barbed-pullover-heather-grey",
-    "name": "Athletic Barbed Pullover",
-    "category": "hoodies",
-    "price": 2599,
-    "compareAtPrice": 3899,
-    "currency": "USD",
-    "description": "Athletic Barbed Pullover in heather grey. Imported from the Ditch hoodies collection.",
-    "details": [],
-    "sizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "soldOutSizes": [],
-    "colors": [
-      {
-        "name": "Heather Grey",
-        "slug": "heather-grey",
-        "swatch": "#a6a5a1",
-        "images": [
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6977_45-2_1692483b-abe7-4cfc-89aa-44f41c3ce261.png",
-            "alt": "Athletic Barbed Pullover, Heather Grey",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC_6978_45-2_eec53be0-bf07-4d6b-a2d2-09ddf57052f7.png",
-            "alt": "Athletic Barbed Pullover, Heather Grey",
-            "width": 1000,
-            "height": 1000
-          },
-          {
-            "src": "https://cdn.shopify.com/s/files/1/0604/4536/0290/files/DSC00315_copy.jpg",
-            "alt": "Athletic Barbed Pullover, Heather Grey",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
-      }
-    ],
-    "isNew": false,
-    "releasedAt": "2026-12-13",
-    "featuredRank": 183
-  },
-  {
     "id": "athletic-barbed-pullover-crimson",
     "slug": "athletic-barbed-pullover-crimson",
     "name": "Athletic Barbed Pullover",
@@ -9140,7 +8812,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 184
+    "featuredRank": 176
   },
   {
     "id": "athletic-zipup-thermal",
@@ -9191,7 +8863,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 185
+    "featuredRank": 177
   },
   {
     "id": "pumpkin-patch-pullover-coal-orange",
@@ -9250,7 +8922,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 186
+    "featuredRank": 178
   },
   {
     "id": "blank-zipup-coal",
@@ -9309,7 +8981,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 187
+    "featuredRank": 179
   },
   {
     "id": "cheetah-zipup-safari",
@@ -9368,7 +9040,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 188
+    "featuredRank": 180
   },
   {
     "id": "cheetah-zipup-coal",
@@ -9419,7 +9091,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 189
+    "featuredRank": 181
   },
   {
     "id": "blank-zipup-sand",
@@ -9478,7 +9150,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 190
+    "featuredRank": 182
   },
   {
     "id": "blank-zipup-baby-pink",
@@ -9537,7 +9209,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 191
+    "featuredRank": 183
   },
   {
     "id": "blank-zipup-navy",
@@ -9588,7 +9260,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 192
+    "featuredRank": 184
   },
   {
     "id": "blank-zipup-mocha",
@@ -9647,7 +9319,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 193
+    "featuredRank": 185
   },
   {
     "id": "blank-zipup-crimson",
@@ -9698,7 +9370,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 194
+    "featuredRank": 186
   },
   {
     "id": "blank-zipup-ash",
@@ -9749,7 +9421,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 195
+    "featuredRank": 187
   },
   {
     "id": "ribbed-knit-pullover-coal",
@@ -9794,7 +9466,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 196
+    "featuredRank": 188
   },
   {
     "id": "leftbehind-college-pullover-ash",
@@ -9847,7 +9519,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 197
+    "featuredRank": 189
   },
   {
     "id": "leftbehind-college-pullover-navy",
@@ -9898,7 +9570,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 198
+    "featuredRank": 190
   },
   {
     "id": "leftbehind-college-pullover-coal",
@@ -9951,7 +9623,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 199
+    "featuredRank": 191
   },
   {
     "id": "pumpkin-patch-pullover-orange-white",
@@ -10010,7 +9682,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 200
+    "featuredRank": 192
   },
   {
     "id": "pumpkin-patch-pullover-coal-coal",
@@ -10061,7 +9733,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 201
+    "featuredRank": 193
   },
   {
     "id": "missing-bat-pullover-ash",
@@ -10106,7 +9778,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 202
+    "featuredRank": 194
   },
   {
     "id": "missing-bat-pullover-coal",
@@ -10159,7 +9831,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 203
+    "featuredRank": 195
   },
   {
     "id": "missing-bat-pullover-crimson",
@@ -10212,7 +9884,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 204
+    "featuredRank": 196
   },
   {
     "id": "track-hoodie-crimson",
@@ -10263,7 +9935,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 205
+    "featuredRank": 197
   },
   {
     "id": "track-hoodie-mocha",
@@ -10322,7 +9994,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 206
+    "featuredRank": 198
   },
   {
     "id": "track-hoodie-sand",
@@ -10373,7 +10045,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 207
+    "featuredRank": 199
   },
   {
     "id": "track-hoodie-grape",
@@ -10424,7 +10096,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 208
+    "featuredRank": 200
   },
   {
     "id": "track-hoodie-coal",
@@ -10475,7 +10147,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 209
+    "featuredRank": 201
   },
   {
     "id": "embroidered-vine-pullover-coal",
@@ -10520,7 +10192,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 210
+    "featuredRank": 202
   },
   {
     "id": "embroidered-vine-zipup-coal",
@@ -10565,7 +10237,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 211
+    "featuredRank": 203
   },
   {
     "id": "blank-pullover-pink-1",
@@ -10618,7 +10290,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 212
+    "featuredRank": 204
   },
   {
     "id": "blank-pullover-pink",
@@ -10671,7 +10343,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 213
+    "featuredRank": 205
   },
   {
     "id": "copy-of-blank-pullover-mocha",
@@ -10724,7 +10396,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 214
+    "featuredRank": 206
   },
   {
     "id": "blank-pullover-purple",
@@ -10775,7 +10447,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 215
+    "featuredRank": 207
   },
   {
     "id": "blank-pullover-ash",
@@ -10826,7 +10498,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 216
+    "featuredRank": 208
   },
   {
     "id": "blank-pullover-coal-1",
@@ -10871,7 +10543,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 217
+    "featuredRank": 209
   },
   {
     "id": "blank-pullover-coal",
@@ -10924,7 +10596,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 218
+    "featuredRank": 210
   },
   {
     "id": "blank-pullover-sand",
@@ -10969,7 +10641,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 219
+    "featuredRank": 211
   },
   {
     "id": "missing-patch-pullover-flint",
@@ -11020,7 +10692,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 220
+    "featuredRank": 212
   },
   {
     "id": "missing-patch-pullover-ash",
@@ -11071,7 +10743,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 221
+    "featuredRank": 213
   },
   {
     "id": "missing-patch-pullover-purple",
@@ -11122,7 +10794,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 222
+    "featuredRank": 214
   },
   {
     "id": "missing-patch-pullover-crimson",
@@ -11181,7 +10853,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 223
+    "featuredRank": 215
   },
   {
     "id": "missing-patch-pullover-coal",
@@ -11232,7 +10904,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 224
+    "featuredRank": 216
   },
   {
     "id": "masked-hoodie-baby-pink",
@@ -11283,7 +10955,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 225
+    "featuredRank": 217
   },
   {
     "id": "knitted-pullover-coal",
@@ -11342,7 +11014,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 226
+    "featuredRank": 218
   },
   {
     "id": "masked-hoodie-navy",
@@ -11393,7 +11065,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 227
+    "featuredRank": 219
   },
   {
     "id": "masked-hoodie-crimson-1",
@@ -11444,7 +11116,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 228
+    "featuredRank": 220
   },
   {
     "id": "masked-hoodie-mocha",
@@ -11495,7 +11167,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 229
+    "featuredRank": 221
   },
   {
     "id": "masked-hoodie-ash-1",
@@ -11554,7 +11226,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 230
+    "featuredRank": 222
   },
   {
     "id": "masked-hoodie-coal",
@@ -11613,7 +11285,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 231
+    "featuredRank": 223
   },
   {
     "id": "masked-hoodie-creme",
@@ -11658,7 +11330,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 232
+    "featuredRank": 224
   },
   {
     "id": "masked-hoodie-pine-1",
@@ -11709,7 +11381,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 233
+    "featuredRank": 225
   },
   {
     "id": "masked-hoodie-sand",
@@ -11760,7 +11432,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 234
+    "featuredRank": 226
   },
   {
     "id": "womens-cropped-zip-coal",
@@ -11811,7 +11483,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 235
+    "featuredRank": 227
   },
   {
     "id": "womens-cropped-zip-baby-pink",
@@ -11862,7 +11534,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 236
+    "featuredRank": 228
   },
   {
     "id": "womens-cropped-zip-ash",
@@ -11907,7 +11579,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 237
+    "featuredRank": 229
   },
   {
     "id": "womens-cropped-zip-crimson",
@@ -11960,7 +11632,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 238
+    "featuredRank": 230
   },
   {
     "id": "womens-cropped-zip-flint",
@@ -12011,7 +11683,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 239
+    "featuredRank": 231
   },
   {
     "id": "womens-cropped-zip-heather",
@@ -12062,7 +11734,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 240
+    "featuredRank": 232
   },
   {
     "id": "womens-cropped-zip-navy",
@@ -12113,7 +11785,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 241
+    "featuredRank": 233
   },
   {
     "id": "athletic-barbed-pullover-pine",
@@ -12158,7 +11830,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 242
+    "featuredRank": 234
   },
   {
     "id": "biker-hoodie-ash",
@@ -12179,15 +11851,7 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [
-      "XXS",
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
+    "soldOutSizes": [],
     "colors": [
       {
         "name": "Ash",
@@ -12217,7 +11881,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 243
+    "featuredRank": 235
   },
   {
     "id": "biker-hoodie-coal",
@@ -12268,7 +11932,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 244
+    "featuredRank": 236
   },
   {
     "id": "biker-hoodie-crimson",
@@ -12319,7 +11983,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 245
+    "featuredRank": 237
   },
   {
     "id": "biker-hoodie-flint",
@@ -12378,7 +12042,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 246
+    "featuredRank": 238
   },
   {
     "id": "biker-hoodie-heather-grey",
@@ -12429,7 +12093,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 247
+    "featuredRank": 239
   },
   {
     "id": "biker-hoodie-mocha",
@@ -12480,7 +12144,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 248
+    "featuredRank": 240
   },
   {
     "id": "biker-hoodie-sand",
@@ -12531,7 +12195,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 249
+    "featuredRank": 241
   },
   {
     "id": "summit-zipup-coal",
@@ -12582,7 +12246,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 250
+    "featuredRank": 242
   },
   {
     "id": "summit-zipup-coal-thermal",
@@ -12633,7 +12297,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 251
+    "featuredRank": 243
   },
   {
     "id": "summit-zipup-ash",
@@ -12684,7 +12348,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 252
+    "featuredRank": 244
   },
   {
     "id": "summit-zipup-bleu",
@@ -12735,7 +12399,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 253
+    "featuredRank": 245
   },
   {
     "id": "summit-zipup-crimson",
@@ -12794,7 +12458,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 254
+    "featuredRank": 246
   },
   {
     "id": "summit-zipup-flint",
@@ -12845,7 +12509,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 255
+    "featuredRank": 247
   },
   {
     "id": "summit-zipup-heather-grey",
@@ -12896,7 +12560,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 256
+    "featuredRank": 248
   },
   {
     "id": "summit-zipup-pine",
@@ -12947,7 +12611,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 257
+    "featuredRank": 249
   },
   {
     "id": "summit-zipup-white",
@@ -12998,7 +12662,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 258
+    "featuredRank": 250
   },
   {
     "id": "summit-masked-hoodie-ash",
@@ -13049,7 +12713,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 259
+    "featuredRank": 251
   },
   {
     "id": "summit-masked-hoodie-bleu",
@@ -13100,7 +12764,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 260
+    "featuredRank": 252
   },
   {
     "id": "summit-masked-hoodie-coal",
@@ -13151,7 +12815,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 261
+    "featuredRank": 253
   },
   {
     "id": "summit-masked-hoodie-coal-thermal",
@@ -13202,7 +12866,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 262
+    "featuredRank": 254
   },
   {
     "id": "summit-masked-hoodie-crimson",
@@ -13253,7 +12917,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 263
+    "featuredRank": 255
   },
   {
     "id": "summit-masked-hoodie-flint",
@@ -13304,7 +12968,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 264
+    "featuredRank": 256
   },
   {
     "id": "summit-masked-hoodie-heather-grey",
@@ -13363,7 +13027,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 265
+    "featuredRank": 257
   },
   {
     "id": "summit-masked-hoodie-pine",
@@ -13414,7 +13078,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 266
+    "featuredRank": 258
   },
   {
     "id": "summit-masked-hoodie-white",
@@ -13465,7 +13129,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 267
+    "featuredRank": 259
   },
   {
     "id": "mended-zipup-coal",
@@ -13516,7 +13180,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 268
+    "featuredRank": 260
   },
   {
     "id": "untitled-aug9_16-38",
@@ -13567,7 +13231,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 269
+    "featuredRank": 261
   },
   {
     "id": "masked-hoodie-noir",
@@ -13626,7 +13290,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 270
+    "featuredRank": 262
   },
   {
     "id": "nightmare-pullover-coal",
@@ -13685,7 +13349,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 271
+    "featuredRank": 263
   },
   {
     "id": "faces-pullover-coal",
@@ -13736,7 +13400,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 272
+    "featuredRank": 264
   },
   {
     "id": "resort-zipup-navy",
@@ -13787,7 +13451,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 273
+    "featuredRank": 265
   },
   {
     "id": "resort-zipup-heather",
@@ -13846,7 +13510,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 274
+    "featuredRank": 266
   },
   {
     "id": "double-layered-blank-zipup-camo",
@@ -13897,7 +13561,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 275
+    "featuredRank": 267
   },
   {
     "id": "snow-tribal-zipup-white",
@@ -13948,7 +13612,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 276
+    "featuredRank": 268
   },
   {
     "id": "sport-track-hoodie-blk-ash",
@@ -13999,7 +13663,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 277
+    "featuredRank": 269
   },
   {
     "id": "sport-track-hoodie-wht-flint",
@@ -14050,7 +13714,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 278
+    "featuredRank": 270
   },
   {
     "id": "masked-hoodie-matcha",
@@ -14101,7 +13765,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 279
+    "featuredRank": 271
   },
   {
     "id": "masked-hoodie-pine",
@@ -14152,7 +13816,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 280
+    "featuredRank": 272
   },
   {
     "id": "ruin-zipup-blue",
@@ -14203,7 +13867,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 281
+    "featuredRank": 273
   },
   {
     "id": "ruin-zipup-sand",
@@ -14254,7 +13918,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 282
+    "featuredRank": 274
   },
   {
     "id": "ruin-zipup-dawn",
@@ -14313,7 +13977,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 283
+    "featuredRank": 275
   },
   {
     "id": "ruin-zipup-cement",
@@ -14364,7 +14028,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 284
+    "featuredRank": 276
   },
   {
     "id": "ruin-pullover-ash",
@@ -14415,7 +14079,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 285
+    "featuredRank": 277
   },
   {
     "id": "masked-hoodie-heather",
@@ -14474,7 +14138,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 286
+    "featuredRank": 278
   },
   {
     "id": "double-layered-canvas-hoodie-noir",
@@ -14533,7 +14197,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 287
+    "featuredRank": 279
   },
   {
     "id": "ruin-masked-hoodie-coal",
@@ -14584,7 +14248,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 288
+    "featuredRank": 280
   },
   {
     "id": "ruin-masked-hoodie-heather",
@@ -14635,7 +14299,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 289
+    "featuredRank": 281
   },
   {
     "id": "masked-hoodie-camo",
@@ -14686,7 +14350,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 290
+    "featuredRank": 282
   },
   {
     "id": "coated-zipup-waxed-noir",
@@ -14745,7 +14409,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 291
+    "featuredRank": 283
   },
   {
     "id": "reverse-coated-zipup-waxed-noir",
@@ -14804,7 +14468,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 292
+    "featuredRank": 284
   },
   {
     "id": "cross-zipup-coal",
@@ -14855,7 +14519,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 293
+    "featuredRank": 285
   },
   {
     "id": "warden-pullover-cement",
@@ -14906,7 +14570,7 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 294
+    "featuredRank": 286
   },
   {
     "id": "warden-pullover-coal",
@@ -14957,6 +14621,6 @@ export const products: Product[] = [
     ],
     "isNew": false,
     "releasedAt": "2026-12-13",
-    "featuredRank": 295
+    "featuredRank": 287
   }
 ];
