@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useId, useState, useSyncExternalStore } from "react";
+import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import { BuckMark } from "@/components/brand/BuckMark";
 import { useCart } from "@/components/cart/CartProvider";
 import { PaymentMark } from "@/components/commerce/PaymentIcons";
@@ -12,6 +12,7 @@ import { BoltIcon, CheckIcon, ChevronIcon, TruckIcon } from "@/components/ui/ico
 import { shippingOptions, type ShippingOptionId } from "@/data/storefront";
 import { startCheckout } from "@/lib/checkout";
 import { cn, formatPrice } from "@/lib/format";
+import { trackInitiateCheckout } from "@/lib/tiktok";
 import type { ReviewSummary } from "@/types/review";
 import { CheckoutRatingLockup } from "./CheckoutRatingLockup";
 import { RadioCard, SelectField, sectionHeading, TextField } from "./fields";
@@ -40,6 +41,15 @@ export function Checkout({ rating }: { rating: ReviewSummary | null }) {
   const [shippingId, setShippingId] = useState<ShippingOptionId>(shippingOptions[0].id);
   const shipping = (shippingOptions.find((o) => o.id === shippingId) ?? shippingOptions[0]).price;
   const summaryId = useId();
+
+  // The bag is only known after hydration, and this fires once per visit to
+  // the page: an empty bag shows the empty state instead of a checkout.
+  const checkoutTracked = useRef(false);
+  useEffect(() => {
+    if (checkoutTracked.current || !hydrated || lines.length === 0) return;
+    checkoutTracked.current = true;
+    trackInitiateCheckout(lines, subtotal + shipping);
+  }, [hydrated, lines, subtotal, shipping]);
 
   return (
     <div data-checkout data-surface="white" className="flex min-h-dvh flex-col bg-white">

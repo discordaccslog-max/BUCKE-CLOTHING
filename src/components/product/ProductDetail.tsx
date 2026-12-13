@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { useCart } from "@/components/cart/CartProvider";
 import { MAX_QUANTITY, cartStore } from "@/components/cart/cart-store";
 import { PaymentIcons } from "@/components/commerce/PaymentIcons";
@@ -13,7 +13,7 @@ import { Sheet } from "@/components/ui/Sheet";
 import { shippingCopy, sizeGuides } from "@/data/size-guides";
 import { actionVideos, badge, checkoutExtras, productInfo, stickyBar } from "@/data/storefront";
 import { cn, formatPrice } from "@/lib/format";
-import { trackAddToCart } from "@/lib/tiktok";
+import { trackAddToCart, trackViewContent } from "@/lib/tiktok";
 import { UNNAMED_COLOR, type Product } from "@/types/product";
 import type { ReviewSummary } from "@/types/review";
 import { DeliveryTimeline } from "./DeliveryEstimate";
@@ -40,6 +40,16 @@ export function ProductDetail({ product, summary }: ProductDetailProps) {
   const buyRef = useRef<HTMLButtonElement>(null);
   const allSoldOut = product.sizes.length > 0 && product.soldOutSizes.length === product.sizes.length;
   const optionsRef = useRef<HTMLDivElement>(null);
+
+  // One ViewContent per product. Keyed on the slug rather than counting effect
+  // runs, so React Strict Mode's second pass in development does not send a
+  // second view, and navigating between products still sends one each.
+  const viewed = useRef<string | null>(null);
+  useEffect(() => {
+    if (viewed.current === product.slug) return;
+    viewed.current = product.slug;
+    trackViewContent({ id: product.id, name: product.name, price: product.price });
+  }, [product.slug, product.id, product.name, product.price]);
 
   // Every colour's photos in one gallery; picking a colour jumps to its first photo.
   const images = useMemo(() => {
