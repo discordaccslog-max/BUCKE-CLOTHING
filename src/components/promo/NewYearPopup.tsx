@@ -6,8 +6,13 @@ import { useEffect, useState } from "react";
 import { Sheet } from "@/components/ui/Sheet";
 import { promo } from "@/data/storefront";
 
-/** One showing per visitor. Dismissing it, or opening the offer, sets this. */
-const SEEN_KEY = "bucke:promo:new-year";
+/**
+ * One showing per visitor per offer. Dismissing it, or opening the offer, sets
+ * this. The figure and the end date are in the key, so changing either counts
+ * as a new offer and reaches people who closed the last one; without that, an
+ * edit here would only ever be seen by first-time visitors.
+ */
+const SEEN_KEY = `bucke:promo:new-year:${promo.percentOff}:${promo.endsAt}`;
 
 /** Never interrupt someone who is paying, or who has just paid. */
 const QUIET_PATHS = ["/checkout", "/order-success", "/order-failed", "/payment"];

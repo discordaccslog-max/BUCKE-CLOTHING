@@ -81,16 +81,20 @@ export const checkoutReassurance = [
 /**
  * ⚠ `percentOff` is a claim: keep it at or below the deepest discount the
  * jeans actually carry, which the importer sets from COMPARE_AT_BANDS in
- * scripts/import-config.ts. At the last import the range was 31%-61%, so 60
- * is honest and every pair really is marked down. Re-check after a price
+ * scripts/import-config.ts. At the last import the range was 31%-61%, so 53
+ * understates it and every pair really is marked down. Re-check after a price
  * change. Set `enabled` to false to retire it early; it stops showing itself
  * after `endsAt` regardless.
+ *
+ * Changing `percentOff` or `endsAt` is a new offer, so the pop-up shows again
+ * to people who dismissed the last one: the key it remembers is built from
+ * both.
  */
 export const promo = {
   enabled: true,
   title: "New Year jeans offer",
   eyebrow: "New Year",
-  percentOff: 60,
+  percentOff: 53,
   /** Inclusive of the whole of January 1. */
   endsAt: "2027-01-01T23:59:59",
   href: "/shop/pants-jeans",
