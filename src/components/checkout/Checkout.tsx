@@ -5,10 +5,10 @@ import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react"
 import { BuckMark } from "@/components/brand/BuckMark";
 import { useCart } from "@/components/cart/CartProvider";
 import { PaymentMark } from "@/components/commerce/PaymentIcons";
-import { bigButtonClasses } from "@/components/commerce/styles";
+import { stripeButtonClasses } from "@/components/commerce/styles";
 import { useShippingRange } from "@/components/product/DeliveryEstimate";
 import { buttonClasses } from "@/components/ui/Button";
-import { BoltIcon, CheckIcon, ChevronIcon, TruckIcon } from "@/components/ui/icons";
+import { BoltIcon, CheckIcon, ChevronIcon, LockIcon, TruckIcon } from "@/components/ui/icons";
 import { shippingOptions, type ShippingOptionId } from "@/data/storefront";
 import { startCheckout } from "@/lib/checkout";
 import { cn, formatPrice } from "@/lib/format";
@@ -401,9 +401,26 @@ function CheckoutForm({
 
       {error && <p className="text-sm text-accent">{error}</p>}
 
-      <button type="submit" disabled={pending} className={cn(bigButtonClasses, pending && "cursor-not-allowed")}>
-        {pending ? "Redirecting to payment…" : "Pay now"}
-      </button>
+      <div className="space-y-3">
+        <button
+          type="submit"
+          disabled={pending}
+          className={cn(stripeButtonClasses, pending && "cursor-not-allowed")}
+        >
+          {pending ? (
+            "Redirecting to payment\u2026"
+          ) : (
+            <>
+              <LockIcon className="h-5 w-5" />
+              Complete Purchase
+            </>
+          )}
+        </button>
+        <p className="flex items-center justify-center gap-1.5 text-xs text-muted">
+          Secured by
+          <PaymentMark method="stripe" />
+        </p>
+      </div>
     </form>
   );
 }
