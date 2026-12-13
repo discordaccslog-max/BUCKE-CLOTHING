@@ -35,6 +35,8 @@ const nextConfig: NextConfig = {
         hostname: "cdn.shopify.com",
         pathname: "/s/files/1/0952/8662/4585/files/**",
       },
+      // 2K WRLD, for the hoodie imported from data/25-2kwrld.csv.
+      { protocol: "https", hostname: "2kwrld.com", pathname: "/cdn/shop/files/**" },
       // Fyredwrld (fyredwrld.com CDN), for the 7 jeans imported from
       // data/23-fyredwrld-jeans.csv.
       {

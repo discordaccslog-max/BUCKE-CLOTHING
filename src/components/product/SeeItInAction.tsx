@@ -19,7 +19,7 @@ export function SeeItInAction({ stat, videos }: { stat: string; videos: ActionVi
     <section aria-labelledby="see-it-in-action" className="space-y-3">
       <div className="flex flex-wrap items-center gap-3">
         <h2 id="see-it-in-action" className="text-lg font-bold">
-          See it in action
+          Styled by the community
         </h2>
         {stat && (
           <span className="inline-flex items-center gap-1.5 rounded-full border border-black/15 px-3 py-1 text-xs font-semibold">

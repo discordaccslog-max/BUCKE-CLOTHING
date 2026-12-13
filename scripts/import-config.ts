@@ -273,7 +273,15 @@ export const NEVER_SOLD_OUT = [
   "drift-panel-zip-hoodie-washed-charcoal",
   "akira-winners-club-hoodie",
   "chaotic-athletics-hoodie",
+  "cherub-washed-hoodie",
 ];
+
+/**
+ * Slugs pinned to the front of their category's Featured order, in this order.
+ * The homepage category tile uses its category's first product as the tile
+ * picture, so pinning here sets that image too.
+ */
+export const FEATURED_FIRST = ["cherub-washed-hoodie"];
 
 /** Stable 0-99 bucket for a handle (FNV-1a). */
 export function soldOutBucket(handle: string): number {

@@ -33,6 +33,7 @@ import {
   SIZE_OPTION_NAMES,
   SIZE_RUN,
   TYPE_TO_CATEGORY,
+  FEATURED_FIRST,
   SOLD_OUT_SHARE,
   SOLD_OUT_CATEGORIES,
   NEVER_SOLD_OUT,
@@ -360,7 +361,14 @@ for (const product of built) {
 }
 
 /* ---------- 4. order: interleave categories so "Featured" mixes them ---------- */
-const byCategory = CATEGORY_ORDER.map((c) => built.filter((p) => p.category === c));
+const byCategory = CATEGORY_ORDER.map((c) => {
+  const list = built.filter((p) => p.category === c);
+  // Pinned slugs lead their category, in the order FEATURED_FIRST gives them.
+  const pinned = FEATURED_FIRST.map((slug) => list.find((p) => p.slug === slug)).filter(
+    (p): p is Product => p !== undefined,
+  );
+  return [...pinned, ...list.filter((p) => !FEATURED_FIRST.includes(p.slug))];
+});
 const products: Product[] = [];
 for (let i = 0, rank = 1; byCategory.some((list) => i < list.length); i++) {
   for (const list of byCategory) if (list[i]) products.push({ ...list[i], featuredRank: rank++ });

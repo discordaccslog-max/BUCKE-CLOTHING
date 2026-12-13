@@ -138,6 +138,9 @@ export interface ActionVideo {
  *     videos: [{ src: "/videos/hoodie-1.mp4", poster: "/videos/hoodie-1.webp", alt: "Hoodie on body" }],
  *   },
  */
+// Keyed by product slug. Each entry needs a 9:16 clip under /public/videos/
+// and a 9:16 poster; SeeItInAction renders nothing for a product with no
+// entry, so an empty record is safe.
 export const actionVideos: Record<string, { stat: string; videos: ActionVideo[] }> = {};
 
 /* ---------- Sticky bottom bar on product pages ---------- */
