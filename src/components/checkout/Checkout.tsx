@@ -284,20 +284,9 @@ function CheckoutForm({
   return (
     <form onSubmit={onSubmit} noValidate aria-label="Checkout" className="space-y-10">
       <section aria-labelledby={`${id}-contact`}>
-        <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-          <h2 id={`${id}-contact`} className={sectionHeading}>
-            Contact
-          </h2>
-          <p className="text-sm text-grey-600">
-            Already have an account?{" "}
-            <button
-              type="button"
-              className="text-accent underline underline-offset-4 transition-colors hover:text-ink"
-            >
-              Log in
-            </button>
-          </p>
-        </div>
+        <h2 id={`${id}-contact`} className={`${sectionHeading} mb-4`}>
+          Contact
+        </h2>
         <TextField
           label="Email"
           type="email"
