@@ -8,7 +8,7 @@ import { PaymentMark } from "@/components/commerce/PaymentIcons";
 import { checkoutButtonClasses } from "@/components/commerce/styles";
 import { useShippingRange } from "@/components/product/DeliveryEstimate";
 import { buttonClasses } from "@/components/ui/Button";
-import { BoltIcon, CheckIcon, ChevronIcon, LockIcon, TruckIcon } from "@/components/ui/icons";
+import { BoltIcon, CheckIcon, ChevronIcon, LockIcon, ReturnIcon, TruckIcon } from "@/components/ui/icons";
 import { shippingOptions, type ShippingOptionId } from "@/data/storefront";
 import { startCheckout } from "@/lib/checkout";
 import { cn, formatPrice } from "@/lib/format";
@@ -401,22 +401,39 @@ function CheckoutForm({
 
       {error && <p className="text-sm text-accent">{error}</p>}
 
-      <div className="space-y-3">
+      {/* Pay, then what happens next, then the two things a shopper is still
+          weighing at this point: who takes the money, and what if it's wrong. */}
+      <div className="space-y-4">
         <button
           type="submit"
           disabled={pending}
           className={cn(checkoutButtonClasses, pending && "cursor-not-allowed")}
         >
           {pending ? (
-            "Redirecting to payment\u2026"
+            "Redirecting to Stripe\u2026"
           ) : (
             <>
               <LockIcon className="h-5 w-5" />
-              Complete Purchase
+              Pay Now
             </>
           )}
         </button>
-        <p className="text-center text-xs text-muted">30 day refund warranty</p>
+
+        <p className="mx-auto max-w-xs text-center text-xs leading-relaxed text-muted">
+          After you click Pay now, you&rsquo;ll be redirected to Stripe to complete your purchase.
+        </p>
+
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-2 rounded-full border border-grey-200 bg-white py-1.5 pr-1.5 pl-3">
+            <LockIcon className="size-3.5 text-grey-600" />
+            <span className="text-[11px] font-medium text-grey-700">Secured by</span>
+            <PaymentMark method="stripe" />
+          </span>
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-grey-200 bg-white px-3 py-[0.5625rem] text-[11px] font-medium text-grey-700">
+            <ReturnIcon className="size-3.5 text-grey-600" />
+            30 day refund warranty
+          </span>
+        </div>
       </div>
     </form>
   );
