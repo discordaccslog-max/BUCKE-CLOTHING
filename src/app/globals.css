@@ -42,6 +42,9 @@
   --color-gold: #f5b301;
   --color-shoppay: #5a31f4;
   --color-trustpilot: #00b67a;
+  /* Sampled from Stripe's own wordmark (public/brand/stripe-wordmark.png),
+     so the word "Stripe" in checkout copy matches the logo beside it. */
+  --color-stripe: #6772e4;
 
   /* Checkout only: neutral (not warm) grey for detail text and a neutral
      tint for selected options, plus the green of the "FREE" pill. */

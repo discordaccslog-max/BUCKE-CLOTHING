@@ -87,11 +87,10 @@ function Mark({ method }: { method: Method }) {
         </Card>
       );
     case "stripe":
+      // Stripe's official wordmark (public/brand/stripe-wordmark.png).
       return (
-        <Card fill="#635bff">
-          <text x="19" y="15.5" textAnchor="middle" fontSize="7.5" fill="#fff" style={{ ...text, fontStyle: "italic" }}>
-            stripe
-          </text>
+        <Card>
+          <image href="/brand/stripe-wordmark.png" x="7" y="9" width="24" height="10.4" />
         </Card>
       );
   }

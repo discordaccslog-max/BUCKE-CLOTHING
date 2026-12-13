@@ -32,6 +32,7 @@ export function servesUnoptimized(src: string): boolean {
   return (
     src.startsWith("https://cdn.shopify.com/") ||
     src.startsWith("https://2kwrld.com/") ||
+    src.startsWith("/brand/") ||
     src.startsWith("/products/") ||
     src.startsWith("/reviews/")
   );

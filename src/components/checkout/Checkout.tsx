@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import { BuckMark } from "@/components/brand/BuckMark";
@@ -11,7 +12,7 @@ import { buttonClasses } from "@/components/ui/Button";
 import { BoltIcon, CheckIcon, ChevronIcon, LockIcon, ReturnIcon, TruckIcon } from "@/components/ui/icons";
 import { shippingOptions, type ShippingOptionId } from "@/data/storefront";
 import { startCheckout } from "@/lib/checkout";
-import { cn, formatPrice } from "@/lib/format";
+import { cn, formatPrice, servesUnoptimized } from "@/lib/format";
 import { trackInitiateCheckout } from "@/lib/tiktok";
 import type { ReviewSummary } from "@/types/review";
 import { CheckoutRatingLockup } from "./CheckoutRatingLockup";
@@ -28,6 +29,9 @@ const COUNTRIES = [
 const CARD_MARKS = ["visa", "mastercard", "amex", "discover", "applepay"] as const;
 
 const WORDMARK = [..."Bucke"];
+
+/** Stripe's official wordmark, served as supplied: never re-encoded. */
+const STRIPE_WORDMARK = "/brand/stripe-wordmark.png";
 
 const SHIPPING_ICONS ={ standard: TruckIcon, express: BoltIcon } satisfies Record<ShippingOptionId, unknown>;
 
@@ -420,16 +424,24 @@ function CheckoutForm({
         </button>
 
         <p className="mx-auto max-w-xs text-center text-xs leading-relaxed text-muted">
-          After you click Pay now, you&rsquo;ll be redirected to Stripe to complete your purchase.
+          After you click Pay now, you&rsquo;ll be redirected to{" "}
+          <span className="font-semibold text-stripe">Stripe</span> to complete your purchase.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-2">
-          <span className="inline-flex items-center gap-2 rounded-full border border-grey-200 bg-white py-1.5 pr-1.5 pl-3">
+          <span className="inline-flex items-center gap-2 rounded-full border border-grey-200 bg-white px-3 py-2">
             <LockIcon className="size-3.5 text-grey-600" />
             <span className="text-[11px] font-medium text-grey-700">Secured by</span>
-            <PaymentMark method="stripe" />
+            <Image
+              src={STRIPE_WORDMARK}
+              alt="Stripe"
+              width={166}
+              height={72}
+              unoptimized={servesUnoptimized(STRIPE_WORDMARK)}
+              className="h-[13px] w-auto"
+            />
           </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-grey-200 bg-white px-3 py-[0.5625rem] text-[11px] font-medium text-grey-700">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-grey-200 bg-white px-3 py-2 text-[11px] font-medium text-grey-700">
             <ReturnIcon className="size-3.5 text-grey-600" />
             30 day refund warranty
           </span>
