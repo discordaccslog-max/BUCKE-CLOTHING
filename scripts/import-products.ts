@@ -37,6 +37,8 @@ import {
   SOLD_OUT_SHARE,
   SOLD_OUT_CATEGORIES,
   NEVER_SOLD_OUT,
+  PRICE_CAP,
+  compareAtFor,
   ALWAYS_SOLD_OUT,
   soldOutBucket,
 } from "./import-config.ts";
@@ -317,8 +319,12 @@ for (const g of toImport) {
   }
   if (prices.length > 1) flag(g.handle, `variants have different prices (${prices.join(", ")} cents); using the lowest`);
   const copy = PRODUCT_COPY[g.handle];
-  const price = copy?.price ?? Math.min(...prices);
-  const compares = g.rows.map((r) => Math.round(parseFloat(r["Variant Compare At Price"]) * 100)).filter((p) => p > price);
+  const cap = PRICE_CAP[category];
+  const asked = copy?.price ?? Math.min(...prices);
+  const price = cap === undefined ? asked : Math.min(asked, cap);
+  // The CSVs' own compare-at prices are ignored: they came from other stores
+  // and read as 53-88% off, which no shopper believes. See compareAtFor.
+  const compareAtPrice = compareAtFor(g.handle, category, price);
 
   built.push({
     id: g.handle,
@@ -326,7 +332,7 @@ for (const g of toImport) {
     name: copy?.name ?? name.trim(),
     category,
     price,
-    ...(compares.length ? { compareAtPrice: Math.max(...compares) } : {}),
+    compareAtPrice,
     currency: "USD",
     description:
       copy?.description ?? PRODUCT_OVERRIDES[g.handle]?.description ?? stripBrand(htmlToText(head["Body (HTML)"])),

@@ -325,6 +325,50 @@ export const FEATURED_FIRST = [
   "cherub-washed-hoodie",
 ];
 
+/**
+ * Ceiling on a category's sale price, in cents. Anything the CSV or
+ * product-copy.json prices above its cap is brought down to it.
+ */
+export const PRICE_CAP: Partial<Record<CategorySlug, number>> = {
+  hoodies: 2999,
+};
+
+/**
+ * Every product carries a slashed "was" price, chosen so the discount the
+ * shopper sees lands inside this band. Ends in .99 like the sale prices, and
+ * is picked from a hash of the handle, so it holds still across re-imports
+ * instead of shuffling on every run.
+ */
+export const DISCOUNT_BAND = [0.3, 0.35] as const;
+
+/**
+ * Categories whose slashed price comes from a fixed set instead of the band
+ * above. Jeans sit at $50.99-$55.99 whatever they sell for, so the discount
+ * on the cheaper pairs runs well past 35%.
+ */
+export const COMPARE_AT_BANDS: Partial<Record<CategorySlug, readonly number[]>> = {
+  "pants-jeans": [5099, 5199, 5299, 5399, 5499, 5599],
+};
+
+/** The slashed price for one product, in cents. */
+export function compareAtFor(handle: string, category: CategorySlug, price: number): number {
+  const pick = soldOutBucket(`${handle}:was`);
+  const band = COMPARE_AT_BANDS[category];
+  if (band) return band[pick % band.length];
+
+  // Every .99 price that leaves the discount inside the band.
+  const [lo, hi] = DISCOUNT_BAND;
+  const low = price / (1 - lo);
+  const high = price / (1 - hi);
+  const candidates: number[] = [];
+  for (let whole = Math.floor(low / 100); whole <= Math.ceil(high / 100); whole += 1) {
+    const value = whole * 100 + 99;
+    if (value >= low && value <= high) candidates.push(value);
+  }
+  if (candidates.length === 0) return Math.round((price / (1 - (lo + hi) / 2)) / 100) * 100 + 99;
+  return candidates[pick % candidates.length];
+}
+
 /** Stable 0-99 bucket for a handle (FNV-1a). */
 export function soldOutBucket(handle: string): number {
   let h = 2166136261;
