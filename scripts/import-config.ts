@@ -239,7 +239,7 @@ export const IMAGE_OVERRIDES: Record<string, { src: string; alt?: string }[]> = 
  * Words removed from titles, descriptions and URL slugs (whole words, any
  * case). Products whose photos show these words are excluded above.
  */
-export const BRAND_WORDS_TO_STRIP = ["noirix", "stocka", "fyredwrld"];
+export const BRAND_WORDS_TO_STRIP = ["noirix", "stocka", "fyredwrld", "starred"];
 
 /**
  * Sizes offered on every product, replacing whatever the CSV lists
@@ -274,6 +274,23 @@ export const NEVER_SOLD_OUT = [
   "akira-winners-club-hoodie",
   "chaotic-athletics-hoodie",
   "cherub-washed-hoodie",
+  // Starred denim: these lead the jeans category, so they stay in stock
+  // rather than greeting shoppers with a sold-out row.
+  "faded-black-flare-jeans",
+  "light-blue-flare-jeans",
+  "faded-blue-flare-jeans",
+  "navy-stone-wash-jeans",
+  "black-raw-selvedge-jeans",
+  "white-selvedge-jeans",
+  "indigo-slub-selvedge-jeans",
+  "jet-black-selvedge-flare-jeans",
+  "olive-selvedge-jeans",
+  "washed-black-flare-jeans",
+  "indigo-selvedge-bootcut-jeans",
+  "jet-black-bootcut-jeans",
+  "olive-bootcut-jeans",
+  "raw-black-bootcut-jeans",
+  "solid-navy-raw-jeans",
 ];
 
 /**
@@ -281,7 +298,26 @@ export const NEVER_SOLD_OUT = [
  * The homepage category tile uses its category's first product as the tile
  * picture, so pinning here sets that image too.
  */
-export const FEATURED_FIRST = ["cherub-washed-hoodie"];
+export const FEATURED_FIRST = [
+  // Starred denim, data/26-starred-denim.csv: leads the jeans category in
+  // the order the source collection merchandised it.
+  "faded-black-flare-jeans",
+  "light-blue-flare-jeans",
+  "faded-blue-flare-jeans",
+  "navy-stone-wash-jeans",
+  "black-raw-selvedge-jeans",
+  "white-selvedge-jeans",
+  "indigo-slub-selvedge-jeans",
+  "jet-black-selvedge-flare-jeans",
+  "olive-selvedge-jeans",
+  "washed-black-flare-jeans",
+  "indigo-selvedge-bootcut-jeans",
+  "jet-black-bootcut-jeans",
+  "olive-bootcut-jeans",
+  "raw-black-bootcut-jeans",
+  "solid-navy-raw-jeans",
+  "cherub-washed-hoodie",
+];
 
 /** Stable 0-99 bucket for a handle (FNV-1a). */
 export function soldOutBucket(handle: string): number {

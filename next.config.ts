@@ -44,6 +44,14 @@ const nextConfig: NextConfig = {
         hostname: "cdn.shopify.com",
         pathname: "/s/files/1/0997/3157/0820/files/**",
       },
+      // Starred denim, for the 15 jeans imported from
+      // data/26-starred-denim.csv.
+      {
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+        pathname: "/s/files/1/0663/6555/4856/files/**",
+        search: "",
+      },
     ],
   },
   turbopack: {
