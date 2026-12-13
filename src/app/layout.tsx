@@ -3,6 +3,7 @@ import { Geist } from "next/font/google";
 import localFont from "next/font/local";
 import { ViewTransition } from "react";
 import { TikTokPixel } from "@/components/analytics/TikTokPixel";
+import { NewYearPopup } from "@/components/promo/NewYearPopup";
 import { CartDrawer } from "@/components/cart/CartDrawer";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
@@ -74,6 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </main>
           <Footer />
           <CartDrawer />
+          <NewYearPopup />
         </Providers>
       </body>
     </html>

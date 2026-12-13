@@ -31,6 +31,8 @@ interface SheetProps {
   tone?: "bone" | "white";
   /** Lightbox mode: no header bar or panel background; the content shows alone with a round X over its top-right corner. */
   bare?: boolean;
+  /** Replaces the bare-mode close button's colours, for a light panel. Layout is kept. */
+  closeClassName?: string;
   className?: string;
   /** Element to focus when opened; defaults to the first focusable element. */
   initialFocus?: RefObject<HTMLElement | null>;
@@ -97,6 +99,7 @@ function SheetPanel({
   heading,
   tone = "bone",
   bare = false,
+  closeClassName,
   className,
   initialFocus,
 }: SheetProps) {
@@ -173,7 +176,10 @@ function SheetPanel({
               <button
                 type="button"
                 onClick={onClose}
-                className="absolute right-2 top-2 inline-flex h-10 w-10 items-center justify-center rounded-full bg-ink/60 text-white backdrop-blur-sm transition-colors hover:bg-ink/80"
+                className={cn(
+                  "absolute right-2 top-2 inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors",
+                  closeClassName ?? "bg-ink/60 text-white backdrop-blur-sm hover:bg-ink/80",
+                )}
                 aria-label="Close"
               >
                 <CloseIcon />
