@@ -5,7 +5,7 @@ import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react"
 import { BuckMark } from "@/components/brand/BuckMark";
 import { useCart } from "@/components/cart/CartProvider";
 import { PaymentMark } from "@/components/commerce/PaymentIcons";
-import { stripeButtonClasses } from "@/components/commerce/styles";
+import { checkoutButtonClasses } from "@/components/commerce/styles";
 import { useShippingRange } from "@/components/product/DeliveryEstimate";
 import { buttonClasses } from "@/components/ui/Button";
 import { BoltIcon, CheckIcon, ChevronIcon, LockIcon, TruckIcon } from "@/components/ui/icons";
@@ -405,7 +405,7 @@ function CheckoutForm({
         <button
           type="submit"
           disabled={pending}
-          className={cn(stripeButtonClasses, pending && "cursor-not-allowed")}
+          className={cn(checkoutButtonClasses, pending && "cursor-not-allowed")}
         >
           {pending ? (
             "Redirecting to payment\u2026"
@@ -416,10 +416,7 @@ function CheckoutForm({
             </>
           )}
         </button>
-        <p className="flex items-center justify-center gap-1.5 text-xs text-muted">
-          Secured by
-          <PaymentMark method="stripe" />
-        </p>
+        <p className="text-center text-xs text-muted">30 day refund warranty</p>
       </div>
     </form>
   );

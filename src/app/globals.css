@@ -42,11 +42,6 @@
   --color-gold: #f5b301;
   --color-shoppay: #5a31f4;
   --color-trustpilot: #00b67a;
-  /* Stripe's brand purple, for the checkout button and its mark. -light and
-     -dark only shade the button's gradient; neither is a Stripe colour. */
-  --color-stripe: #635bff;
-  --color-stripe-light: #7d76ff;
-  --color-stripe-dark: #4f46e0;
 
   /* Checkout only: neutral (not warm) grey for detail text and a neutral
      tint for selected options, plus the green of the "FREE" pill. */
