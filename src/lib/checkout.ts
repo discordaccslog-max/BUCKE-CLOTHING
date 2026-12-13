@@ -26,7 +26,13 @@ export async function startCheckout(
   shippingCents?: number,
   shippingName?: string,
 ): Promise<CheckoutResult> {
-  const orderId = "ORDER_" + crypto.randomUUID().replace(/-/g, "_");
+  // Random 8-digit numeric order ID (e.g. "29813823"). Matches the
+  // UnitedDispo style — short, customer-friendly, no prefix. Uses
+  // crypto.getRandomValues for cryptographic randomness, mapped onto
+  // 10000000–99999999 (8 digits, no leading zero).
+  const _rand = new Uint32Array(1);
+  crypto.getRandomValues(_rand);
+  const orderId = String(10000000 + (_rand[0] % 90000000));
 
   try {
     const res = await fetch("/api/payment/create", {
