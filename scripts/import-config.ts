@@ -282,7 +282,6 @@ export const NEVER_SOLD_OUT = [
   "navy-stone-wash-jeans",
   "black-raw-selvedge-jeans",
   "white-selvedge-jeans",
-  "indigo-slub-selvedge-jeans",
   "jet-black-selvedge-flare-jeans",
   "olive-selvedge-jeans",
   "washed-black-flare-jeans",
@@ -292,6 +291,13 @@ export const NEVER_SOLD_OUT = [
   "raw-black-bootcut-jeans",
   "solid-navy-raw-jeans",
 ];
+
+/**
+ * Slugs always shown sold out, whatever the draw above gave them. Applied
+ * after NEVER_SOLD_OUT, so listing a slug here sells it out even if it is
+ * exempt there.
+ */
+export const ALWAYS_SOLD_OUT = ["indigo-slub-selvedge-jeans"];
 
 /**
  * Slugs pinned to the front of their category's Featured order, in this order.

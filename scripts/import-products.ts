@@ -37,6 +37,7 @@ import {
   SOLD_OUT_SHARE,
   SOLD_OUT_CATEGORIES,
   NEVER_SOLD_OUT,
+  ALWAYS_SOLD_OUT,
   soldOutBucket,
 } from "./import-config.ts";
 import { parseCsv } from "./lib/csv.ts";
@@ -358,6 +359,10 @@ for (const category of CATEGORY_ORDER) {
 // Overrides win over the draw: these stay buyable.
 for (const product of built) {
   if (NEVER_SOLD_OUT.includes(product.slug)) product.soldOutSizes = [];
+}
+// Last word: an explicit sell-out beats both the draw and the exemption.
+for (const product of built) {
+  if (ALWAYS_SOLD_OUT.includes(product.slug)) product.soldOutSizes = [...product.sizes];
 }
 
 /* ---------- 4. order: interleave categories so "Featured" mixes them ---------- */

@@ -1219,7 +1219,15 @@ export const products: Product[] = [
       "XL",
       "XXL"
     ],
-    "soldOutSizes": [],
+    "soldOutSizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "colors": [
       {
         "name": "Indigo Slub",
