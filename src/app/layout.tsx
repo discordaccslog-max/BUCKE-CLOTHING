@@ -58,6 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="flex min-h-dvh flex-col">
+        <TikTokPixel />
         <a
           href="#main"
           className="type-label sr-only z-[60] bg-ink px-4 py-3 text-bone focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
@@ -74,7 +75,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Footer />
           <CartDrawer />
         </Providers>
-        <TikTokPixel />
       </body>
     </html>
   );

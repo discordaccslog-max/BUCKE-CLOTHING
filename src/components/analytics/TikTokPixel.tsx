@@ -1,8 +1,4 @@
-"use client";
-
-import { usePathname } from "next/navigation";
-import Script from "next/script";
-import { useEffect, useRef } from "react";
+import { TikTokRouteChange } from "./TikTokRouteChange";
 
 /**
  * Pixel ID. Not a secret: it ships inside client-side code by design and is
@@ -25,36 +21,24 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 /**
  * TikTok Pixel.
  *
- * TikTok's instructions say to drop the snippet between <head> tags on every
- * page. In the App Router the equivalent is next/script with
- * strategy="afterInteractive": Next injects it once per session and keeps it
- * out of the way of first paint, rather than it being re-run per route.
+ * Rendered on the server so the snippet is present in the HTML document
+ * itself. That matters twice over: it runs during parsing, before the page
+ * becomes interactive, and TikTok's own setup check fetches the page and
+ * looks for the base code in the markup. An earlier version used next/script
+ * with strategy="afterInteractive", which injects the tag from the client
+ * after hydration — visitors were tracked, but Events Manager reported "we
+ * can't detect pixel ... base code on your page", because by then it was
+ * reading HTML that never contained it.
  *
- * The snippet calls ttq.page() a single time, on load. Because the storefront
- * navigates on the client, that would record only whichever page a visitor
- * landed on — every later product or category view would go uncounted. The
- * effect below fires ttq.page() on each subsequent path change to cover that.
- *
- * Query changes alone (?sort=, price filters) are deliberately not tracked:
- * reading them needs useSearchParams, which would force a Suspense boundary
- * and opt pages out of static rendering for an analytics call.
+ * The snippet calls ttq.page() a single time, on load. The storefront
+ * navigates on the client, so TikTokRouteChange fires it again on each later
+ * path change; without that, only a visitor's landing page would be counted.
  */
 export function TikTokPixel() {
-  const pathname = usePathname();
-  const seenFirst = useRef(false);
-
-  useEffect(() => {
-    // Skip the first run: the snippet's own ttq.page() already covered it.
-    if (!seenFirst.current) {
-      seenFirst.current = true;
-      return;
-    }
-    window.ttq?.page();
-  }, [pathname]);
-
   return (
-    <Script id="tiktok-pixel" strategy="afterInteractive">
-      {BASE_SNIPPET}
-    </Script>
+    <>
+      <script id="tiktok-pixel" dangerouslySetInnerHTML={{ __html: BASE_SNIPPET }} />
+      <TikTokRouteChange />
+    </>
   );
 }
